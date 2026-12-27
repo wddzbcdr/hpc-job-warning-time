@@ -1,0 +1,108 @@
+{
+  "checkpoints": {
+    "extra_writes": 3,
+    "net_node_seconds": 3180,
+    "saved_node_seconds": 4800,
+    "spent_node_seconds": 1620
+  },
+  "incidents": {
+    "expected_uniform": 0.875,
+    "total": 2,
+    "warned": 1
+  },
+  "interrupted_jobs": [
+    {
+      "clocks": {
+        "end": {
+          "can_finish": false,
+          "delay_s": 1200,
+          "effective_lead_s": -300
+        },
+        "label": {
+          "can_finish": false,
+          "delay_s": 1500,
+          "effective_lead_s": -600
+        },
+        "loss": {
+          "can_finish": true,
+          "delay_s": 0,
+          "effective_lead_s": 900
+        }
+      },
+      "incident_id": "I1",
+      "job_id": "alpha",
+      "saved_node_seconds": 4800,
+      "timely_warning": true,
+      "writes": 1
+    },
+    {
+      "clocks": {
+        "end": {
+          "can_finish": true,
+          "delay_s": 100,
+          "effective_lead_s": 800
+        },
+        "loss": {
+          "can_finish": true,
+          "delay_s": 0,
+          "effective_lead_s": 900
+        }
+      },
+      "incident_id": "I1",
+      "job_id": "beta",
+      "saved_node_seconds": 0,
+      "timely_warning": false,
+      "writes": 0
+    },
+    {
+      "clocks": {
+        "end": {
+          "can_finish": false,
+          "delay_s": 200,
+          "effective_lead_s": 700
+        },
+        "label": {
+          "can_finish": false,
+          "delay_s": 300,
+          "effective_lead_s": 600
+        },
+        "loss": {
+          "can_finish": true,
+          "delay_s": 0,
+          "effective_lead_s": 900
+        }
+      },
+      "incident_id": "I2",
+      "job_id": "gamma",
+      "saved_node_seconds": 0,
+      "timely_warning": false,
+      "writes": 1
+    }
+  ],
+  "jobs": 4,
+  "nominal_warning": {
+    "end": {
+      "can_finish": 1,
+      "eligible": 2
+    },
+    "label": {
+      "can_finish": 0,
+      "eligible": 2
+    },
+    "loss": {
+      "can_finish": 2,
+      "eligible": 2
+    }
+  },
+  "policy": {
+    "guard_s": 0,
+    "interval_s": 3600,
+    "nominal_lead_s": 900,
+    "unit_count": 6
+  },
+  "warnings": {
+    "emitted": 4,
+    "notifications": 2,
+    "raw": 5
+  }
+}

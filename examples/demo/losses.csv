@@ -1,0 +1,4 @@
+job_id,incident_id,loss_s,label_s
+alpha,I1,7200,8700
+beta,I1,7500,
+gamma,I2,11100,11400

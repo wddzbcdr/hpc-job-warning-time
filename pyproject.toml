@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hpc-job-warning-time"
+version = "0.1.0"
+description = "Evaluate warning lead times, incident coverage and checkpoint costs for running jobs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+hpc-warning-time = "warningtime.__main__:main"
+
+[tool.setuptools]
+packages = ["warningtime"]
