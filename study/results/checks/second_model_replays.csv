@@ -1,0 +1,179 @@
+family,racks,rule,choices,candidates,draws,quantity,second,first
+m100_seed0,False,,36,108,1000,events: share of the choices with a random deployment,0.6922222222222222,0.6922777777777778
+m100_seed0,False,,36,108,1000,events: the same in the worst choice,1.0,1.0
+m100_seed0,False,,36,108,1000,events: at least one wrong choice,1.0,1.0
+m100_seed0,False,,36,108,1000,jobs: share of the choices with a random deployment,0.0124722222222222,0.0132777777777777
+m100_seed0,False,,36,108,1000,jobs: the same in the worst choice,0.063,0.079
+m100_seed0,False,,36,108,1000,jobs: at least one wrong choice,0.377,0.396
+m100_seed0,False,,36,108,1000,test 1: share of the choices with a random deployment,0.0054722222222222,0.0059722222222222
+m100_seed0,False,,36,108,1000,test 1: the same in the worst choice,0.022,0.03
+m100_seed0,False,,36,108,1000,test 1: at least one wrong choice,0.185,0.199
+m100_seed0,False,,36,108,1000,tests 1 and 2: share of the choices with a random deployment,0.0,0.0
+m100_seed0,False,,36,108,1000,tests 1 and 2: the same in the worst choice,0.0,0.0
+m100_seed0,False,,36,108,1000,tests 1 and 2: at least one wrong choice,0.0,0.0
+m100_seed0,False,,36,108,1000,incidents reached by random warnings divided by the Poisson mean,1.1092155476637378,1.1096101739436888
+m100_seed1,False,,36,108,1000,events: share of the choices with a random deployment,0.4944722222222222,0.4957777777777777
+m100_seed1,False,,36,108,1000,events: the same in the worst choice,1.0,1.0
+m100_seed1,False,,36,108,1000,events: at least one wrong choice,1.0,1.0
+m100_seed1,False,,36,108,1000,jobs: share of the choices with a random deployment,0.0090277777777777,0.0081388888888888
+m100_seed1,False,,36,108,1000,jobs: the same in the worst choice,0.05,0.053
+m100_seed1,False,,36,108,1000,jobs: at least one wrong choice,0.292,0.246
+m100_seed1,False,,36,108,1000,test 1: share of the choices with a random deployment,0.0039722222222222,0.0031944444444444
+m100_seed1,False,,36,108,1000,test 1: the same in the worst choice,0.031,0.013
+m100_seed1,False,,36,108,1000,test 1: at least one wrong choice,0.137,0.106
+m100_seed1,False,,36,108,1000,tests 1 and 2: share of the choices with a random deployment,0.0,0.0
+m100_seed1,False,,36,108,1000,tests 1 and 2: the same in the worst choice,0.0,0.0
+m100_seed1,False,,36,108,1000,tests 1 and 2: at least one wrong choice,0.0,0.0
+m100_seed1,False,,36,108,1000,incidents reached by random warnings divided by the Poisson mean,1.1283448128802094,1.1186488422893326
+m100_seed2,False,,36,108,1000,events: share of the choices with a random deployment,0.5164166666666666,0.5175
+m100_seed2,False,,36,108,1000,events: the same in the worst choice,1.0,1.0
+m100_seed2,False,,36,108,1000,events: at least one wrong choice,1.0,1.0
+m100_seed2,False,,36,108,1000,jobs: share of the choices with a random deployment,0.0138055555555555,0.0131666666666666
+m100_seed2,False,,36,108,1000,jobs: the same in the worst choice,0.057,0.061
+m100_seed2,False,,36,108,1000,jobs: at least one wrong choice,0.412,0.392
+m100_seed2,False,,36,108,1000,test 1: share of the choices with a random deployment,0.0020555555555555,0.0021944444444444
+m100_seed2,False,,36,108,1000,test 1: the same in the worst choice,0.02,0.022
+m100_seed2,False,,36,108,1000,test 1: at least one wrong choice,0.072,0.079
+m100_seed2,False,,36,108,1000,tests 1 and 2: share of the choices with a random deployment,0.0,0.0
+m100_seed2,False,,36,108,1000,tests 1 and 2: the same in the worst choice,0.0,0.0
+m100_seed2,False,,36,108,1000,tests 1 and 2: at least one wrong choice,0.0,0.0
+m100_seed2,False,,36,108,1000,incidents reached by random warnings divided by the Poisson mean,1.117030694130282,1.107797174279613
+mira_models,False,,18,54,1000,jobs: share of the choices with a random deployment,0.0042222222222222,0.004
+mira_models,False,,18,54,1000,jobs: the same in the worst choice,0.023,0.027
+mira_models,False,,18,54,1000,jobs: at least one wrong choice,0.075,0.072
+mira_models,False,,18,54,1000,test 1: share of the choices with a random deployment,0.0002777777777777,0.0002222222222222
+mira_models,False,,18,54,1000,test 1: the same in the worst choice,0.002,0.002
+mira_models,False,,18,54,1000,test 1: at least one wrong choice,0.005,0.004
+mira_models,False,,18,54,1000,incidents reached by random warnings divided by the Poisson mean,1.031749061046319,1.0329869787927424
+theta_models,False,,18,54,1000,jobs: share of the choices with a random deployment,0.0001666666666666,0.0015555555555555
+theta_models,False,,18,54,1000,jobs: the same in the worst choice,0.001,0.012
+theta_models,False,,18,54,1000,jobs: at least one wrong choice,0.003,0.028
+theta_models,False,,18,54,1000,test 1: share of the choices with a random deployment,0.0,0.0
+theta_models,False,,18,54,1000,test 1: the same in the worst choice,0.0,0.0
+theta_models,False,,18,54,1000,test 1: at least one wrong choice,0.0,0.0
+theta_models,False,,18,54,1000,incidents reached by random warnings divided by the Poisson mean,0.9951951663244956,1.108488537715571
+stampede,False,,18,54,1000,jobs: share of the choices with a random deployment,0.0068888888888888,0.007
+stampede,False,,18,54,1000,jobs: the same in the worst choice,0.037,0.04
+stampede,False,,18,54,1000,jobs: at least one wrong choice,0.115,0.122
+stampede,False,,18,54,1000,test 1: share of the choices with a random deployment,0.0022777777777777,0.0027222222222222
+stampede,False,,18,54,1000,test 1: the same in the worst choice,0.024,0.028
+stampede,False,,18,54,1000,test 1: at least one wrong choice,0.041,0.049
+stampede,False,,18,54,1000,incidents reached by random warnings divided by the Poisson mean,0.5508820386778641,0.5179786377563627
+theta_models,False,first program,18,54,1000,jobs: share of the choices with a random deployment,0.0016666666666666,0.0015555555555555
+theta_models,False,first program,18,54,1000,jobs: the same in the worst choice,0.012,0.012
+theta_models,False,first program,18,54,1000,jobs: at least one wrong choice,0.03,0.028
+theta_models,False,first program,18,54,1000,test 1: share of the choices with a random deployment,0.0001111111111111,0.0
+theta_models,False,first program,18,54,1000,test 1: the same in the worst choice,0.001,0.0
+theta_models,False,first program,18,54,1000,test 1: at least one wrong choice,0.002,0.0
+theta_models,False,first program,18,54,1000,incidents reached by random warnings divided by the Poisson mean,1.1081241641992496,1.108488537715571
+stampede,False,first program,18,54,1000,jobs: share of the choices with a random deployment,0.0068888888888888,0.007
+stampede,False,first program,18,54,1000,jobs: the same in the worst choice,0.037,0.04
+stampede,False,first program,18,54,1000,jobs: at least one wrong choice,0.115,0.122
+stampede,False,first program,18,54,1000,test 1: share of the choices with a random deployment,0.0022777777777777,0.0027222222222222
+stampede,False,first program,18,54,1000,test 1: the same in the worst choice,0.024,0.028
+stampede,False,first program,18,54,1000,test 1: at least one wrong choice,0.041,0.049
+stampede,False,first program,18,54,1000,incidents reached by random warnings divided by the Poisson mean,0.5251939145766632,0.5179786377563627
+m100_seed0,True,,36,108,1000,events: share of the choices with a random deployment,0.6919722222222222,0.6918611111111111
+m100_seed0,True,,36,108,1000,events: the same in the worst choice,1.0,1.0
+m100_seed0,True,,36,108,1000,events: at least one wrong choice,1.0,1.0
+m100_seed0,True,,36,108,1000,jobs: share of the choices with a random deployment,0.0130833333333333,0.0114166666666666
+m100_seed0,True,,36,108,1000,jobs: the same in the worst choice,0.076,0.053
+m100_seed0,True,,36,108,1000,jobs: at least one wrong choice,0.366,0.341
+m100_seed0,True,,36,108,1000,test 1: share of the choices with a random deployment,0.0052222222222222,0.0053888888888888
+m100_seed0,True,,36,108,1000,test 1: the same in the worst choice,0.022,0.021
+m100_seed0,True,,36,108,1000,test 1: at least one wrong choice,0.164,0.174
+m100_seed0,True,,36,108,1000,tests 1 and 2: share of the choices with a random deployment,0.0,0.0
+m100_seed0,True,,36,108,1000,tests 1 and 2: the same in the worst choice,0.0,0.0
+m100_seed0,True,,36,108,1000,tests 1 and 2: at least one wrong choice,0.0,0.0
+m100_seed0,True,,36,108,1000,incidents reached by random warnings divided by the Poisson mean,1.103690779744536,1.100928395784943
+m100_seed1,True,,36,108,1000,events: share of the choices with a random deployment,0.4984166666666667,0.4995833333333333
+m100_seed1,True,,36,108,1000,events: the same in the worst choice,1.0,1.0
+m100_seed1,True,,36,108,1000,events: at least one wrong choice,1.0,1.0
+m100_seed1,True,,36,108,1000,jobs: share of the choices with a random deployment,0.0071944444444444,0.0071111111111111
+m100_seed1,True,,36,108,1000,jobs: the same in the worst choice,0.039,0.048
+m100_seed1,True,,36,108,1000,jobs: at least one wrong choice,0.239,0.223
+m100_seed1,True,,36,108,1000,test 1: share of the choices with a random deployment,0.0029166666666666,0.0028333333333333
+m100_seed1,True,,36,108,1000,test 1: the same in the worst choice,0.017,0.025
+m100_seed1,True,,36,108,1000,test 1: at least one wrong choice,0.102,0.096
+m100_seed1,True,,36,108,1000,tests 1 and 2: share of the choices with a random deployment,0.0,0.0
+m100_seed1,True,,36,108,1000,tests 1 and 2: the same in the worst choice,0.0,0.0
+m100_seed1,True,,36,108,1000,tests 1 and 2: at least one wrong choice,0.0,0.0
+m100_seed1,True,,36,108,1000,incidents reached by random warnings divided by the Poisson mean,1.1011580718116551,1.0976092198306844
+m100_seed2,True,,36,108,1000,events: share of the choices with a random deployment,0.5151944444444444,0.5173333333333333
+m100_seed2,True,,36,108,1000,events: the same in the worst choice,1.0,1.0
+m100_seed2,True,,36,108,1000,events: at least one wrong choice,1.0,1.0
+m100_seed2,True,,36,108,1000,jobs: share of the choices with a random deployment,0.0133611111111111,0.0141666666666666
+m100_seed2,True,,36,108,1000,jobs: the same in the worst choice,0.06,0.063
+m100_seed2,True,,36,108,1000,jobs: at least one wrong choice,0.382,0.406
+m100_seed2,True,,36,108,1000,test 1: share of the choices with a random deployment,0.0018611111111111,0.0022777777777777
+m100_seed2,True,,36,108,1000,test 1: the same in the worst choice,0.017,0.023
+m100_seed2,True,,36,108,1000,test 1: at least one wrong choice,0.067,0.079
+m100_seed2,True,,36,108,1000,tests 1 and 2: share of the choices with a random deployment,0.0,0.0
+m100_seed2,True,,36,108,1000,tests 1 and 2: the same in the worst choice,0.0,0.0
+m100_seed2,True,,36,108,1000,tests 1 and 2: at least one wrong choice,0.0,0.0
+m100_seed2,True,,36,108,1000,incidents reached by random warnings divided by the Poisson mean,1.1114004990993835,1.112751745906804
+mira_models,True,,18,54,1000,jobs: share of the choices with a random deployment,0.0017222222222222,0.0031111111111111
+mira_models,True,,18,54,1000,jobs: the same in the worst choice,0.013,0.027
+mira_models,True,,18,54,1000,jobs: at least one wrong choice,0.031,0.054
+mira_models,True,,18,54,1000,test 1: share of the choices with a random deployment,0.0001666666666666,0.0001666666666666
+mira_models,True,,18,54,1000,test 1: the same in the worst choice,0.002,0.003
+mira_models,True,,18,54,1000,test 1: at least one wrong choice,0.003,0.003
+mira_models,True,,18,54,1000,incidents reached by random warnings divided by the Poisson mean,0.5945067400030528,0.5928518394369351
+theta_models,True,,18,54,1000,jobs: share of the choices with a random deployment,0.0001111111111111,0.0010555555555555
+theta_models,True,,18,54,1000,jobs: the same in the worst choice,0.002,0.012
+theta_models,True,,18,54,1000,jobs: at least one wrong choice,0.002,0.019
+theta_models,True,,18,54,1000,test 1: share of the choices with a random deployment,0.0,0.0
+theta_models,True,,18,54,1000,test 1: the same in the worst choice,0.0,0.0
+theta_models,True,,18,54,1000,test 1: at least one wrong choice,0.0,0.0
+theta_models,True,,18,54,1000,incidents reached by random warnings divided by the Poisson mean,0.957670052582294,1.0718046981212368
+stampede,True,,18,54,1000,jobs: share of the choices with a random deployment,0.0073888888888888,0.0058333333333333
+stampede,True,,18,54,1000,jobs: the same in the worst choice,0.036,0.03
+stampede,True,,18,54,1000,jobs: at least one wrong choice,0.121,0.1
+stampede,True,,18,54,1000,test 1: share of the choices with a random deployment,0.0022222222222222,0.0022222222222222
+stampede,True,,18,54,1000,test 1: the same in the worst choice,0.023,0.02
+stampede,True,,18,54,1000,test 1: at least one wrong choice,0.038,0.035
+stampede,True,,18,54,1000,incidents reached by random warnings divided by the Poisson mean,0.5718758862935661,0.5309313636144978
+theta_models,True,first program,18,54,1000,jobs: share of the choices with a random deployment,0.0014444444444444,0.0010555555555555
+theta_models,True,first program,18,54,1000,jobs: the same in the worst choice,0.012,0.012
+theta_models,True,first program,18,54,1000,jobs: at least one wrong choice,0.026,0.019
+theta_models,True,first program,18,54,1000,test 1: share of the choices with a random deployment,0.0,0.0
+theta_models,True,first program,18,54,1000,test 1: the same in the worst choice,0.0,0.0
+theta_models,True,first program,18,54,1000,test 1: at least one wrong choice,0.0,0.0
+theta_models,True,first program,18,54,1000,incidents reached by random warnings divided by the Poisson mean,1.0715689270224256,1.0718046981212368
+stampede,True,first program,18,54,1000,jobs: share of the choices with a random deployment,0.0073333333333333,0.0058333333333333
+stampede,True,first program,18,54,1000,jobs: the same in the worst choice,0.036,0.03
+stampede,True,first program,18,54,1000,jobs: at least one wrong choice,0.12,0.1
+stampede,True,first program,18,54,1000,test 1: share of the choices with a random deployment,0.0021666666666666,0.0022222222222222
+stampede,True,first program,18,54,1000,test 1: the same in the worst choice,0.023,0.02
+stampede,True,first program,18,54,1000,test 1: at least one wrong choice,0.037,0.035
+stampede,True,first program,18,54,1000,incidents reached by random warnings divided by the Poisson mean,0.548056779681962,0.5309313636144978
+mira,True,,6,165,1000,events: share of the choices with a random deployment,0.9126666666666666,0.9145
+mira,True,,6,165,1000,events: the same in the worst choice,0.924,0.931
+mira,True,,6,165,1000,events: at least one wrong choice,0.924,0.931
+mira,True,,6,165,1000,jobs: share of the choices with a random deployment,0.1596666666666666,0.1565
+mira,True,,6,165,1000,jobs: the same in the worst choice,0.201,0.197
+mira,True,,6,165,1000,jobs: at least one wrong choice,0.201,0.197
+mira,True,,6,165,1000,test 1: share of the choices with a random deployment,0.0,0.0
+mira,True,,6,165,1000,test 1: the same in the worst choice,0.0,0.0
+mira,True,,6,165,1000,test 1: at least one wrong choice,0.0,0.0
+mira,True,,6,165,1000,incidents reached by random warnings divided by the Poisson mean,0.9675470538266252,0.963484967716792
+theta,True,,6,142,1000,events: share of the choices with a random deployment,0.066,0.054
+theta,True,,6,142,1000,events: the same in the worst choice,0.133,0.122
+theta,True,,6,142,1000,events: at least one wrong choice,0.133,0.122
+theta,True,,6,142,1000,jobs: share of the choices with a random deployment,0.151,0.1493333333333333
+theta,True,,6,142,1000,jobs: the same in the worst choice,0.217,0.215
+theta,True,,6,142,1000,jobs: at least one wrong choice,0.217,0.215
+theta,True,,6,142,1000,test 1: share of the choices with a random deployment,0.0,0.0
+theta,True,,6,142,1000,test 1: the same in the worst choice,0.0,0.0
+theta,True,,6,142,1000,test 1: at least one wrong choice,0.0,0.0
+theta,True,,6,142,1000,incidents reached by random warnings divided by the Poisson mean,0.978906358418486,0.9796974722624056
+intrepid,True,,6,44,1000,events: share of the choices with a random deployment,0.1858333333333333,0.1991666666666667
+intrepid,True,,6,44,1000,events: the same in the worst choice,0.37,0.396
+intrepid,True,,6,44,1000,events: at least one wrong choice,0.37,0.396
+intrepid,True,,6,44,1000,jobs: share of the choices with a random deployment,0.2998333333333333,0.296
+intrepid,True,,6,44,1000,jobs: the same in the worst choice,0.42,0.413
+intrepid,True,,6,44,1000,jobs: at least one wrong choice,0.42,0.413
+intrepid,True,,6,44,1000,test 1: share of the choices with a random deployment,0.0,0.0
+intrepid,True,,6,44,1000,test 1: the same in the worst choice,0.0,0.0
+intrepid,True,,6,44,1000,test 1: at least one wrong choice,0.0,0.0
+intrepid,True,,6,44,1000,incidents reached by random warnings divided by the Poisson mean,0.8449307490118746,0.8440159917953329

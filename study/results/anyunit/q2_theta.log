@@ -1,0 +1,39 @@
+job lookup equals the stored one True 8814
+theta selection incidents 272 events that hit no job 35 rules 142
+recall 0.1 152 s
+        test1_useful  both_useful  both_useless  both_real  test1_useless   hits       saved        low      spent     less  less_spent
+budget                                                                                                                                 
+0.10           0.990        0.990           0.0        0.0            0.0  22.05  114378.453  53793.526  10062.177  146.047     859.715
+0.25           0.995        0.995           0.0        0.0            0.0  21.11  113332.160  52573.828   9630.026   86.477     793.723
+0.50           0.975        0.975           0.0        0.0            0.0  21.35  116112.615  53737.938  10148.597  160.369     775.750
+1.00           0.985        0.985           0.0        0.0            0.0  21.32  110942.337  51821.273   9733.448   97.205     787.910
+recall 0.2 224 s
+        test1_useful  both_useful  both_useless  both_real  test1_useless    hits       saved         low      spent     less  less_spent
+budget                                                                                                                                   
+0.10             1.0          1.0           0.0        0.0            0.0  42.555  219205.769  129354.098  19334.720  536.023    1488.795
+0.25             1.0          1.0           0.0        0.0            0.0  43.075  231539.777  136140.184  19963.636  549.105    1613.596
+0.50             1.0          1.0           0.0        0.0            0.0  42.615  225664.132  133193.085  19375.902  567.672    1415.949
+1.00             1.0          1.0           0.0        0.0            0.0  42.790  225525.214  133663.848  19486.580  472.351    1719.069
+recall 0.4 307 s
+        test1_useful  both_useful  both_useless  both_real  test1_useless    hits       saved         low      spent      less  less_spent
+budget                                                                                                                                    
+0.10             1.0          1.0           0.0        0.0            0.0  72.545  387051.777  260151.020  33216.799  1181.913    3211.957
+0.25             1.0          1.0           0.0        0.0            0.0  85.670  451052.245  312737.167  39312.773  1125.652    3211.038
+0.50             1.0          1.0           0.0        0.0            0.0  85.295  449029.280  310451.168  39125.923  1622.464    3192.631
+1.00             1.0          1.0           0.0        0.0            0.0  86.455  459580.414  319329.111  39558.625  1038.423    3122.127
+recall 0.8 414 s
+        test1_useful  both_useful  both_useless  both_real  test1_useless     hits       saved         low      spent      less  less_spent
+budget                                                                                                                                     
+0.10             1.0          1.0           0.0        0.0            0.0   72.925  380591.487  256037.036  32777.227  1176.586    6501.519
+0.25             1.0          1.0           0.0        0.0            0.0  170.610  901259.455  698237.486  78445.355  2199.012    6481.070
+0.50             1.0          1.0           0.0        0.0            0.0  170.915  901104.390  698649.231  78125.064  1748.800    6269.466
+1.00             1.0          1.0           0.0        0.0            0.0  170.570  899414.681  696525.578  77484.748  2330.262    6559.228
+units held by lost jobs, from the job table and from the matrix 290064 276706 largest 4380 4164 of 4392
+check without a shift NIC CORRECTABLE_MEMORY 26880 c=1 [8] [10.996] [8.0, 10.995956834849215] 439 s
+theta budget 0.1 rules 107 | each rule at .05 0.012 | test 1 0.0 | both tests 0.0
+theta budget 0.25 rules 125 | each rule at .05 0.029 | test 1 0.0 | both tests 0.0
+theta budget 0.5 rules 132 | each rule at .05 0.042 | test 1 0.0 | both tests 0.0
+theta budget 1 rules 133 | each rule at .05 0.044 | test 1 0.0 | both tests 0.0
+theta budget 2 rules 138 | each rule at .05 0.051 | test 1 0.0 | both tests 0.0
+theta budget 5 rules 142 | each rule at .05 0.059 | test 1 0.0 | both tests 0.0
+done 439 s

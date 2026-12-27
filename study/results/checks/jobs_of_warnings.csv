@@ -1,0 +1,28 @@
+system,result,warnings
+mira,same,120185
+mira,part,13514
+mira,no place,1284
+mira,other,43
+mira,missed,0
+mira,idle,113438
+mira,"silent, job",281
+mira,silent,1334
+mira,no size,48
+theta,same,87035
+theta,part,0
+theta,no place,0
+theta,other,5
+theta,missed,5
+theta,idle,2
+theta,"silent, job",197208
+theta,silent,147591
+theta,no size,0
+intrepid,same,5654
+intrepid,part,48245
+intrepid,no place,0
+intrepid,other,0
+intrepid,missed,0
+intrepid,idle,552
+intrepid,"silent, job",35054
+intrepid,silent,8930
+intrepid,no size,0

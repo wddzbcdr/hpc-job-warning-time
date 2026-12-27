@@ -1,0 +1,49 @@
+mira: jobs 865, incidents 760, first part 459, last part 301
+share of events that hit a job 0.021, recall ratio needed 45.52, break-even precision 0.0342 without and 0.0726 with a checkpoint every 8 hours
+system  budget  candidates      standard          pick  hits  later  expected  saved     spent  checkpoints  alerts  notifications   days
+  mira    0.10         137        events  00061010 c=1     0      0      0.00    0.0      0.00            0       2              1 1010.4
+  mira    0.10         137          jobs 00010010 c=30     2      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    0.10         137        test 1          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    0.10         137 tests 1 and 2          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    0.25         149        events  00061010 c=1     0      0      0.00    0.0      0.00            0       2              1 1010.4
+  mira    0.25         149          jobs 00080013 c=10     6      0      1.27    0.0 387729.91          298     650            227 1010.4
+  mira    0.25         149        test 1          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    0.25         149 tests 1 and 2          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    0.50         152        events  00061010 c=1     0      0      0.00    0.0      0.00            0       2              1 1010.4
+  mira    0.50         152          jobs 00080013 c=10     6      0      1.27    0.0 387729.91          298     650            227 1010.4
+  mira    0.50         152        test 1          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    0.50         152 tests 1 and 2          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    1.00         153        events  00061010 c=1     0      0      0.00    0.0      0.00            0       2              1 1010.4
+  mira    1.00         153          jobs 00080013 c=10     6      0      1.27    0.0 387729.91          298     650            227 1010.4
+  mira    1.00         153        test 1          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    1.00         153 tests 1 and 2          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    2.00         163        events  00061010 c=1     0      0      0.00    0.0      0.00            0       2              1 1010.4
+  mira    2.00         163          jobs 00080013 c=10     6      0      1.27    0.0 387729.91          298     650            227 1010.4
+  mira    2.00         163        test 1          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    2.00         163 tests 1 and 2          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    5.00         165        events  00061010 c=1     0      0      0.00    0.0      0.00            0       2              1 1010.4
+  mira    5.00         165          jobs 00080013 c=10     6      0      1.27    0.0 387729.91          298     650            227 1010.4
+  mira    5.00         165        test 1          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    5.00         165 tests 1 and 2          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+last part: checkpoints every 8 hours cost 0.473% of the node-hours used, failures still destroy 0.878%
+verdict
+not proven      139
+not worth it     26
+               hits  jobs  expected       p  notifications        saved    saved_low    saved_high         spent  gate1  gate2       verdict
+name                                                                                                                                        
+00080013 c=10     6     6    1.2105  0.0016            340  182970.0866   12836.3262  5.414943e+05  1.936632e+05  False  False    not proven
+00080013 c=30     5     5    1.1064  0.0056            170  204611.8201   14952.6268  5.992623e+05  4.382465e+04  False  False    not proven
+00010010 c=10     2     2    0.1875  0.0155             36   10079.6691    1002.8884  6.959772e+04  1.082072e+04  False  False    not proven
+00010010 c=3      2     2    0.1875  0.0155             41   10079.6691    1002.8884  6.959772e+04  1.152123e+04  False  False    not proven
+00010010 c=30     2     2    0.1875  0.0155             28   12462.4246    1161.5796  7.383250e+04  3.123883e+03  False  False    not proven
+00010010 c=1      2     2    0.1979  0.0172             82   20425.7742    4277.3258  8.382070e+04  3.647151e+04  False  False    not proven
+00080015 c=1      1     1    0.1354  0.1266            874   48270.0816    9593.4234  1.388199e+05  8.787227e+05  False  False  not worth it
+00040108 c=30     7     7    4.4926  0.1680           1519  233809.3131   80291.7089  4.728383e+05  1.290302e+06  False  False  not worth it
+00040108 c=10     7     7    4.6329  0.1863           1730  225988.5863   79650.3025  4.535605e+05  1.510884e+06  False  False  not worth it
+00040108 c=3      9     9    6.3224  0.1878           2146  231756.4684   87009.8160  4.537600e+05  1.954856e+06  False  False  not worth it
+00010011 c=1      5     5    3.3333  0.2435             34  105412.0218   31468.1910  2.380802e+05  1.072518e+05  False  False    not proven
+00090201 c=1      8     8    6.1678  0.2794           2121  120021.9470   58541.2962  2.250614e+05  4.165969e+06  False  False  not worth it
+0008002E c=3      1     1    0.3333  0.2835            268    1361.4061     200.4963  5.813723e+04  6.652355e+05  False  False  not worth it
+00070218 c=1      1     1    0.5000  0.3935            499   50647.0400    8926.3591  1.470453e+05  8.909255e+04  False  False    not proven
+00080018 c=1     13    13   12.2654  0.4544           4846  854007.4536  501781.4546  1.302020e+06  4.961496e+06  False  False  not worth it
+only one test passed: none

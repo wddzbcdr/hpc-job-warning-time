@@ -1,0 +1,10 @@
+what,limit_min,value,jobs
+share of jobs,1440.0,0.13468859716265424,3187768
+share of jobs,120.0,0.10217964418991596,3187768
+share of jobs,60.0,0.09933596171365043,3187768
+share of jobs,2880.0,0.09056242486906199,3187768
+share of jobs,30.0,0.06344062679592744,3187768
+share of jobs,10.0,0.05040642857322114,3187768
+"run time of TIMEOUT jobs / limit, quantile 0.05",,1.000011574074074,321167
+"run time of TIMEOUT jobs / limit, quantile 0.5",,1.0005555555555554,321167
+"run time of TIMEOUT jobs / limit, quantile 0.95",,1.0419444444444446,321167

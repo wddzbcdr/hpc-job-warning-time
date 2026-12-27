@@ -1,0 +1,9 @@
+records 9916361 without a node name 0
+kept 9916361 months 80 nodes 4506
+{0: 9907565, 1: 8070, 2: 726}
+rows 540615 repeated job ids 0
+jobs 540615 ends before start 0
+
+real	1m21.053s
+user	0m52.872s
+sys	0m5.116s

@@ -1,0 +1,8 @@
+quantity,value
+silent nodes of jobs that ended as NODE_FAIL,1236
+of them alive after the last heartbeat,17
+jobs with such a node,17
+"silences that end with a new boot time, with a job at the last heartbeat",2204
+"of these silences, alive after the last heartbeat",926
+"of these silences, with a job that ended as NODE_FAIL",970
+with such a job and alive,7

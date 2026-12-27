@@ -1,0 +1,8 @@
+# s2_lisa.py, SHA-256 of the script 5e9a4bbc29080cb8, exit code 0
+NODE_FAIL jobs 1768 ending inside the telemetry 1586 median nodes per slot 336.0
+with a node in the telemetry 1564
+fleet-wide gaps, undetermined 0
+== addendum H: jobs 1564, incidents 80, with a visible loss 0.163 (0.09-0.25), jobs with visible loss 0.031
+E-S by incident: n 13 median 2.27 (-0.02-6.58) 10-90% -0.31-11.41 {5: 0.385, 10: 0.154, 15: 0.077, 30: 0.077, 60: 0.077}
+== sensitivity: nodes that never came back count as lost: jobs 1564, incidents 84, with a visible loss 0.202 (0.12-0.29), jobs with visible loss 0.033
+E-S by incident: n 17 median 5.75 (0.03-126.22) 10-90% -0.22-3742.83 {5: 0.529, 10: 0.353, 15: 0.294, 30: 0.294, 60: 0.294}

@@ -1,0 +1,25 @@
+system,budget,candidates,standard,pick,hits,later,expected,saved,spent
+intrepid,0.1,23,events,none,0,0,0.0,0.0,0.0
+intrepid,0.1,23,jobs,none,0,0,0.0,0.0,0.0
+intrepid,0.1,23,test 1,none,0,0,0.0,0.0,0.0
+intrepid,0.1,23,tests 1 and 2,none,0,0,0.0,0.0,0.0
+intrepid,0.25,27,events,none,0,0,0.0,0.0,0.0
+intrepid,0.25,27,jobs,none,0,0,0.0,0.0,0.0
+intrepid,0.25,27,test 1,none,0,0,0.0,0.0,0.0
+intrepid,0.25,27,tests 1 and 2,none,0,0,0.0,0.0,0.0
+intrepid,0.5,32,events,none,0,0,0.0,0.0,0.0
+intrepid,0.5,32,jobs,none,0,0,0.0,0.0,0.0
+intrepid,0.5,32,test 1,none,0,0,0.0,0.0,0.0
+intrepid,0.5,32,tests 1 and 2,none,0,0,0.0,0.0,0.0
+intrepid,1.0,34,events,none,0,0,0.0,0.0,0.0
+intrepid,1.0,34,jobs,none,0,0,0.0,0.0,0.0
+intrepid,1.0,34,test 1,none,0,0,0.0,0.0,0.0
+intrepid,1.0,34,tests 1 and 2,none,0,0,0.0,0.0,0.0
+intrepid,2.0,38,events,none,0,0,0.0,0.0,0.0
+intrepid,2.0,38,jobs,none,0,0,0.0,0.0,0.0
+intrepid,2.0,38,test 1,none,0,0,0.0,0.0,0.0
+intrepid,2.0,38,tests 1 and 2,none,0,0,0.0,0.0,0.0
+intrepid,5.0,44,events,none,0,0,0.0,0.0,0.0
+intrepid,5.0,44,jobs,none,0,0,0.0,0.0,0.0
+intrepid,5.0,44,test 1,none,0,0,0.0,0.0,0.0
+intrepid,5.0,44,tests 1 and 2,none,0,0,0.0,0.0,0.0

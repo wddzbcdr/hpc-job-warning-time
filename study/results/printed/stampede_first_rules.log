@@ -1,0 +1,28 @@
+# k1_stampede.py, SHA-256 of the script 6b864c5382141608, exit code 0
+NODE_FAIL jobs with samples 4770 single node 686 multi-node with a silent host 972
+period ['2013-02-12', '2016-03-27', '2018-04-26'] median hosts per slot, selection 970 test 646
+incidents: selection 571 test 108 jobs 1298 360
+ lead  jobs  incidents    lo    hi  work
+    5 0.902      0.829 0.799 0.855 0.986
+   15 0.858      0.755 0.720 0.786 0.960
+   30 0.811      0.696 0.660 0.728 0.925
+   60 0.747      0.635 0.597 0.670 0.861
+break-even precision 0.0102
+rules 32 within the largest budget 2
+             hits  jobs  expected       p  notifications       saved  saved_low      spent    rate  later_inc  later_exp  later_p  later_saved  later_spent  later_net
+name                                                                                                                                                                  
+block>=0.02     9    44    5.7045  0.1238           5633  10975.4444  2106.4143  3896.9248  4.9425        0.0     0.5455      1.0          0.0      69.6510   -69.6510
+block>=0.05     3    22    1.6454  0.2284           1559  10567.4133  1729.5152   849.9059  1.3679        0.0     0.2605      1.0          0.0      14.2338   -14.2338
+ budget  candidates      standard pick  later_inc  later_exp  later_p  later_saved  later_spent  later_net
+      2           1      per rule none          0          0        1            0            0          0
+      2           1        test 1 none          0          0        1            0            0          0
+      2           1 tests 1 and 2 none          0          0        1            0            0          0
+      5           2      per rule none          0          0        1            0            0          0
+      5           2        test 1 none          0          0        1            0            0          0
+      5           2 tests 1 and 2 none          0          0        1            0            0          0
+{'not proven': 2}
+false deployments
+        per rule  test 1  tests 1 and 2
+budget                                 
+2            0.0     0.0            0.0
+5            0.0     0.0            0.0

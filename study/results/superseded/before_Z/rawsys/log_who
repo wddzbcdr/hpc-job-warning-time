@@ -1,0 +1,23 @@
+months 29 pairs 23499 with readings in the last 90 minutes 12859 | losses 1114 incidents 67 of 68
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+floors [0.0007999999797903001, 0.00019999999494757503, 0.00039999998989515007, 0.00039999998989515007, 0.00019999999494757503, 9.999999747378752e-05, 0.0015999999595806003, 0.013899999670684338]
+band     12 h  15-90   2-10    6 h
+series                            
+avail   0.458  0.478  0.509  0.470
+idle    0.580  0.560  0.558  0.599
+load    0.461  0.476  0.451  0.448
+net     0.411  0.499  0.498  0.538
+procs   0.373  0.463  0.459  0.428
+swap    0.465  0.480  0.494  0.455
+system  0.435  0.498  0.519  0.503
+wio     0.500  0.500  0.500  0.500
+     band series  incidents  auroc     lo     hi
+0    12 h  avail         29  0.458  0.361  0.553
+2    12 h   load         28  0.461  0.362  0.565
+8   15-90  avail        105  0.478  0.432  0.524
+10  15-90   load        103  0.476  0.428  0.524
+16   2-10  avail        127  0.509  0.464  0.556
+18   2-10   load        126  0.451  0.406  0.497
+24    6 h  avail         45  0.470  0.404  0.539
+26    6 h   load         45  0.448  0.375  0.523

@@ -1,0 +1,21 @@
+job half-hours with a score 13914212 jobs 1176440 of 1595683 18 s
+cells 16194339 longest job 330 lost jobs selection/later 398 854 nodes hit 37742
+mean risk per hour (selection) 0.0005513924834364021 later 0.0006992339449530662 20 s
+single 6 25 s
+nodes 30 s
+elapsed 36 s
+job 43 s
+both 48 s
+  system    period                        policy  factor  spent  lost  saving     lo     hi
+stampede selection               single interval     6.0  0.038 0.065   0.000  0.000  0.000
+stampede selection cost only (same risk for all)     2.0  0.030 0.075  -0.023 -0.088  0.046
+stampede selection                         nodes     1.4  0.034 0.065   0.031 -0.008  0.070
+stampede selection                       elapsed     1.4  0.020 0.079   0.040 -0.048  0.129
+stampede selection                   nodes x job     1.4  0.033 0.064   0.054  0.021  0.089
+stampede selection                  nodes x both     1.4  0.034 0.065   0.048  0.019  0.075
+stampede     later               single interval     6.0  0.039 0.128   0.000  0.000  0.000
+stampede     later cost only (same risk for all)     2.0  0.032 0.157  -0.131 -0.279 -0.020
+stampede     later                         nodes     1.4  0.039 0.144  -0.093 -0.200  0.021
+stampede     later                       elapsed     1.4  0.022 0.186  -0.244 -0.419 -0.056
+stampede     later                   nodes x job     1.4  0.035 0.144  -0.069 -0.168  0.054
+stampede     later                  nodes x both     1.4  0.035 0.145  -0.077 -0.175  0.043

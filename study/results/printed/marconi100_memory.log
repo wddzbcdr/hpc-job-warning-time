@@ -1,0 +1,5 @@
+# aa0_quant.py, SHA-256 of the script 62d7632392a0e7e5, exit code 0
+115 MB 24 s
+busy node-minutes 5590503 share busy 0.475
+quantiles {0: np.float64(0.0404), 0.0001: np.float64(0.2282), 0.001: np.float64(0.271), 0.01: np.float64(0.5576), 0.1: np.float64(0.6174), 0.5: np.float64(0.8628), 0.9: np.float64(0.9313), 1: np.float64(0.9709)}
+idle [0.872 0.95  0.984]

@@ -1,0 +1,30 @@
+scheme,lead,what,value,lo,hi,n
+local,5.0,incidents: job runs and checkpoint fits,0.7587635054021609,0.6914828999781731,0.8221720847429881,154
+local,5.0,"work kept, share of all work lost",0.9860784415286545,,,721
+local,15.0,incidents: job runs and checkpoint fits,0.6177675615700826,0.5431205323038306,0.685574536632835,154
+local,15.0,"work kept, share of all work lost",0.9613087733048303,,,721
+local,30.0,incidents: job runs and checkpoint fits,0.5587807850412893,0.47974036205391246,0.6335783176907127,154
+local,30.0,"work kept, share of all work lost",0.9286764407721458,,,721
+local,60.0,incidents: job runs and checkpoint fits,0.5125209174578922,0.43566607324748075,0.5855633503401361,154
+local,60.0,"work kept, share of all work lost",0.8660998289513062,,,721
+local,,"minutes of one checkpoint: median, largest",0.8,,0.8,721
+partner,5.0,incidents: job runs and checkpoint fits,0.7587635054021609,0.689908531594456,0.8218374849939977,154
+partner,5.0,"work kept, share of all work lost",0.9860784415286545,,,721
+partner,15.0,incidents: job runs and checkpoint fits,0.6177675615700826,0.5434473562152132,0.6922148177452799,154
+partner,15.0,"work kept, share of all work lost",0.9613087733048303,,,721
+partner,30.0,incidents: job runs and checkpoint fits,0.5587807850412893,0.4839161914765906,0.6348096738695479,154
+partner,30.0,"work kept, share of all work lost",0.9286764407721458,,,721
+partner,60.0,incidents: job runs and checkpoint fits,0.5125209174578922,0.43553995461821093,0.5910677680162975,154
+partner,60.0,"work kept, share of all work lost",0.8660998289513062,,,721
+partner,,"minutes of one checkpoint: median, largest",1.6,,1.6,721
+shared,5.0,incidents: job runs and checkpoint fits,0.7587635054021609,0.6916515469824293,0.82350673223835,154
+shared,5.0,"work kept, share of all work lost",0.9860784415286545,,,721
+shared,15.0,incidents: job runs and checkpoint fits,0.6177675615700826,0.54299763087053,0.6917234052711994,154
+shared,15.0,"work kept, share of all work lost",0.9613087733048303,,,721
+shared,30.0,incidents: job runs and checkpoint fits,0.5587807850412893,0.480946333078686,0.6346475408345156,154
+shared,30.0,"work kept, share of all work lost",0.9286764407721458,,,721
+shared,60.0,incidents: job runs and checkpoint fits,0.5125209174578922,0.4360837971552257,0.5906841486594637,154
+shared,60.0,"work kept, share of all work lost",0.8660998289513062,,,721
+shared,,"minutes of one checkpoint: median, largest",0.8,,4.096,721
+-,,lost jobs with two or more nodes lost in the incident,0.13453536754507628,,,721
+-,,lost jobs on a single node,0.6574202496532594,,,721

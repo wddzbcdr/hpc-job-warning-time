@@ -1,0 +1,12 @@
+quantity,value
+months with samples,61
+jobs that ended as NODE_FAIL,4774
+recorded with 0 nodes,159
+"recorded with one node, samples of two",19
+lost nodes,4696
+jobs with a lost node,1658
+incidents,651
+jobs that lost work,4391
+incidents with lost work,1844
+"one node, 30 minutes or more",439
+their incidents (recorded ends),211

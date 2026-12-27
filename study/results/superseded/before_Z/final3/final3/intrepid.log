@@ -1,0 +1,34 @@
+intrepid: jobs 63, incidents 62, first part 36, last part 26
+share of events that hit a job 0.018, recall ratio needed 54.03, break-even precision 0.0182 without and 0.0341 with a checkpoint every 8 hours
+  system  budget  candidates      standard pick  hits  later  expected  saved  spent  checkpoints  alerts  notifications  days
+intrepid    0.10          23        events none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    0.10          23          jobs none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    0.10          23        test 1 none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    0.10          23 tests 1 and 2 none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    0.25          27        events none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    0.25          27          jobs none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    0.25          27        test 1 none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    0.25          27 tests 1 and 2 none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    0.50          32        events none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    0.50          32          jobs none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    0.50          32        test 1 none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    0.50          32 tests 1 and 2 none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    1.00          34        events none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    1.00          34          jobs none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    1.00          34        test 1 none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    1.00          34 tests 1 and 2 none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    2.00          38        events none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    2.00          38          jobs none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    2.00          38        test 1 none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    2.00          38 tests 1 and 2 none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    5.00          44        events none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    5.00          44          jobs none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    5.00          44        test 1 none     0      0       0.0    0.0    0.0            0       0              0 170.4
+intrepid    5.00          44 tests 1 and 2 none     0      0       0.0    0.0    0.0            0       0              0 170.4
+last part: checkpoints every 8 hours cost 0.182% of the node-hours used, failures still destroy 0.472%
+verdict
+not proven      37
+not worth it     7
+Empty DataFrame
+Columns: [hits, jobs, expected, p, notifications, saved, saved_low, saved_high, spent, gate1, gate2, verdict]
+Index: []

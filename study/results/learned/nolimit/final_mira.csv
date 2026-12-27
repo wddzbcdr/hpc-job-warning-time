@@ -1,0 +1,109 @@
+system,candidates,seed,budget,K,standard,pick,later_hits,later_expected,later_saved,later_spent
+mira,models,0,0.1,2,jobs,none,0,0.0,0.0,0.0
+mira,models,0,0.1,2,test 1,none,0,0.0,0.0,0.0
+mira,models,0,0.1,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,0,0.1,139,jobs,none,0,0.0,0.0,0.0
+mira,models and rules,0,0.1,139,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,0,0.1,139,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,0,0.25,2,jobs,none,0,0.0,0.0,0.0
+mira,models,0,0.25,2,test 1,none,0,0.0,0.0,0.0
+mira,models,0,0.25,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,0,0.25,151,jobs,none,0,0.0,0.0,0.0
+mira,models and rules,0,0.25,151,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,0,0.25,151,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,0,0.5,2,jobs,none,0,0.0,0.0,0.0
+mira,models,0,0.5,2,test 1,none,0,0.0,0.0,0.0
+mira,models,0,0.5,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,0,0.5,154,jobs,none,0,0.0,0.0,0.0
+mira,models and rules,0,0.5,154,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,0,0.5,154,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,0,1.0,2,jobs,none,0,0.0,0.0,0.0
+mira,models,0,1.0,2,test 1,none,0,0.0,0.0,0.0
+mira,models,0,1.0,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,0,1.0,155,jobs,00080015 c=1,4,1.8379629629629628,486166.2363104926,599836.4444444443
+mira,models and rules,0,1.0,155,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,0,1.0,155,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,0,2.0,2,jobs,none,0,0.0,0.0,0.0
+mira,models,0,2.0,2,test 1,none,0,0.0,0.0,0.0
+mira,models,0,2.0,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,0,2.0,165,jobs,00080015 c=1,4,1.8379629629629628,486166.2363104926,599836.4444444443
+mira,models and rules,0,2.0,165,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,0,2.0,165,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,0,5.0,2,jobs,none,0,0.0,0.0,0.0
+mira,models,0,5.0,2,test 1,none,0,0.0,0.0,0.0
+mira,models,0,5.0,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,0,5.0,167,jobs,00080015 c=1,4,1.8379629629629628,486166.2363104926,599836.4444444443
+mira,models and rules,0,5.0,167,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,0,5.0,167,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,1,0.1,2,jobs,none,0,0.0,0.0,0.0
+mira,models,1,0.1,2,test 1,none,0,0.0,0.0,0.0
+mira,models,1,0.1,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,1,0.1,139,jobs,none,0,0.0,0.0,0.0
+mira,models and rules,1,0.1,139,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,1,0.1,139,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,1,0.25,2,jobs,none,0,0.0,0.0,0.0
+mira,models,1,0.25,2,test 1,none,0,0.0,0.0,0.0
+mira,models,1,0.25,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,1,0.25,151,jobs,none,0,0.0,0.0,0.0
+mira,models and rules,1,0.25,151,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,1,0.25,151,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,1,0.5,2,jobs,none,0,0.0,0.0,0.0
+mira,models,1,0.5,2,test 1,none,0,0.0,0.0,0.0
+mira,models,1,0.5,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,1,0.5,154,jobs,none,0,0.0,0.0,0.0
+mira,models and rules,1,0.5,154,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,1,0.5,154,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,1,1.0,2,jobs,none,0,0.0,0.0,0.0
+mira,models,1,1.0,2,test 1,none,0,0.0,0.0,0.0
+mira,models,1,1.0,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,1,1.0,155,jobs,00080015 c=1,4,1.8379629629629628,486166.2363104926,599836.4444444443
+mira,models and rules,1,1.0,155,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,1,1.0,155,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,1,2.0,2,jobs,none,0,0.0,0.0,0.0
+mira,models,1,2.0,2,test 1,none,0,0.0,0.0,0.0
+mira,models,1,2.0,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,1,2.0,165,jobs,00080015 c=1,4,1.8379629629629628,486166.2363104926,599836.4444444443
+mira,models and rules,1,2.0,165,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,1,2.0,165,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,1,5.0,2,jobs,none,0,0.0,0.0,0.0
+mira,models,1,5.0,2,test 1,none,0,0.0,0.0,0.0
+mira,models,1,5.0,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,1,5.0,167,jobs,00080015 c=1,4,1.8379629629629628,486166.2363104926,599836.4444444443
+mira,models and rules,1,5.0,167,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,1,5.0,167,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,2,0.1,2,jobs,none,0,0.0,0.0,0.0
+mira,models,2,0.1,2,test 1,none,0,0.0,0.0,0.0
+mira,models,2,0.1,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,2,0.1,139,jobs,none,0,0.0,0.0,0.0
+mira,models and rules,2,0.1,139,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,2,0.1,139,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,2,0.25,2,jobs,none,0,0.0,0.0,0.0
+mira,models,2,0.25,2,test 1,none,0,0.0,0.0,0.0
+mira,models,2,0.25,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,2,0.25,151,jobs,none,0,0.0,0.0,0.0
+mira,models and rules,2,0.25,151,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,2,0.25,151,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,2,0.5,2,jobs,none,0,0.0,0.0,0.0
+mira,models,2,0.5,2,test 1,none,0,0.0,0.0,0.0
+mira,models,2,0.5,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,2,0.5,154,jobs,none,0,0.0,0.0,0.0
+mira,models and rules,2,0.5,154,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,2,0.5,154,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,2,1.0,2,jobs,none,0,0.0,0.0,0.0
+mira,models,2,1.0,2,test 1,none,0,0.0,0.0,0.0
+mira,models,2,1.0,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,2,1.0,155,jobs,00080015 c=1,4,1.8379629629629628,486166.2363104926,599836.4444444443
+mira,models and rules,2,1.0,155,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,2,1.0,155,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,2,2.0,2,jobs,none,0,0.0,0.0,0.0
+mira,models,2,2.0,2,test 1,none,0,0.0,0.0,0.0
+mira,models,2,2.0,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,2,2.0,165,jobs,00080015 c=1,4,1.8379629629629628,486166.2363104926,599836.4444444443
+mira,models and rules,2,2.0,165,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,2,2.0,165,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models,2,5.0,2,jobs,none,0,0.0,0.0,0.0
+mira,models,2,5.0,2,test 1,none,0,0.0,0.0,0.0
+mira,models,2,5.0,2,tests 1 and 2,none,0,0.0,0.0,0.0
+mira,models and rules,2,5.0,167,jobs,00080015 c=1,4,1.8379629629629628,486166.2363104926,599836.4444444443
+mira,models and rules,2,5.0,167,test 1,none,0,0.0,0.0,0.0
+mira,models and rules,2,5.0,167,tests 1 and 2,none,0,0.0,0.0,0.0

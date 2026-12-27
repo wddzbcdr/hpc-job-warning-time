@@ -1,0 +1,43 @@
+theta: jobs 271, incidents 271, first part 184, last part 87
+share of events that hit a job 0.858, recall ratio needed 0.17, break-even precision 0.0784 without and 0.0800 with a checkpoint every 48 hours
+system  budget  candidates      standard           pick  hits  later  expected  saved    spent  checkpoints  alerts  notifications   days
+ theta    0.10         107        events MCE 64770 c=10     1      0       0.0    0.0   501.93            4       4              4 966.75
+ theta    0.10         107          jobs MCE 64770 c=10     1      0       0.0    0.0   501.93            4       4              4 966.75
+ theta    0.10         107        test 1           none     0      0       0.0    0.0     0.00            0       0              0 966.75
+ theta    0.10         107 tests 1 and 2           none     0      0       0.0    0.0     0.00            0       0              0 966.75
+ theta    0.25         125        events MCE 64770 c=10     1      0       0.0    0.0   501.93            4       4              4 966.75
+ theta    0.25         125          jobs MCE 64770 c=10     1      0       0.0    0.0   501.93            4       4              4 966.75
+ theta    0.25         125        test 1           none     0      0       0.0    0.0     0.00            0       0              0 966.75
+ theta    0.25         125 tests 1 and 2           none     0      0       0.0    0.0     0.00            0       0              0 966.75
+ theta    0.50         132        events  MCE 64770 c=1     1      0       0.0    0.0 14286.53           62      87             85 966.75
+ theta    0.50         132          jobs MCE 64770 c=10     1      0       0.0    0.0   501.93            4       4              4 966.75
+ theta    0.50         132        test 1           none     0      0       0.0    0.0     0.00            0       0              0 966.75
+ theta    0.50         132 tests 1 and 2           none     0      0       0.0    0.0     0.00            0       0              0 966.75
+ theta    1.00         133        events  MCE 64770 c=1     1      0       0.0    0.0 14286.53           62      87             85 966.75
+ theta    1.00         133          jobs MCE 64770 c=10     1      0       0.0    0.0   501.93            4       4              4 966.75
+ theta    1.00         133        test 1           none     0      0       0.0    0.0     0.00            0       0              0 966.75
+ theta    1.00         133 tests 1 and 2           none     0      0       0.0    0.0     0.00            0       0              0 966.75
+ theta    2.00         138        events  MCE 64770 c=1     1      0       0.0    0.0 14286.53           62      87             85 966.75
+ theta    2.00         138          jobs MCE 64770 c=10     1      0       0.0    0.0   501.93            4       4              4 966.75
+ theta    2.00         138        test 1           none     0      0       0.0    0.0     0.00            0       0              0 966.75
+ theta    2.00         138 tests 1 and 2           none     0      0       0.0    0.0     0.00            0       0              0 966.75
+ theta    5.00         142        events  MCE 64770 c=1     1      0       0.0    0.0 14286.53           62      87             85 966.75
+ theta    5.00         142          jobs MCE 64770 c=10     1      0       0.0    0.0   501.93            4       4              4 966.75
+ theta    5.00         142        test 1           none     0      0       0.0    0.0     0.00            0       0              0 966.75
+ theta    5.00         142 tests 1 and 2           none     0      0       0.0    0.0     0.00            0       0              0 966.75
+last part: checkpoints every 48 hours cost 0.000% of the node-hours used, failures still destroy 0.895%
+verdict
+not proven      118
+not worth it     24
+                                  hits  jobs  expected       p  notifications        saved   saved_low   saved_high        spent  gate1  gate2       verdict
+name                                                                                                                                                        
+MCE 64770 c=1                        1     1    0.0291  0.0287            588     143.6444      7.3680   10116.1080   81327.3374  False  False  not worth it
+MCE 64770 c=10                       1     1    0.0291  0.0287            132     223.6444     11.4715   10195.0012    8763.6899  False  False    not proven
+MCE 64770 c=3                        1     1    0.0291  0.0287            269     143.6444      7.3680   10116.1080   29524.7065  False  False  not worth it
+MCE 64785 c=1                        2     2    1.7152  0.5114            416   76474.5767   7973.4029  206933.0212   82022.0704  False  False    not proven
+NIC CORRECTABLE_MEMORY 26880 c=3     2     2    2.0060  0.5956           3833   12113.1239   2975.6531   30746.1378  599290.7488  False  False  not worth it
+MCE 64783 c=30                       4     4    4.6176  0.6772           2868  126987.4844  27950.7779  287510.2204  428217.4240  False  False  not worth it
+MCE 64786 c=1                        1     1    1.2869  0.7239            605   49113.7022   8605.0443  120152.0813  105389.7421  False  False    not proven
+NIC CORRECTABLE_MEMORY 26880 c=1     4     4    4.9808  0.7323           5804  168624.7325  63878.9558  317008.7269  944524.3218  False  False  not worth it
+MCE 64784 c=30                       3     3    4.6540  0.8430           3259  102641.9556  16345.4543  253107.7066  502507.2620  False  False  not worth it
+only one test passed: none

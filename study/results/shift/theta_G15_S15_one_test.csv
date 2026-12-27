@@ -1,0 +1,2 @@
+name,hits,jobs,expected,p,notifications,saved,saved_low,saved_high,spent,gate1,gate2,verdict,later_later,later_expected,later_saved,later_spent,later_checkpoints,later_alerts,later_notifications,later_days
+TRANSIENT 20029 c=1,35,35,14.063023530238215,1.8694983678313655e-06,102,0.0,0.0,8668.073625603889,18440.078658914725,True,False,not worth it,30.0,16.412245875793673,0.0,17403.3096124031,124.0,17169.0,83.0,966.7538981481476

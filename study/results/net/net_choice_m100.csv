@@ -1,0 +1,325 @@
+system,seed,block,budget,gate,candidates,pass_test1,pass_gate2,pick
+m100,seed0,153,0.1,gamma limit,3,0,0,none
+m100,seed0,153,0.1,weeks,3,0,0,none
+m100,seed0,153,0.1,blocks of four weeks,3,0,0,none
+m100,seed0,153,0.25,gamma limit,3,0,0,none
+m100,seed0,153,0.25,weeks,3,0,0,none
+m100,seed0,153,0.25,blocks of four weeks,3,0,0,none
+m100,seed0,153,0.5,gamma limit,3,0,0,none
+m100,seed0,153,0.5,weeks,3,0,0,none
+m100,seed0,153,0.5,blocks of four weeks,3,0,0,none
+m100,seed0,153,1.0,gamma limit,3,0,0,none
+m100,seed0,153,1.0,weeks,3,0,0,none
+m100,seed0,153,1.0,blocks of four weeks,3,0,0,none
+m100,seed0,153,2.0,gamma limit,3,0,0,none
+m100,seed0,153,2.0,weeks,3,0,0,none
+m100,seed0,153,2.0,blocks of four weeks,3,0,0,none
+m100,seed0,153,5.0,gamma limit,3,0,0,none
+m100,seed0,153,5.0,weeks,3,0,0,none
+m100,seed0,153,5.0,blocks of four weeks,3,0,0,none
+m100,seed0,154,0.1,gamma limit,3,0,0,none
+m100,seed0,154,0.1,weeks,3,0,0,none
+m100,seed0,154,0.1,blocks of four weeks,3,0,0,none
+m100,seed0,154,0.25,gamma limit,3,0,0,none
+m100,seed0,154,0.25,weeks,3,0,0,none
+m100,seed0,154,0.25,blocks of four weeks,3,0,0,none
+m100,seed0,154,0.5,gamma limit,3,0,0,none
+m100,seed0,154,0.5,weeks,3,0,0,none
+m100,seed0,154,0.5,blocks of four weeks,3,0,0,none
+m100,seed0,154,1.0,gamma limit,3,0,0,none
+m100,seed0,154,1.0,weeks,3,0,0,none
+m100,seed0,154,1.0,blocks of four weeks,3,0,0,none
+m100,seed0,154,2.0,gamma limit,3,0,0,none
+m100,seed0,154,2.0,weeks,3,0,0,none
+m100,seed0,154,2.0,blocks of four weeks,3,0,0,none
+m100,seed0,154,5.0,gamma limit,3,0,0,none
+m100,seed0,154,5.0,weeks,3,0,0,none
+m100,seed0,154,5.0,blocks of four weeks,3,0,0,none
+m100,seed0,155,0.1,gamma limit,3,0,0,none
+m100,seed0,155,0.1,weeks,3,0,0,none
+m100,seed0,155,0.1,blocks of four weeks,3,0,0,none
+m100,seed0,155,0.25,gamma limit,3,0,0,none
+m100,seed0,155,0.25,weeks,3,0,0,none
+m100,seed0,155,0.25,blocks of four weeks,3,0,0,none
+m100,seed0,155,0.5,gamma limit,3,0,0,none
+m100,seed0,155,0.5,weeks,3,0,0,none
+m100,seed0,155,0.5,blocks of four weeks,3,0,0,none
+m100,seed0,155,1.0,gamma limit,3,0,0,none
+m100,seed0,155,1.0,weeks,3,0,0,none
+m100,seed0,155,1.0,blocks of four weeks,3,0,0,none
+m100,seed0,155,2.0,gamma limit,3,0,0,none
+m100,seed0,155,2.0,weeks,3,0,0,none
+m100,seed0,155,2.0,blocks of four weeks,3,0,0,none
+m100,seed0,155,5.0,gamma limit,3,0,0,none
+m100,seed0,155,5.0,weeks,3,0,0,none
+m100,seed0,155,5.0,blocks of four weeks,3,0,0,none
+m100,seed0,156,0.1,gamma limit,3,0,0,none
+m100,seed0,156,0.1,weeks,3,0,0,none
+m100,seed0,156,0.1,blocks of four weeks,3,0,0,none
+m100,seed0,156,0.25,gamma limit,3,0,0,none
+m100,seed0,156,0.25,weeks,3,0,0,none
+m100,seed0,156,0.25,blocks of four weeks,3,0,0,none
+m100,seed0,156,0.5,gamma limit,3,0,0,none
+m100,seed0,156,0.5,weeks,3,0,0,none
+m100,seed0,156,0.5,blocks of four weeks,3,0,0,none
+m100,seed0,156,1.0,gamma limit,3,0,0,none
+m100,seed0,156,1.0,weeks,3,0,0,none
+m100,seed0,156,1.0,blocks of four weeks,3,0,0,none
+m100,seed0,156,2.0,gamma limit,3,0,0,none
+m100,seed0,156,2.0,weeks,3,0,0,none
+m100,seed0,156,2.0,blocks of four weeks,3,0,0,none
+m100,seed0,156,5.0,gamma limit,3,0,0,none
+m100,seed0,156,5.0,weeks,3,0,0,none
+m100,seed0,156,5.0,blocks of four weeks,3,0,0,none
+m100,seed0,157,0.1,gamma limit,3,0,0,none
+m100,seed0,157,0.1,weeks,3,0,0,none
+m100,seed0,157,0.1,blocks of four weeks,3,0,0,none
+m100,seed0,157,0.25,gamma limit,3,0,0,none
+m100,seed0,157,0.25,weeks,3,0,0,none
+m100,seed0,157,0.25,blocks of four weeks,3,0,0,none
+m100,seed0,157,0.5,gamma limit,3,0,0,none
+m100,seed0,157,0.5,weeks,3,0,0,none
+m100,seed0,157,0.5,blocks of four weeks,3,0,0,none
+m100,seed0,157,1.0,gamma limit,3,0,0,none
+m100,seed0,157,1.0,weeks,3,0,0,none
+m100,seed0,157,1.0,blocks of four weeks,3,0,0,none
+m100,seed0,157,2.0,gamma limit,3,0,0,none
+m100,seed0,157,2.0,weeks,3,0,0,none
+m100,seed0,157,2.0,blocks of four weeks,3,0,0,none
+m100,seed0,157,5.0,gamma limit,3,0,0,none
+m100,seed0,157,5.0,weeks,3,0,0,none
+m100,seed0,157,5.0,blocks of four weeks,3,0,0,none
+m100,seed0,158,0.1,gamma limit,3,0,0,none
+m100,seed0,158,0.1,weeks,3,0,0,none
+m100,seed0,158,0.1,blocks of four weeks,3,0,0,none
+m100,seed0,158,0.25,gamma limit,3,0,0,none
+m100,seed0,158,0.25,weeks,3,0,0,none
+m100,seed0,158,0.25,blocks of four weeks,3,0,0,none
+m100,seed0,158,0.5,gamma limit,3,0,0,none
+m100,seed0,158,0.5,weeks,3,0,0,none
+m100,seed0,158,0.5,blocks of four weeks,3,0,0,none
+m100,seed0,158,1.0,gamma limit,3,0,0,none
+m100,seed0,158,1.0,weeks,3,0,0,none
+m100,seed0,158,1.0,blocks of four weeks,3,0,0,none
+m100,seed0,158,2.0,gamma limit,3,0,0,none
+m100,seed0,158,2.0,weeks,3,0,0,none
+m100,seed0,158,2.0,blocks of four weeks,3,0,0,none
+m100,seed0,158,5.0,gamma limit,3,0,0,none
+m100,seed0,158,5.0,weeks,3,0,0,none
+m100,seed0,158,5.0,blocks of four weeks,3,0,0,none
+m100,seed1,153,0.1,gamma limit,3,0,0,none
+m100,seed1,153,0.1,weeks,3,0,0,none
+m100,seed1,153,0.1,blocks of four weeks,3,0,0,none
+m100,seed1,153,0.25,gamma limit,3,0,0,none
+m100,seed1,153,0.25,weeks,3,0,0,none
+m100,seed1,153,0.25,blocks of four weeks,3,0,0,none
+m100,seed1,153,0.5,gamma limit,3,0,0,none
+m100,seed1,153,0.5,weeks,3,0,0,none
+m100,seed1,153,0.5,blocks of four weeks,3,0,0,none
+m100,seed1,153,1.0,gamma limit,3,0,0,none
+m100,seed1,153,1.0,weeks,3,0,0,none
+m100,seed1,153,1.0,blocks of four weeks,3,0,0,none
+m100,seed1,153,2.0,gamma limit,3,0,0,none
+m100,seed1,153,2.0,weeks,3,0,0,none
+m100,seed1,153,2.0,blocks of four weeks,3,0,0,none
+m100,seed1,153,5.0,gamma limit,3,0,0,none
+m100,seed1,153,5.0,weeks,3,0,0,none
+m100,seed1,153,5.0,blocks of four weeks,3,0,0,none
+m100,seed1,154,0.1,gamma limit,3,0,0,none
+m100,seed1,154,0.1,weeks,3,0,0,none
+m100,seed1,154,0.1,blocks of four weeks,3,0,0,none
+m100,seed1,154,0.25,gamma limit,3,0,0,none
+m100,seed1,154,0.25,weeks,3,0,0,none
+m100,seed1,154,0.25,blocks of four weeks,3,0,0,none
+m100,seed1,154,0.5,gamma limit,3,0,0,none
+m100,seed1,154,0.5,weeks,3,0,0,none
+m100,seed1,154,0.5,blocks of four weeks,3,0,0,none
+m100,seed1,154,1.0,gamma limit,3,0,0,none
+m100,seed1,154,1.0,weeks,3,0,0,none
+m100,seed1,154,1.0,blocks of four weeks,3,0,0,none
+m100,seed1,154,2.0,gamma limit,3,0,0,none
+m100,seed1,154,2.0,weeks,3,0,0,none
+m100,seed1,154,2.0,blocks of four weeks,3,0,0,none
+m100,seed1,154,5.0,gamma limit,3,0,0,none
+m100,seed1,154,5.0,weeks,3,0,0,none
+m100,seed1,154,5.0,blocks of four weeks,3,0,0,none
+m100,seed1,155,0.1,gamma limit,3,0,0,none
+m100,seed1,155,0.1,weeks,3,0,0,none
+m100,seed1,155,0.1,blocks of four weeks,3,0,0,none
+m100,seed1,155,0.25,gamma limit,3,0,0,none
+m100,seed1,155,0.25,weeks,3,0,0,none
+m100,seed1,155,0.25,blocks of four weeks,3,0,0,none
+m100,seed1,155,0.5,gamma limit,3,0,0,none
+m100,seed1,155,0.5,weeks,3,0,0,none
+m100,seed1,155,0.5,blocks of four weeks,3,0,0,none
+m100,seed1,155,1.0,gamma limit,3,0,0,none
+m100,seed1,155,1.0,weeks,3,0,0,none
+m100,seed1,155,1.0,blocks of four weeks,3,0,0,none
+m100,seed1,155,2.0,gamma limit,3,0,0,none
+m100,seed1,155,2.0,weeks,3,0,0,none
+m100,seed1,155,2.0,blocks of four weeks,3,0,0,none
+m100,seed1,155,5.0,gamma limit,3,0,0,none
+m100,seed1,155,5.0,weeks,3,0,0,none
+m100,seed1,155,5.0,blocks of four weeks,3,0,0,none
+m100,seed1,156,0.1,gamma limit,3,0,0,none
+m100,seed1,156,0.1,weeks,3,0,0,none
+m100,seed1,156,0.1,blocks of four weeks,3,0,0,none
+m100,seed1,156,0.25,gamma limit,3,0,0,none
+m100,seed1,156,0.25,weeks,3,0,0,none
+m100,seed1,156,0.25,blocks of four weeks,3,0,0,none
+m100,seed1,156,0.5,gamma limit,3,0,0,none
+m100,seed1,156,0.5,weeks,3,0,0,none
+m100,seed1,156,0.5,blocks of four weeks,3,0,0,none
+m100,seed1,156,1.0,gamma limit,3,0,0,none
+m100,seed1,156,1.0,weeks,3,0,0,none
+m100,seed1,156,1.0,blocks of four weeks,3,0,0,none
+m100,seed1,156,2.0,gamma limit,3,0,0,none
+m100,seed1,156,2.0,weeks,3,0,0,none
+m100,seed1,156,2.0,blocks of four weeks,3,0,0,none
+m100,seed1,156,5.0,gamma limit,3,0,0,none
+m100,seed1,156,5.0,weeks,3,0,0,none
+m100,seed1,156,5.0,blocks of four weeks,3,0,0,none
+m100,seed1,157,0.1,gamma limit,3,0,0,none
+m100,seed1,157,0.1,weeks,3,0,0,none
+m100,seed1,157,0.1,blocks of four weeks,3,0,0,none
+m100,seed1,157,0.25,gamma limit,3,0,0,none
+m100,seed1,157,0.25,weeks,3,0,0,none
+m100,seed1,157,0.25,blocks of four weeks,3,0,0,none
+m100,seed1,157,0.5,gamma limit,3,0,0,none
+m100,seed1,157,0.5,weeks,3,0,0,none
+m100,seed1,157,0.5,blocks of four weeks,3,0,0,none
+m100,seed1,157,1.0,gamma limit,3,0,0,none
+m100,seed1,157,1.0,weeks,3,0,0,none
+m100,seed1,157,1.0,blocks of four weeks,3,0,0,none
+m100,seed1,157,2.0,gamma limit,3,0,0,none
+m100,seed1,157,2.0,weeks,3,0,0,none
+m100,seed1,157,2.0,blocks of four weeks,3,0,0,none
+m100,seed1,157,5.0,gamma limit,3,0,0,none
+m100,seed1,157,5.0,weeks,3,0,0,none
+m100,seed1,157,5.0,blocks of four weeks,3,0,0,none
+m100,seed1,158,0.1,gamma limit,3,0,0,none
+m100,seed1,158,0.1,weeks,3,0,0,none
+m100,seed1,158,0.1,blocks of four weeks,3,0,0,none
+m100,seed1,158,0.25,gamma limit,3,0,0,none
+m100,seed1,158,0.25,weeks,3,0,0,none
+m100,seed1,158,0.25,blocks of four weeks,3,0,0,none
+m100,seed1,158,0.5,gamma limit,3,0,0,none
+m100,seed1,158,0.5,weeks,3,0,0,none
+m100,seed1,158,0.5,blocks of four weeks,3,0,0,none
+m100,seed1,158,1.0,gamma limit,3,0,0,none
+m100,seed1,158,1.0,weeks,3,0,0,none
+m100,seed1,158,1.0,blocks of four weeks,3,0,0,none
+m100,seed1,158,2.0,gamma limit,3,0,0,none
+m100,seed1,158,2.0,weeks,3,0,0,none
+m100,seed1,158,2.0,blocks of four weeks,3,0,0,none
+m100,seed1,158,5.0,gamma limit,3,0,0,none
+m100,seed1,158,5.0,weeks,3,0,0,none
+m100,seed1,158,5.0,blocks of four weeks,3,0,0,none
+m100,seed2,153,0.1,gamma limit,3,0,0,none
+m100,seed2,153,0.1,weeks,3,0,0,none
+m100,seed2,153,0.1,blocks of four weeks,3,0,0,none
+m100,seed2,153,0.25,gamma limit,3,0,0,none
+m100,seed2,153,0.25,weeks,3,0,0,none
+m100,seed2,153,0.25,blocks of four weeks,3,0,0,none
+m100,seed2,153,0.5,gamma limit,3,0,0,none
+m100,seed2,153,0.5,weeks,3,0,0,none
+m100,seed2,153,0.5,blocks of four weeks,3,0,0,none
+m100,seed2,153,1.0,gamma limit,3,0,0,none
+m100,seed2,153,1.0,weeks,3,0,0,none
+m100,seed2,153,1.0,blocks of four weeks,3,0,0,none
+m100,seed2,153,2.0,gamma limit,3,0,0,none
+m100,seed2,153,2.0,weeks,3,0,0,none
+m100,seed2,153,2.0,blocks of four weeks,3,0,0,none
+m100,seed2,153,5.0,gamma limit,3,0,0,none
+m100,seed2,153,5.0,weeks,3,0,0,none
+m100,seed2,153,5.0,blocks of four weeks,3,0,0,none
+m100,seed2,154,0.1,gamma limit,3,0,0,none
+m100,seed2,154,0.1,weeks,3,0,0,none
+m100,seed2,154,0.1,blocks of four weeks,3,0,0,none
+m100,seed2,154,0.25,gamma limit,3,0,0,none
+m100,seed2,154,0.25,weeks,3,0,0,none
+m100,seed2,154,0.25,blocks of four weeks,3,0,0,none
+m100,seed2,154,0.5,gamma limit,3,0,0,none
+m100,seed2,154,0.5,weeks,3,0,0,none
+m100,seed2,154,0.5,blocks of four weeks,3,0,0,none
+m100,seed2,154,1.0,gamma limit,3,0,0,none
+m100,seed2,154,1.0,weeks,3,0,0,none
+m100,seed2,154,1.0,blocks of four weeks,3,0,0,none
+m100,seed2,154,2.0,gamma limit,3,0,0,none
+m100,seed2,154,2.0,weeks,3,0,0,none
+m100,seed2,154,2.0,blocks of four weeks,3,0,0,none
+m100,seed2,154,5.0,gamma limit,3,0,0,none
+m100,seed2,154,5.0,weeks,3,0,0,none
+m100,seed2,154,5.0,blocks of four weeks,3,0,0,none
+m100,seed2,155,0.1,gamma limit,3,0,0,none
+m100,seed2,155,0.1,weeks,3,0,0,none
+m100,seed2,155,0.1,blocks of four weeks,3,0,0,none
+m100,seed2,155,0.25,gamma limit,3,0,0,none
+m100,seed2,155,0.25,weeks,3,0,0,none
+m100,seed2,155,0.25,blocks of four weeks,3,0,0,none
+m100,seed2,155,0.5,gamma limit,3,0,0,none
+m100,seed2,155,0.5,weeks,3,0,0,none
+m100,seed2,155,0.5,blocks of four weeks,3,0,0,none
+m100,seed2,155,1.0,gamma limit,3,0,0,none
+m100,seed2,155,1.0,weeks,3,0,0,none
+m100,seed2,155,1.0,blocks of four weeks,3,0,0,none
+m100,seed2,155,2.0,gamma limit,3,0,0,none
+m100,seed2,155,2.0,weeks,3,0,0,none
+m100,seed2,155,2.0,blocks of four weeks,3,0,0,none
+m100,seed2,155,5.0,gamma limit,3,0,0,none
+m100,seed2,155,5.0,weeks,3,0,0,none
+m100,seed2,155,5.0,blocks of four weeks,3,0,0,none
+m100,seed2,156,0.1,gamma limit,3,0,0,none
+m100,seed2,156,0.1,weeks,3,0,0,none
+m100,seed2,156,0.1,blocks of four weeks,3,0,0,none
+m100,seed2,156,0.25,gamma limit,3,0,0,none
+m100,seed2,156,0.25,weeks,3,0,0,none
+m100,seed2,156,0.25,blocks of four weeks,3,0,0,none
+m100,seed2,156,0.5,gamma limit,3,0,0,none
+m100,seed2,156,0.5,weeks,3,0,0,none
+m100,seed2,156,0.5,blocks of four weeks,3,0,0,none
+m100,seed2,156,1.0,gamma limit,3,0,0,none
+m100,seed2,156,1.0,weeks,3,0,0,none
+m100,seed2,156,1.0,blocks of four weeks,3,0,0,none
+m100,seed2,156,2.0,gamma limit,3,0,0,none
+m100,seed2,156,2.0,weeks,3,0,0,none
+m100,seed2,156,2.0,blocks of four weeks,3,0,0,none
+m100,seed2,156,5.0,gamma limit,3,0,0,none
+m100,seed2,156,5.0,weeks,3,0,0,none
+m100,seed2,156,5.0,blocks of four weeks,3,0,0,none
+m100,seed2,157,0.1,gamma limit,3,0,0,none
+m100,seed2,157,0.1,weeks,3,0,0,none
+m100,seed2,157,0.1,blocks of four weeks,3,0,0,none
+m100,seed2,157,0.25,gamma limit,3,0,0,none
+m100,seed2,157,0.25,weeks,3,0,0,none
+m100,seed2,157,0.25,blocks of four weeks,3,0,0,none
+m100,seed2,157,0.5,gamma limit,3,0,0,none
+m100,seed2,157,0.5,weeks,3,0,0,none
+m100,seed2,157,0.5,blocks of four weeks,3,0,0,none
+m100,seed2,157,1.0,gamma limit,3,0,0,none
+m100,seed2,157,1.0,weeks,3,0,0,none
+m100,seed2,157,1.0,blocks of four weeks,3,0,0,none
+m100,seed2,157,2.0,gamma limit,3,0,0,none
+m100,seed2,157,2.0,weeks,3,0,0,none
+m100,seed2,157,2.0,blocks of four weeks,3,0,0,none
+m100,seed2,157,5.0,gamma limit,3,0,0,none
+m100,seed2,157,5.0,weeks,3,0,0,none
+m100,seed2,157,5.0,blocks of four weeks,3,0,0,none
+m100,seed2,158,0.1,gamma limit,3,0,0,none
+m100,seed2,158,0.1,weeks,3,0,0,none
+m100,seed2,158,0.1,blocks of four weeks,3,0,0,none
+m100,seed2,158,0.25,gamma limit,3,0,0,none
+m100,seed2,158,0.25,weeks,3,0,0,none
+m100,seed2,158,0.25,blocks of four weeks,3,0,0,none
+m100,seed2,158,0.5,gamma limit,3,0,0,none
+m100,seed2,158,0.5,weeks,3,0,0,none
+m100,seed2,158,0.5,blocks of four weeks,3,0,0,none
+m100,seed2,158,1.0,gamma limit,3,0,0,none
+m100,seed2,158,1.0,weeks,3,0,0,none
+m100,seed2,158,1.0,blocks of four weeks,3,0,0,none
+m100,seed2,158,2.0,gamma limit,3,0,0,none
+m100,seed2,158,2.0,weeks,3,0,0,none
+m100,seed2,158,2.0,blocks of four weeks,3,0,0,none
+m100,seed2,158,5.0,gamma limit,3,0,0,none
+m100,seed2,158,5.0,weeks,3,0,0,none
+m100,seed2,158,5.0,blocks of four weeks,3,0,0,none

@@ -1,0 +1,30 @@
+theta failure events 542 that ended a job 465 share 0.858 | jobs 470 incidents 467 train/test incidents 272 195
+pick        U
+std  r       
+job  0.1  1.0
+     0.2  1.0
+     0.4  1.0
+     0.8  1.0
+node 0.1  1.0
+     0.2  1.0
+     0.4  1.0
+     0.8  1.0
+r      0.1   0.2   0.4    0.8
+std                          
+job   14.5  29.8  58.0  107.3
+node  14.5  29.8  58.0  107.3
+by budget, r=0.4
+pick         U
+std  B        
+job  0.10  1.0
+     0.25  1.0
+     0.50  1.0
+     1.00  1.0
+     2.00  1.0
+     5.00  1.0
+node 0.10  1.0
+     0.25  1.0
+     0.50  1.0
+     1.00  1.0
+     2.00  1.0
+     5.00  1.0

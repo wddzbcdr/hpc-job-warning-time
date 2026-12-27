@@ -1,0 +1,22 @@
+theta jobs 313995 lost 325 of 325 losses
+job hours with a score 325607 jobs 129185 13 s
+cells 618174 longest job 240 lost jobs selection/later 119 164 nodes hit 209507
+mean risk per hour (selection) 0.002451996660586965 later 0.0025399890793817723 13 s
+single 12 14 s
+nodes 14 s
+elapsed 14 s
+job 14 s
+both 14 s
+system    period                        policy  factor  spent  lost  saving     lo     hi
+ theta selection               single interval    12.0  0.424 0.850   0.000  0.000  0.000
+ theta selection cost only (same risk for all)     4.0  0.003 1.336  -0.050 -0.246  0.146
+ theta selection                         nodes     1.4  0.325 1.000  -0.039 -0.120  0.042
+ theta selection                       elapsed     4.0  0.003 1.336  -0.050 -0.246  0.146
+ theta selection                   nodes x job     1.0  0.500 0.762   0.009 -0.054  0.067
+ theta selection                  nodes x both     1.4  0.320 0.973  -0.015 -0.101  0.058
+ theta     later               single interval    12.0  0.436 1.054   0.000  0.000  0.000
+ theta     later cost only (same risk for all)     4.0  0.001 1.689  -0.135 -0.305  0.014
+ theta     later                         nodes     1.4  0.370 1.329  -0.141 -0.249 -0.052
+ theta     later                       elapsed     4.0  0.001 1.689  -0.135 -0.305  0.014
+ theta     later                   nodes x job     1.0  0.654 0.970  -0.090 -0.165 -0.024
+ theta     later                  nodes x both     1.4  0.393 1.128  -0.022 -0.087  0.039

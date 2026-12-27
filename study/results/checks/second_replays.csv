@@ -1,0 +1,22 @@
+system,rules,replays,quantity,second,first,exact
+mira,165,1000,events: share of the choices with a random deployment,0.8099999999999999,0.8018333333333333,
+mira,165,1000,events: the same in the worst choice,0.842,0.834,
+mira,165,1000,jobs: share of the choices with a random deployment,0.18183333333333332,0.1601666666666666,0.17425534962590947
+mira,165,1000,jobs: the same in the worst choice,0.225,0.203,0.21726121336062854
+mira,165,1000,test 1: share of the choices with a random deployment,0.0,0.0,3.855419906754569e-06
+mira,165,1000,test 1: the same in the worst choice,0.0,0.0,8.665250510908606e-06
+mira,165,1000,incidents reached by random warnings divided by the Poisson mean,1.0109362218535256,1.0069978058125324,
+theta,142,1000,events: share of the choices with a random deployment,0.06366666666666666,0.0655,
+theta,142,1000,events: the same in the worst choice,0.119,0.128,
+theta,142,1000,jobs: share of the choices with a random deployment,0.15916666666666668,0.142,0.1514427060273713
+theta,142,1000,jobs: the same in the worst choice,0.241,0.217,0.22625820418633114
+theta,142,1000,test 1: share of the choices with a random deployment,0.0008333333333333334,0.0,2.4113855682350582e-05
+theta,142,1000,test 1: the same in the worst choice,0.001,0.0,3.182467493123564e-05
+theta,142,1000,incidents reached by random warnings divided by the Poisson mean,0.999191711509941,0.9954749691113157,
+intrepid,44,1000,events: share of the choices with a random deployment,0.19516666666666668,0.19,
+intrepid,44,1000,events: the same in the worst choice,0.341,0.357,
+intrepid,44,1000,jobs: share of the choices with a random deployment,0.25716666666666665,0.3165,0.2759135710868488
+intrepid,44,1000,jobs: the same in the worst choice,0.381,0.437,0.3972036134476915
+intrepid,44,1000,test 1: share of the choices with a random deployment,0.0,0.0,1.7133593749996123e-05
+intrepid,44,1000,test 1: the same in the worst choice,0.0,0.0,0.00010280156249997674
+intrepid,44,1000,incidents reached by random warnings divided by the Poisson mean,1.0034124367776343,1.0104255754377836,

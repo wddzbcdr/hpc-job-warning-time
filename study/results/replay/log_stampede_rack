@@ -1,0 +1,7 @@
+stampede scored host slots 49223545 interval 3.0 13
+candidate sets 18 14
+differs 0|0.1 job engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 56.0, 'spent': 29.6, 'saved': 139.1, 'sq': 19347.0} toolkit {'hits': 0.0, 'lam': 0.0, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 29.7, 'saved': 139.1}
+differs 0|0.25 job engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 157.0, 'spent': 101.1, 'saved': 139.1, 'sq': 19347.0} toolkit {'hits': 0.0, 'lam': 0.4, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 101.2, 'saved': 139.1}
+differs 0|1 job engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 693.0, 'spent': 257.0, 'saved': 139.1, 'sq': 19347.0} toolkit {'hits': 0.0, 'lam': 0.5, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 255.7, 'saved': 139.1}
+differs 0|2 both engine {'hits': 1.0, 'jobs': 1.0, 'events': 0.0, 'checkpoints': 2418.0, 'spent': 375.6, 'saved': 0.0, 'sq': 0.0} toolkit {'hits': 1.0, 'lam': 1.5, 'p': 0.8, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 372.8, 'saved': 0.0}
+differs 0|2 job engine {'hits': 1.0, 'jobs': 1.0, 'events': 0.0, 'checkpoints': 2053.0, 'spent': 396.2, 'saved': 140.4, 'sq': 19348.7} toolkit {'hits': 1.0, 'lam': 0.8, 'p': 0.6, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 395.2, 'saved': 140.4}

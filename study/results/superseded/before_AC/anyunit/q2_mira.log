@@ -1,0 +1,39 @@
+job lookup equals the stored one True 1853
+mira selection incidents 437 events that hit no job 24989 rules 162
+recall 0.1 37 s
+        test1_useful  both_useful  both_useless  both_real  test1_useless    hits       saved         low      spent         less   less_spent
+budget                                                                                                                                        
+0.10           0.995        0.995           0.0        0.0          0.000  31.525  859971.691  485746.492  74743.364   339811.152   191645.214
+0.25           1.000        1.000           0.0        0.0          0.000  30.605  806015.808  455282.915  72076.813   585621.078   466071.243
+0.50           0.975        1.000           0.0        0.0          0.025  30.860  830199.655  461420.466  72383.493   844410.131   906703.624
+1.00           0.435        1.000           0.0        0.0          0.565  30.835  831488.925  466377.179  70995.447  1235974.555  1761778.612
+recall 0.2 59 s
+        test1_useful  both_useful  both_useless  both_real  test1_useless    hits        saved          low       spent         less   less_spent
+budget                                                                                                                                           
+0.10             1.0          1.0           0.0        0.0            0.0  61.320  1654386.650  1100362.162  143880.909   347661.590   211120.772
+0.25             1.0          1.0           0.0        0.0            0.0  61.705  1669299.345  1122486.465  143059.736   615611.538   501089.115
+0.50             1.0          1.0           0.0        0.0            0.0  61.255  1653887.338  1099829.761  143025.031   846105.544   974459.488
+1.00             1.0          1.0           0.0        0.0            0.0  62.250  1687510.193  1132962.001  148287.878  1290013.387  1919107.283
+recall 0.4 85 s
+        test1_useful  both_useful  both_useless  both_real  test1_useless     hits        saved          low       spent         less   less_spent
+budget                                                                                                                                            
+0.10             1.0          1.0           0.0        0.0            0.0   75.085  2009691.765  1395050.334  175548.218   394000.461   233246.469
+0.25             1.0          1.0           0.0        0.0            0.0  122.950  3284668.093  2482094.816  289662.981   662152.731   569799.548
+0.50             1.0          1.0           0.0        0.0            0.0  123.885  3298665.496  2490940.793  285659.882   913085.660  1118640.050
+1.00             1.0          1.0           0.0        0.0            0.0  124.220  3373288.204  2550279.685  290245.669  1433235.761  2171247.548
+recall 0.8 126 s
+        test1_useful  both_useful  both_useless  both_real  test1_useless     hits        saved          low       spent         less   less_spent
+budget                                                                                                                                            
+0.10             1.0          1.0           0.0        0.0            0.0   74.415  2006935.840  1389791.365  174315.697   450233.879   290583.129
+0.25             1.0          1.0           0.0        0.0            0.0  189.495  5052844.780  4039580.388  443710.738   716736.165   698417.123
+0.50             1.0          1.0           0.0        0.0            0.0  246.870  6645753.424  5467083.225  572324.869  1052910.708  1367296.064
+1.00             1.0          1.0           0.0        0.0            0.0  246.485  6610693.252  5439371.350  575799.544  1541829.231  2659246.896
+units held by lost jobs, from the job table and from the matrix 150432 149456 largest 1536 1520 of 1536
+check without a shift 00080018 c=1 [16] [14.9539] [16.0, 14.95387041378758] 130 s
+mira budget 0.1 rules 135 | each rule at .05 0.047 | test 1 0.0 | both tests 0.0
+mira budget 0.25 rules 147 | each rule at .05 0.059 | test 1 0.0 | both tests 0.0
+mira budget 0.5 rules 149 | each rule at .05 0.068 | test 1 0.0 | both tests 0.0
+mira budget 1 rules 150 | each rule at .05 0.07 | test 1 0.0 | both tests 0.0
+mira budget 2 rules 160 | each rule at .05 0.136 | test 1 0.0 | both tests 0.0
+mira budget 5 rules 162 | each rule at .05 0.162 | test 1 0.0 | both tests 0.0
+done 130 s

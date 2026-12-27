@@ -1,0 +1,25 @@
+system,budget,candidates,standard,pick,hits,later,expected,saved,spent
+theta,0.1,107,events,MCE 64770 c=10,1,0,0.0,0.0,501.93463565891466
+theta,0.1,107,jobs,TRANSACTION 19770 c=1,1,0,0.0,0.0,303.63575968992245
+theta,0.1,107,test 1,none,0,0,0.0,0.0,0.0
+theta,0.1,107,tests 1 and 2,none,0,0,0.0,0.0,0.0
+theta,0.25,125,events,MCE 64770 c=10,1,0,0.0,0.0,501.93463565891466
+theta,0.25,125,jobs,TRANSACTION 19770 c=1,1,0,0.0,0.0,303.63575968992245
+theta,0.25,125,test 1,none,0,0,0.0,0.0,0.0
+theta,0.25,125,tests 1 and 2,none,0,0,0.0,0.0,0.0
+theta,0.5,132,events,MCE 64770 c=1,1,0,0.0,0.0,14286.534620155035
+theta,0.5,132,jobs,TRANSACTION 19770 c=1,1,0,0.0,0.0,303.63575968992245
+theta,0.5,132,test 1,none,0,0,0.0,0.0,0.0
+theta,0.5,132,tests 1 and 2,none,0,0,0.0,0.0,0.0
+theta,1.0,133,events,MCE 64770 c=1,1,0,0.0,0.0,14286.534620155035
+theta,1.0,133,jobs,TRANSACTION 19770 c=1,1,0,0.0,0.0,303.63575968992245
+theta,1.0,133,test 1,none,0,0,0.0,0.0,0.0
+theta,1.0,133,tests 1 and 2,none,0,0,0.0,0.0,0.0
+theta,2.0,138,events,MCE 64770 c=1,1,0,0.0,0.0,14286.534620155035
+theta,2.0,138,jobs,TRANSACTION 19770 c=1,1,0,0.0,0.0,303.63575968992245
+theta,2.0,138,test 1,none,0,0,0.0,0.0,0.0
+theta,2.0,138,tests 1 and 2,none,0,0,0.0,0.0,0.0
+theta,5.0,142,events,MCE 64770 c=1,1,0,0.0,0.0,14286.534620155035
+theta,5.0,142,jobs,TRANSACTION 19770 c=1,1,0,0.0,0.0,303.63575968992245
+theta,5.0,142,test 1,none,0,0,0.0,0.0,0.0
+theta,5.0,142,tests 1 and 2,none,0,0,0.0,0.0,0.0

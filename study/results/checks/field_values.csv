@@ -1,0 +1,292 @@
+system,source,field,value,records,blanks_at_an_end,second_spelling
+intrepid,event log,SEVERITY,'ERROR',349562,False,False
+intrepid,event log,SEVERITY,'FATAL',280180,False,False
+intrepid,event log,CATEGORY,'PALOMINO_N',262524,False,False
+intrepid,event log,CATEGORY,'HARDWARE_MONITOR',171291,False,False
+intrepid,event log,CATEGORY,'_bgp_unit_ddr',167402,False,False
+intrepid,event log,CATEGORY,'BPC_CHIP',6946,False,False
+intrepid,event log,CATEGORY,'bg_subcomp_linux',4429,False,False
+intrepid,event log,CATEGORY,'MMCS_OPERATIONS',4154,False,False
+intrepid,event log,CATEGORY,'DGEMM',3598,False,False
+intrepid,event log,CATEGORY,'_bgp_unit_kernel',3307,False,False
+intrepid,event log,CATEGORY,'COOKIE',2368,False,False
+intrepid,event log,CATEGORY,'bg_subcomp_e10000',772,False,False
+intrepid,event log,CATEGORY,'_bgp_unit_ciod',755,False,False
+intrepid,event log,CATEGORY,'BPC_LBIST',578,False,False
+intrepid,event log,CATEGORY,'PALOMINO_S',364,False,False
+intrepid,event log,CATEGORY,'_bgp_unit_cns',363,False,False
+intrepid,event log,CATEGORY,'_bgp_unit_serdes',234,False,False
+intrepid,event log,CATEGORY,'BPL_CHIP',217,False,False
+intrepid,event log,CATEGORY,'InitNcs',89,False,False
+intrepid,event log,CATEGORY,'PALOMINO',82,False,False
+intrepid,event log,CATEGORY,'ReadLcInfo',72,False,False
+intrepid,event log,CATEGORY,'_bgp_unit_collective',40,False,False
+intrepid,event log,CATEGORY,'DMA',37,False,False
+intrepid,event log,CATEGORY,'PALOMINO_L',32,False,False
+intrepid,event log,CATEGORY,'InitLcs',25,False,False
+intrepid,event log,CATEGORY,'InitScs',13,False,False
+intrepid,event log,CATEGORY,'_bgp_unit_ppc450',11,False,False
+intrepid,event log,CATEGORY,'ServiceAction',10,False,False
+intrepid,event log,CATEGORY,'UpdateNcInfoData',10,False,False
+intrepid,event log,CATEGORY,'_bgp_unit_snoop',8,False,False
+intrepid,event log,CATEGORY,'_bgp_unit_torus',2,False,False
+intrepid,event log,CATEGORY,'_bgp_unit_dma',2,False,False
+intrepid,event log,CATEGORY,'_bgp_unit_l3',2,False,False
+intrepid,event log,CATEGORY,'BPC_HBIST',1,False,False
+intrepid,event log,CATEGORY,'BRINGUP',1,False,False
+intrepid,event log,CATEGORY,'_bgp_unit_tomal',1,False,False
+intrepid,event log,CATEGORY,'LINKCARD_ENV',1,False,False
+intrepid,event log,CATEGORY,'_bgp_unit_diagnostic',1,False,False
+intrepid,event log,CTLACTION,'IR_READ',248118,False,False
+intrepid,event log,CTLACTION,'_bgp_err_ddr_single_symbol_error',151916,False,False
+intrepid,event log,CTLACTION,'BULK_POWER_FAULT',95253,False,False
+intrepid,event log,CTLACTION,'CARD_POWER_FAULT',54454,False,False
+intrepid,event log,CTLACTION,'CARD_NOT_CONTACTED',15891,False,False
+intrepid,event log,CTLACTION,'LOWER_PGOOD',14345,False,False
+intrepid,event log,CTLACTION,'_bgp_err_ddr_double_symbol_error',10291,False,False
+intrepid,event log,CTLACTION,'FAN_OUT_OF_SPEC',4404,False,False
+intrepid,event log,CTLACTION,'DGEMM_SYNC_NODES_TIMEOUT',3582,False,False
+intrepid,event log,CTLACTION,'BOOT_FAIL',3372,False,False
+intrepid,event log,CTLACTION,'_bgp_err_kernel_insufficient_mem',2712,False,False
+intrepid,event log,CTLACTION,'bg_code_panic',2661,False,False
+intrepid,event log,CTLACTION,'BOOT_BLOCK',2368,False,False
+intrepid,event log,CTLACTION,'ACC_CLK_POR_TEST',2112,False,False
+intrepid,event log,CTLACTION,'ChkClkStatus2BpcClksAllOff',2112,False,False
+intrepid,event log,CTLACTION,'ChkClkStatus1BpcClksAllOff',1868,False,False
+intrepid,event log,CTLACTION,'bg_code_script_error',1767,False,False
+intrepid,event log,CTLACTION,'_bgp_err_ddr_chipkill_error',1689,False,False
+intrepid,event log,CTLACTION,'_bgp_err_ddr_SSE_count',1268,False,False
+intrepid,event log,CTLACTION,'VOLTAGE_OUT_OF_SPEC',1195,False,False
+intrepid,event log,CTLACTION,'_bgp_err_ddr_DSE_count',1097,False,False
+intrepid,event log,CTLACTION,'_bgp_err_ddr_CK_count',1043,False,False
+intrepid,event log,CTLACTION,'e10000_ras_link_error',772,False,False
+intrepid,event log,CTLACTION,'KILL_JOB_TIMEOUT',771,False,False
+intrepid,event log,CTLACTION,'CiodHungProxy',749,False,False
+intrepid,event log,CTLACTION,'POR_STATUS',584,False,False
+intrepid,event log,CTLACTION,'_bgp_err_kernel_bmr',565,False,False
+intrepid,event log,CTLACTION,'_bgp_err_cns_ras_storm_fatal',363,False,False
+intrepid,event log,CTLACTION,'_bgp_err_serdes_fatal',234,False,False
+intrepid,event log,CTLACTION,'CantWriteFanModRegSetSpeed',180,False,False
+intrepid,event log,CTLACTION,'BplHssBistFailedRcv',153,False,False
+intrepid,event log,CTLACTION,'DetectedClockCardErrors',128,False,False
+intrepid,event log,CTLACTION,'SRAM_WRITE',89,False,False
+intrepid,event log,CTLACTION,'LoadFwFailedNc',81,False,False
+intrepid,event log,CTLACTION,'FAN_NO_RESPONSE',80,False,False
+intrepid,event log,CTLACTION,'IconTalkDisabled',77,False,False
+intrepid,event log,CTLACTION,'BadLcEcidVpdData',72,False,False
+intrepid,event log,CTLACTION,'_bgp_err_ddr_mchk',67,False,False
+intrepid,event log,CTLACTION,'SRAM_READ',66,False,False
+intrepid,event log,CTLACTION,'BPx_LBIST_PRPG0_MISMATCH',64,False,False
+intrepid,event log,CTLACTION,'BPx_LBIST_PRPG1_MISMATCH',64,False,False
+intrepid,event log,CTLACTION,'BPx_LBIST_PRPG2_MISMATCH',64,False,False
+intrepid,event log,CTLACTION,'BPx_LBIST_PRPG3_MISMATCH',64,False,False
+intrepid,event log,CTLACTION,'BPx_LBIST_MISR0_MISMATCH',64,False,False
+intrepid,event log,CTLACTION,'BPx_LBIST_MISR1_MISMATCH',64,False,False
+intrepid,event log,CTLACTION,'BPx_LBIST_MISR2_MISMATCH',64,False,False
+intrepid,event log,CTLACTION,'BPx_LBIST_MISR3_MISMATCH',64,False,False
+intrepid,event log,CTLACTION,'BPx_LBIST_MODE_FAILED',64,False,False
+intrepid,event log,CTLACTION,'ChkClkStatus1BpcClksNotAllOn',62,False,False
+intrepid,event log,CTLACTION,'BplNotHssReady',57,False,False
+intrepid,event log,CTLACTION,'NeverCameOutOfReset',43,False,False
+intrepid,event log,CTLACTION,'UnableReadSensorsNc',42,False,False
+intrepid,event log,CTLACTION,'DMA_MESSAGE_FAILED',36,False,False
+intrepid,event log,CTLACTION,'PLL_UNLOCKED_ETH',32,False,False
+intrepid,event log,CTLACTION,'_bgp_err_ddr_bitfail',31,False,False
+intrepid,event log,CTLACTION,'_bgp_err_collective_lcl_fifos_not_empty',25,False,False
+intrepid,event log,CTLACTION,'UnableReadSensorsLc',25,False,False
+intrepid,event log,CTLACTION,'LoadFwFailedLc',23,False,False
+intrepid,event log,CTLACTION,'DGEMM_MISCOMPARE',16,False,False
+intrepid,event log,CTLACTION,'_bgp_err_kernel_invalid_msg_core',15,False,False
+intrepid,event log,CTLACTION,'TEMPERATURE_OUT_OF_SPEC',14,False,False
+intrepid,event log,CTLACTION,'UnableFindNewSc',13,False,False
+intrepid,event log,CTLACTION,'_bgp_err_collective_LocalReception',12,False,False
+intrepid,event log,CTLACTION,'CfgGlintGroup',12,False,False
+intrepid,event log,CTLACTION,'SERVER_TERMINATION',11,False,False
+intrepid,event log,CTLACTION,'UnableReadSensorsSc',11,False,False
+intrepid,event log,CTLACTION,'_bgp_err_ppc450_plb',11,False,False
+intrepid,event log,CTLACTION,'BadPcEcidVpdData',10,False,False
+intrepid,event log,CTLACTION,'ChkClkStatus1InvldAIR',10,False,False
+intrepid,event log,CTLACTION,'_bgp_err_kernel_illinstr',7,False,False
+intrepid,event log,CTLACTION,'BplXmitDriverNotEnabled',7,False,False
+intrepid,event log,CTLACTION,'GLINT_IMAGE',7,False,False
+intrepid,event log,CTLACTION,'CiodException',6,False,False
+intrepid,event log,CTLACTION,'ServiceAction_EcidNotValid',6,False,False
+intrepid,event log,CTLACTION,'SetLedWriteFailed',5,False,False
+intrepid,event log,CTLACTION,'MBOX_UNREAD',5,False,False
+intrepid,event log,CTLACTION,'COMP_JTAG_IDCODE',5,False,False
+intrepid,event log,CTLACTION,'BupCard1FailedNc',5,False,False
+intrepid,event log,CTLACTION,'_bgp_err_snoop_cacheparity',4,False,False
+intrepid,event log,CTLACTION,'_bgp_err_kernel_bmw',4,False,False
+intrepid,event log,CTLACTION,'_bgp_err_kernel_l1drecoverydisabled',3,False,False
+intrepid,event log,CTLACTION,'ServiceAction_VpdNotCoherent',3,False,False
+intrepid,event log,CTLACTION,'RAIL_PWR_L12',3,False,False
+intrepid,event log,CTLACTION,'RAIL_PWR_L18',3,False,False
+intrepid,event log,CTLACTION,'_bgp_err_torus_fatal_sum',2,False,False
+intrepid,event log,CTLACTION,'_bgp_err_collective_Mbad_link',2,False,False
+intrepid,event log,CTLACTION,'_bgp_err_snoop_streamparity',2,False,False
+intrepid,event log,CTLACTION,'_bgp_err_dma_fatal_sum',2,False,False
+intrepid,event log,CTLACTION,'BPx_LBIST_INVALID_ECID',2,False,False
+intrepid,event log,CTLACTION,'_bgp_err_l3_mchk',2,False,False
+intrepid,event log,CTLACTION,'ParentNotFunctionalNc',2,False,False
+intrepid,event log,CTLACTION,'bg_code_oom',1,False,False
+intrepid,event log,CTLACTION,'_bgp_err_collective_LocalInjection',1,False,False
+intrepid,event log,CTLACTION,'BPC_HBIST_RX_WRAPBACK_FAIL',1,False,False
+intrepid,event log,CTLACTION,'_bgp_err_snoop_fatalparity',1,False,False
+intrepid,event log,CTLACTION,'LOWER_PGOOD_ON_PWROFF_LC',1,False,False
+intrepid,event log,CTLACTION,'_bgp_err_kernel_bir',1,False,False
+intrepid,event log,CTLACTION,'ServiceAction_DuplicateMacAddress',1,False,False
+intrepid,event log,CTLACTION,'UnableFindNewNc',1,False,False
+intrepid,event log,CTLACTION,'_bgp_err_snoop_dcrregparity',1,False,False
+intrepid,event log,CTLACTION,'DMA_INJECTION_COUNTER_NON_ZERO',1,False,False
+intrepid,event log,CTLACTION,'ACC_ST_SCOM_ATTN',1,False,False
+intrepid,event log,CTLACTION,'BulkPwrModUnableLoadSp',1,False,False
+intrepid,event log,CTLACTION,'BupCard0FailedLc',1,False,False
+intrepid,event log,CTLACTION,'AllBulksAreBroken',1,False,False
+intrepid,event log,CTLACTION,'UnablePutChildCardIntoReset',1,False,False
+intrepid,event log,CTLACTION,'UnableFindNewLc',1,False,False
+intrepid,event log,CTLACTION,'_bgp_err_tomal_rx_timeout',1,False,False
+intrepid,event log,CTLACTION,'LCV_ASIC_TEMP_LOW',1,False,False
+intrepid,event log,CTLACTION,'_bgp_err_diagnostic_tnk_failure',1,False,False
+intrepid,event log,EVENT_TIME,'read',629742,False,False
+intrepid,event log,EVENT_TIME,'not read',0,False,False
+theta,hardware error log,COMPONENT_TYPE_STRING,'rt_node',401084365,False,False
+theta,hardware error log,COMPONENT_TYPE_STRING,'rt_aries_lcb',244679643,False,False
+theta,hardware error log,COMPONENT_TYPE_STRING,'rt_aries',9027675,False,False
+theta,hardware error log,COMPONENT_TYPE_STRING,'rt_aries_nic',8990056,False,False
+theta,hardware error log,ERROR_CATEGORY_STRING,'MCE_ERROR',390496031,False,False
+theta,hardware error log,ERROR_CATEGORY_STRING,'GHAL_ARIES_INFORMATIONAL',247185806,False,False
+theta,hardware error log,ERROR_CATEGORY_STRING,'GHAL_ARIES_CORRECTABLE_MEMORY_ERRORS',16666641,False,False
+theta,hardware error log,ERROR_CATEGORY_STRING,'GHAL_ARIES_TRANSIENT_ERRORS',7790654,False,False
+theta,hardware error log,ERROR_CATEGORY_STRING,'GHAL_ARIES_TRANSACTION_ERRORS',1394114,False,False
+theta,hardware error log,ERROR_CATEGORY_STRING,'GHAL_ARIES_CRITICAL_ERRORS',227068,False,False
+theta,hardware error log,ERROR_CATEGORY_STRING,'GHAL_ARIES_UNKNOWN_TRANSACTION_ERRORS',20706,False,False
+theta,hardware error log,ERROR_CATEGORY_STRING,'GHAL_ARIES_ADDRESS_TRANSLATION_ERRORS',719,False,False
+theta,hardware error log,EVENT_TIMESTAMP,'read',663781739,False,False
+theta,hardware error log,EVENT_TIMESTAMP,'not read',0,False,False
+stampede,"job table, 62 months",exitcode,'COMPLETED',2248836,False,False
+stampede,"job table, 62 months",exitcode,'FAILED',382683,False,False
+stampede,"job table, 62 months",exitcode,'TIMEOUT',321167,False,False
+stampede,"job table, 62 months",exitcode,'CANCELLED',230312,False,False
+stampede,"job table, 62 months",exitcode,'NODE_FAIL',4770,False,False
+marconi100,"job table, one row per job and node",state,'COMPLETED',8989564,False,False
+marconi100,"job table, one row per job and node",state,'FAILED',1394702,False,False
+marconi100,"job table, one row per job and node",state,'TIMEOUT',391002,False,False
+marconi100,"job table, one row per job and node",state,'CANCELLED',380506,False,False
+marconi100,"job table, one row per job and node",state,'OUT_OF_MEMORY',50733,False,False
+marconi100,"job table, one row per job and node",state,'PREEMPTED',18873,False,False
+marconi100,"job table, one row per job and node",state,'NODE_FAIL',4541,False,False
+seren,job table,state,'COMPLETED',523350,False,False
+seren,job table,state,'FAILED',190398,False,False
+seren,job table,state,'CANCELLED',60467,False,False
+seren,job table,state,'PREEMPTED',43838,False,False
+seren,job table,state,'NODE_FAIL',199,False,False
+seren,job table,state,'TIMEOUT',75,False,False
+lisa,job table,state,'COMPLETED',1197035,False,False
+lisa,job table,state,'FAILED',245301,False,False
+lisa,job table,state,'CANCELLED',97877,False,False
+lisa,job table,state,'TIMEOUT',45918,False,False
+lisa,job table,state,'OUT_OF_MEMORY',9064,False,False
+lisa,job table,state,'NODE_FAIL',1768,False,False
+adastra,job table,job_state,'COMPLETED',85333,False,False
+adastra,job table,job_state,'TIMEOUT',15869,False,False
+adastra,job table,job_state,'FAILED',8989,False,False
+adastra,job table,job_state,'NODE_FAIL',370,False,False
+adastra,job table,job_state,'OUT_OF_MEMORY',83,False,False
+mit,job table,"state (Slurm number, 7 = node failure)",'3',309037,False,False
+mit,job table,"state (Slurm number, 7 = node failure)",'4',53980,False,False
+mit,job table,"state (Slurm number, 7 = node failure)",'5',21349,False,False
+mit,job table,"state (Slurm number, 7 = node failure)",'6',7089,False,False
+mit,job table,"state (Slurm number, 7 = node failure)",'11',4414,False,False
+mit,job table,"state (Slurm number, 7 = node failure)",'7',44,False,False
+mit,job table,"state (Slurm number, 7 = node failure)",'1024',1,False,False
+helios,"job table, four clusters",state,'COMPLETED',2607782,False,False
+helios,"job table, four clusters",state,'CANCELLED',401726,False,False
+helios,"job table, four clusters",state,'FAILED',346420,False,False
+helios,"job table, four clusters",state,'NODE_FAIL',4701,False,False
+helios,"job table, four clusters",state,'TIMEOUT',2274,False,False
+helios,"job table, four clusters",state,'SUSPENDED',76,False,False
+helios,"job table, four clusters",state,'RUNNING',2,False,False
+eagle,"job tables, three months",state,'COMPLETED',352497,False,False
+eagle,"job tables, three months",state,'TIMEOUT',32358,False,False
+eagle,"job tables, three months",state,'FAILED',18734,False,False
+eagle,"job tables, three months",state,'CANCELLED',7854,False,False
+eagle,"job tables, three months",state,'OUT_OF_MEMORY',300,False,False
+eagle,"job tables, three months",state,'NODE_FAIL',178,False,False
+philly,job log,status,'Pass',84358,False,False
+philly,job log,status,'Failed',18633,False,False
+philly,job log,status,'Killed',14334,False,False
+ccin2p3,"job tables, twelve months",state,'completed',37089559,False,False
+ccin2p3,"job tables, twelve months",state,'failed',5415617,False,False
+ccin2p3,"job tables, twelve months",state,'cancelled',1520424,False,False
+ccin2p3,"job tables, twelve months",state,'timeout',544877,False,False
+ccin2p3,"job tables, twelve months",state,'out_of_memory',176785,False,False
+ccin2p3,"job tables, twelve months",state,'node_fail',2574,False,False
+ccin2p3,"job tables, twelve months",state,'state',12,False,False
+mira,event log,CATEGORY,'Software_Error',47173999,False,True
+mira,event log,CATEGORY,'Optical_Module',16251564,False,False
+mira,event log,CATEGORY,'DDR',15401749,False,False
+mira,event log,CATEGORY,'BQL',10506502,False,True
+mira,event log,CATEGORY,'BQC',7950213,False,True
+mira,event log,CATEGORY,'Coolant_Monitor',2729978,False,False
+mira,event log,CATEGORY,'Message_Unit',1828222,False,True
+mira,event log,CATEGORY,'AC_TO_DC_PWR',1406524,False,True
+mira,event log,CATEGORY,'Node_Board',763815,False,False
+mira,event log,CATEGORY,'IO_Board',732135,False,False
+mira,event log,CATEGORY,'Card',567012,False,True
+mira,event log,CATEGORY,'DCA',172247,False,False
+mira,event log,CATEGORY,'PCI',163564,False,False
+mira,event log,CATEGORY,'Job',56053,False,False
+mira,event log,CATEGORY,'Process',38775,False,True
+mira,event log,CATEGORY,'Block',13203,False,True
+mira,event log,CATEGORY,'Cable',11165,False,True
+mira,event log,CATEGORY,'BQC             ',6863,True,True
+mira,event log,CATEGORY,'Card            ',6510,True,True
+mira,event log,CATEGORY,'Software_Error  ',5175,True,True
+mira,event log,CATEGORY,'Service_Card',2150,False,True
+mira,event log,CATEGORY,'Palomino',2028,False,True
+mira,event log,CATEGORY,'BQL             ',1632,True,True
+mira,event log,CATEGORY,'Block           ',1035,True,True
+mira,event log,CATEGORY,'UPC',395,False,False
+mira,event log,CATEGORY,'Infiniband',283,False,True
+mira,event log,CATEGORY,'DC_TO_DC_PWR',101,False,False
+mira,event log,CATEGORY,'AC_TO_DC_PWR    ',85,True,True
+mira,event log,CATEGORY,'Fan',32,False,False
+mira,event log,CATEGORY,'UNKNOWN',17,False,False
+mira,event log,CATEGORY,'Cable           ',14,True,True
+mira,event log,CATEGORY,'Service_Card    ',14,True,True
+mira,event log,CATEGORY,'Infiniband      ',8,True,True
+mira,event log,CATEGORY,'ELF_Image',5,False,False
+mira,event log,CATEGORY,'Palomino        ',4,True,True
+mira,event log,CATEGORY,'Process         ',3,True,True
+mira,event log,CATEGORY,'Message_Unit    ',1,True,True
+mira,event log,CATEGORY,'Temp_Sensor',1,False,False
+mira,event log,CTLACTION,'',102866186,False,False
+mira,event log,CTLACTION,"'COMPUTE_IN_ERROR,END_JOB,FREE_COMPUTE_BLOCK'",1562192,False,False
+mira,event log,CTLACTION,"'BOARD_IN_ERROR,END_JOB,FREE_COMPUTE_BLOCK'",860812,False,False
+mira,event log,CTLACTION,"'FREE_COMPUTE_BLOCK,BOARD_IN_ERROR'",321345,False,False
+mira,event log,CTLACTION,"'SOFTWARE_IN_ERROR,END_JOB,FREE_COMPUTE_BLOCK'",47063,False,False
+mira,event log,CTLACTION,"'END_JOB,FREE_COMPUTE_BLOCK'",42367,False,False
+mira,event log,CTLACTION,"'END_JOB,FREE_COMPUTE_BLOCK,BOARD_IN_ERROR'",30849,False,False
+mira,event log,CTLACTION,'SOFTWARE_IN_ERROR',23333,False,False
+mira,event log,CTLACTION,"'END_JOB,COMPUTE_IN_ERROR,FREE_COMPUTE_BLOCK'",22938,False,False
+mira,event log,CTLACTION,'BOARD_IN_ERROR',5818,False,False
+mira,event log,CTLACTION,'BQL_SPARE',4769,False,False
+mira,event log,CTLACTION,"'SOFTWARE_IN_ERROR,FREE_COMPUTE_BLOCK,END_JOB'",3782,False,False
+mira,event log,CTLACTION,"'COMPUTE_IN_ERROR,FREE_COMPUTE_BLOCK'",639,False,False
+mira,event log,CTLACTION,'CABLE_IN_ERROR',273,False,False
+mira,event log,CTLACTION,'None',213,False,True
+mira,event log,CTLACTION,"'END_JOB,SOFTWARE_IN_ERROR,FREE_COMPUTE_BLOCK'",208,False,False
+mira,event log,CTLACTION,'COMPUTE_IN_ERROR',145,False,False
+mira,event log,CTLACTION,'DCA_IN_ERROR',45,False,False
+mira,event log,CTLACTION,"'END_JOB,COMPUTE_IN_ERROR,BOARD_IN_ERROR,FREE_COMPUTE_BLOCK'",40,False,False
+mira,event log,CTLACTION,'END_JOB',28,False,False
+mira,event log,CTLACTION,"'END_JOB,FREE_COMPUTE_BLOCK,SOFTWARE_IN_ERROR'",14,False,False
+mira,event log,CTLACTION,"'FREE_COMPUTE_BLOCK,COMPUTE_IN_ERROR'",6,False,False
+mira,event log,CTLACTION,"'SOFTWARE_IN_ERROR,FREE_COMPUTE_BLOCK'",5,False,False
+mira,event log,CTLACTION,'NONE',4,False,True
+mira,event log,CTLACTION,'FREE_COMPUTE_BLOCK',2,False,False
+mira,event log,SEVERITY,'WARN',75247171,False,False
+mira,event log,SEVERITY,'INFO',27609722,False,False
+mira,event log,SEVERITY,'FATAL',2914822,False,True
+mira,event log,SEVERITY,'FATAL   ',21344,True,True
+mira,event log,SEVERITY,'UNKNOWN',17,False,False

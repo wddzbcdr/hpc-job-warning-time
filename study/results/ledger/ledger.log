@@ -1,0 +1,37 @@
+marconi100_node_fail_jobs 859 rows ['record', 'job_id', 'start_utc', 'recorded_end_utc', 'nodes', 'incident', 'failing_node', 'loss_utc', 'loss_used_utc', 'loss_dated_by', 'new_boot_time_after_the_silence', 'silence_of_a_working_node_left_out', 'label_minutes_after_recorded_end', 'minutes_run_at_loss', 'in_test_period', 'week_in_replay', 'warning_possible_5_min', 'warning_possible_15_min', 'warning_possible_30_min', 'warning_possible_60_min', 'failing_node_labelled', 'block', 'scored_by_the_models_before']
+incidents without any heartbeat 67 incidents that mix both 3
+marconi100_lost_nodes 1430 rows ['node', 'loss_utc', 'job_id', 'job_start_utc', 'recorded_end_utc', 'recorded_state', 'nodes', 'incident', 'block', 'scored_by_the_models_before']
+mira_jobs 842 rows ['job_id', 'task_id', 'event_record', 'message_id', 'category', 'start_utc', 'loss_utc', 'task_end_utc', 'recorded_end_utc', 'nodes', 'incident', 'part']
+theta_jobs 463 rows ['job_id', 'node', 'event', 'start_utc', 'loss_utc', 'recorded_end_utc', 'nodes', 'incident', 'part']
+intrepid_jobs 63 rows ['job_id', 'event', 'category', 'start_utc', 'loss_utc', 'recorded_end_utc', 'nodes', 'incident', 'part']
+Stampede clock sample: rows (job and host) 451 jobs 439
+stampede_jobs 4770 rows ['job_id', 'start_utc', 'recorded_end_utc', 'nodes', 'hosts_with_samples', 'earliest_last_sample_utc', 'latest_last_sample_utc', 'in_clock_sample', 'clock_incident', 'test1_loss_utc', 'test1_incident', 'bill_loss_utc', 'bill_incident', 'part']
+        system                                                                                                     analysis  rows                unit  jobs  incidents
+0   Marconi100                                       NODE_FAIL jobs: opportunity (all; loss = heartbeat, else recorded end)   859                jobs   859        216
+1   Marconi100                                      NODE_FAIL jobs with a heartbeat before the loss: clocks, effective lead   754                jobs   754        149
+2   Marconi100                                                                NODE_FAIL jobs without: only the recorded end   105                jobs   105         70
+3   Marconi100  NODE_FAIL jobs that a replayed warning could reach 15 to 90 min ahead: funnel, AUROC to the loss, two views   130                jobs   130         60
+4   Marconi100                  NODE_FAIL jobs with a labelled failing node: intervals, policies, ranking, positive control   721                jobs   721        154
+5   Marconi100                                      of these, scored by the models before: blocks 152 to 158, tests 1 and 2   262                jobs   262         67
+6   Marconi100                                                                               known when block 153 is chosen   132                jobs   132          7
+7   Marconi100                                                                               known when block 158 is chosen   258                jobs   258         63
+8   Marconi100                                                                                later data: blocks 153 to 158   130                jobs   130         60
+9   Marconi100                                                every job on a node that fell silent and rebooted: robustness  1430  jobs on lost nodes   846        137
+10  Marconi100                                                     of these, scored by the models before, blocks 153 to 158   512  jobs on lost nodes   286         70
+11        Mira                                          jobs ended by a hardware event: clocks, opportunity, effective lead   842                jobs   842        739
+12        Mira                                                                                         first 60%: selection   496                jobs   496        438
+13        Mira                                                                                         last 40%: later data   346                jobs   346        301
+14       Theta                                       jobs hit by a fatal machine check: clocks, opportunity, effective lead   463                jobs   463        462
+15       Theta                                                                                         first 60%: selection   273                jobs   273        272
+16       Theta                                                                                         last 40%: later data   190                jobs   190        190
+17    Intrepid                                                          jobs ended by a hardware event: clocks, opportunity    63                jobs    63         62
+18    Intrepid                                                                                         first 60%: selection    37                jobs    37         36
+19    Intrepid                                                                                         last 40%: later data    26                jobs    26         26
+20    Stampede                                                                   NODE_FAIL jobs with telemetry: opportunity  4770                jobs  4770        651
+21    Stampede                                                                   single-node jobs of 30 min or more: clocks   439                jobs   439        211
+22    Stampede                                                                     jobs with a dated loss of a node: test 1  1658                jobs  1658        651
+23    Stampede                                                                     jobs that ran when a node was lost: bill  4394                jobs  4394       1845
+24    Stampede                                                                                middle 30%: test 1, selection   125                jobs   125         98
+25    Stampede                                                                                             middle 30%: bill   428                jobs   428        297
+26    Stampede                                                                                 last 40%: test 1, later data   349                jobs   349        101
+27    Stampede                                                                                               last 40%: bill   882                jobs   882        225

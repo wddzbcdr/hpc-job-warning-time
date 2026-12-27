@@ -1,0 +1,13 @@
+P2 all warnings: jobs that ran 15 min or more 410, warned 15-90 min before 0.027; paired 246 jobs, 246 incidents: before the failure 0.024, other windows 0.021, difference by incident +0.004 [-0.007 to +0.018]
+P2 corrected machine checks only: jobs that ran 15 min or more 410, warned 15-90 min before 0.024; paired 246 jobs, 246 incidents: before the failure 0.020, other windows 0.021, difference by incident -0.000 [-0.009 to +0.010]
+job rows on the failing nodes 6002563
+P4 main, all warnings, 24 h: jobs 470, incidents 467 | before 0.081 (control 0.068) excess +0.013 [-0.009 to +0.035] | during 0.015 (control 0.007) excess +0.008 [-0.003 to +0.022] | difference +0.005 [-0.020 to +0.031] on 461 incidents
+P4 ran under 3 h: jobs 242, incidents 239 | before 0.107 (control 0.072) excess +0.036 [+0.001 to +0.074] | during 0.004 (control 0.001) excess +0.003 [-0.002 to +0.012] | difference +0.034 [-0.002 to +0.074] on 239 incidents
+P4 ran 3 h or more: jobs 228, incidents 228 | before 0.053 (control 0.061) excess -0.008 [-0.027 to +0.015] | during 0.026 (control 0.009) excess +0.018 [-0.004 to +0.040] | difference -0.026 [-0.059 to +0.007] on 221 incidents
+P4 corrected machine checks: jobs 470, incidents 467 | before 0.066 (control 0.031) excess +0.035 [+0.018 to +0.055] | during 0.013 (control 0.001) excess +0.012 [+0.002 to +0.023] | difference +0.024 [+0.002 to +0.046] on 462 incidents
+P4 7 days: jobs 470, incidents 467 | before 0.213 (control 0.193) excess +0.018 [-0.014 to +0.054] | during 0.009 (control 0.004) excess +0.005 [-0.003 to +0.015] | difference +0.014 [-0.024 to +0.051] on 462 incidents
+P4 earlier node failures only: jobs 470, incidents 467 | before 0.009 (control 0.000) excess +0.009 [+0.002 to +0.019] | during 0.002 (control 0.000) excess +0.002 [+0.000 to +0.006] | difference +0.006 [-0.002 to +0.017] on 462 incidents
+
+real	0m34.828s
+user	0m31.622s
+sys	0m3.191s

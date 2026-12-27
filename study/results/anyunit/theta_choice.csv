@@ -1,0 +1,145 @@
+system,run,scope,group,budget,candidates,standard,pick,sel_hits,sel_saved,sel_spent,later_inc,later_expected,later_p,later_saved,later_spent
+theta,rules,failing unit,rules,0.1,107,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules,failing unit,rules,0.1,107,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules,failing unit,rules,0.1,107,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,failing unit,rules,0.25,125,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules,failing unit,rules,0.25,125,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules,failing unit,rules,0.25,125,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,failing unit,rules,0.5,132,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules,failing unit,rules,0.5,132,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules,failing unit,rules,0.5,132,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,failing unit,rules,1.0,133,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules,failing unit,rules,1.0,133,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules,failing unit,rules,1.0,133,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,failing unit,rules,2.0,138,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules,failing unit,rules,2.0,138,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules,failing unit,rules,2.0,138,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,failing unit,rules,5.0,142,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules,failing unit,rules,5.0,142,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules,failing unit,rules,5.0,142,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,any unit,rules,0.1,107,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,any unit,rules,0.1,107,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,any unit,rules,0.1,107,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,any unit,rules,0.25,125,jobs,MCE 64770 c=3,1,143.64444444444445,29524.706527131784,0,0.0,1.0,0.0,1630.488620155039
+theta,rules,any unit,rules,0.25,125,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,any unit,rules,0.25,125,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,any unit,rules,0.5,132,jobs,MCE 64770 c=3,1,143.64444444444445,29524.706527131784,0,0.0,1.0,0.0,1630.488620155039
+theta,rules,any unit,rules,0.5,132,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,any unit,rules,0.5,132,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,any unit,rules,1.0,133,jobs,MCE 64770 c=3,1,143.64444444444445,29524.706527131784,0,0.0,1.0,0.0,1630.488620155039
+theta,rules,any unit,rules,1.0,133,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,any unit,rules,1.0,133,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,any unit,rules,2.0,138,jobs,MCE 64770 c=3,1,143.64444444444445,29524.706527131784,0,0.0,1.0,0.0,1630.488620155039
+theta,rules,any unit,rules,2.0,138,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,any unit,rules,2.0,138,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,any unit,rules,5.0,142,jobs,MCE 64770 c=3,1,143.64444444444445,29524.706527131784,0,0.0,1.0,0.0,1630.488620155039
+theta,rules,any unit,rules,5.0,142,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules,any unit,rules,5.0,142,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 0,0.1,110,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 0,0.1,110,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 0,0.1,110,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 0,0.25,128,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 0,0.25,128,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 0,0.25,128,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 0,0.5,135,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 0,0.5,135,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 0,0.5,135,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 0,1.0,136,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 0,1.0,136,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 0,1.0,136,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 0,2.0,141,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 0,2.0,141,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 0,2.0,141,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 0,5.0,145,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 0,5.0,145,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 0,5.0,145,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 1,0.1,110,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 1,0.1,110,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 1,0.1,110,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 1,0.25,128,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 1,0.25,128,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 1,0.25,128,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 1,0.5,135,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 1,0.5,135,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 1,0.5,135,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 1,1.0,136,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 1,1.0,136,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 1,1.0,136,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 1,2.0,141,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 1,2.0,141,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 1,2.0,141,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 1,5.0,145,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 1,5.0,145,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 1,5.0,145,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 2,0.1,110,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 2,0.1,110,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 2,0.1,110,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 2,0.25,128,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 2,0.25,128,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 2,0.25,128,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 2,0.5,135,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 2,0.5,135,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 2,0.5,135,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 2,1.0,136,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 2,1.0,136,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 2,1.0,136,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 2,2.0,141,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 2,2.0,141,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 2,2.0,141,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,failing unit,seed 2,5.0,145,jobs,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 2,5.0,145,test 1,MCE 64777 c=3,1,4959.36,7516.4577054263555,0,0.0,1.0,0.0,11949.922480620155
+theta,rules and models,failing unit,seed 2,5.0,145,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,0.1,110,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,0.1,110,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,0.1,110,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,0.25,128,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,0.25,128,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,0.25,128,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,0.5,135,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,0.5,135,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,0.5,135,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,1.0,136,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,1.0,136,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,1.0,136,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,2.0,141,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,2.0,141,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,2.0,141,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,5.0,145,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,5.0,145,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 0,5.0,145,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,0.1,110,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,0.1,110,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,0.1,110,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,0.25,128,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,0.25,128,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,0.25,128,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,0.5,135,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,0.5,135,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,0.5,135,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,1.0,136,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,1.0,136,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,1.0,136,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,2.0,141,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,2.0,141,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,2.0,141,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,5.0,145,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,5.0,145,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 1,5.0,145,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,0.1,110,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,0.1,110,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,0.1,110,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,0.25,128,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,0.25,128,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,0.25,128,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,0.5,135,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,0.5,135,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,0.5,135,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,1.0,136,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,1.0,136,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,1.0,136,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,2.0,141,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,2.0,141,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,2.0,141,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,5.0,145,jobs,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,5.0,145,test 1,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0
+theta,rules and models,any unit,seed 2,5.0,145,tests 1 and 2,none,0,0.0,0.0,0,0.0,1.0,0.0,0.0

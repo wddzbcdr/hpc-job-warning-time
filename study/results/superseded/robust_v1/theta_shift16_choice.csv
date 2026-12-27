@@ -1,0 +1,25 @@
+system,budget,candidates,standard,pick,hits,later_incidents,later_net
+theta,0.1,107,events,MCE 64770 c=10,1,0,-502
+theta,0.1,107,"jobs, limit per rule",MCE 64778 c=1,8,3,-753
+theta,0.1,107,"jobs, gate 1",MCE 64778 c=1,8,3,-753
+theta,0.1,107,"jobs, gates 1 and 2",MCE 64778 c=1,8,3,-753
+theta,0.25,125,events,MCE 64770 c=10,1,0,-502
+theta,0.25,125,"jobs, limit per rule",MCE 64778 c=1,8,3,-753
+theta,0.25,125,"jobs, gate 1",MCE 64778 c=1,8,3,-753
+theta,0.25,125,"jobs, gates 1 and 2",MCE 64778 c=1,8,3,-753
+theta,0.5,132,events,MCE 64770 c=1,2,0,-14287
+theta,0.5,132,"jobs, limit per rule",MCE 64778 c=1,8,3,-753
+theta,0.5,132,"jobs, gate 1",MCE 64778 c=1,8,3,-753
+theta,0.5,132,"jobs, gates 1 and 2",MCE 64778 c=1,8,3,-753
+theta,1.0,133,events,MCE 64770 c=1,2,0,-14287
+theta,1.0,133,"jobs, limit per rule",MCE 64778 c=1,8,3,-753
+theta,1.0,133,"jobs, gate 1",MCE 64778 c=1,8,3,-753
+theta,1.0,133,"jobs, gates 1 and 2",MCE 64778 c=1,8,3,-753
+theta,2.0,138,events,MCE 64770 c=1,2,0,-14287
+theta,2.0,138,"jobs, limit per rule",NIC CRITICAL 26392 c=1,61,78,36247
+theta,2.0,138,"jobs, gate 1",NIC CRITICAL 26392 c=1,61,78,36247
+theta,2.0,138,"jobs, gates 1 and 2",MCE 64778 c=1,8,3,-753
+theta,5.0,142,events,MCE 64770 c=1,2,0,-14287
+theta,5.0,142,"jobs, limit per rule",NIC CRITICAL 26392 c=1,61,78,36247
+theta,5.0,142,"jobs, gate 1",NIC CRITICAL 26392 c=1,61,78,36247
+theta,5.0,142,"jobs, gates 1 and 2",MCE 64778 c=1,8,3,-753

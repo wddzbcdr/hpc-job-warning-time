@@ -1,0 +1,25 @@
+choice,standard,candidates,false
+0.1,events,137,0.762
+0.1,jobs,137,0.121
+0.1,test 1,137,0.0
+0.1,tests 1 and 2,137,0.0
+0.25,events,149,0.787
+0.25,jobs,149,0.14
+0.25,test 1,149,0.0
+0.25,tests 1 and 2,149,0.0
+0.5,events,152,0.798
+0.5,jobs,152,0.152
+0.5,test 1,152,0.0
+0.5,tests 1 and 2,152,0.0
+1,events,153,0.798
+1,jobs,153,0.158
+1,test 1,153,0.0
+1,tests 1 and 2,153,0.0
+2,events,163,0.832
+2,jobs,163,0.187
+2,test 1,163,0.0
+2,tests 1 and 2,163,0.0
+5,events,165,0.834
+5,jobs,165,0.203
+5,test 1,165,0.0
+5,tests 1 and 2,165,0.0

@@ -1,0 +1,35 @@
+stampede scored host slots 49223545 interval 3.0 9
+candidate sets 18 11
+differs 0|0.1 job engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 56.0, 'spent': 29.6, 'saved': 139.1, 'sq': 19347.0} toolkit {'hits': 0.0, 'lam': 0.0, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 29.7, 'saved': 139.1}
+differs 0|0.25 job engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 157.0, 'spent': 101.1, 'saved': 139.1, 'sq': 19347.0} toolkit {'hits': 0.0, 'lam': 0.4, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 101.2, 'saved': 139.1}
+differs 0|1 job engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 693.0, 'spent': 257.0, 'saved': 139.1, 'sq': 19347.0} toolkit {'hits': 0.0, 'lam': 0.5, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 255.7, 'saved': 139.1}
+differs 0|2 both engine {'hits': 1.0, 'jobs': 1.0, 'events': 0.0, 'checkpoints': 2418.0, 'spent': 375.6, 'saved': 0.0, 'sq': 0.0} toolkit {'hits': 1.0, 'lam': 1.5, 'p': 0.8, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 372.8, 'saved': 0.0}
+differs 0|2 job engine {'hits': 1.0, 'jobs': 1.0, 'events': 0.0, 'checkpoints': 2053.0, 'spent': 396.2, 'saved': 140.4, 'sq': 19348.7} toolkit {'hits': 1.0, 'lam': 0.8, 'p': 0.6, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 395.2, 'saved': 140.4}
+candidates 54 that differ from the toolkit 20 52
+               choices  per_choice  worst  any_choice
+standard                                             
+jobs                18      0.0058   0.04       0.105
+test 1              18      0.0014   0.02       0.025
+tests 1 and 2       18      0.0000   0.00       0.000
+ratio of random hits to the Poisson mean 0.539 | test 1 the same with both p-values 52 of 54
+    set   cand  alerts  hits     lam       p  random_hits  p_replay  events  lam_ev  random_events     spent  random_spent     saved  random_saved  p_saved   same
+17  0|5  usage    8257   3.0  1.4790  0.1859        0.625    0.0149     0.0     0.0            0.0  987.0262     5000.7252  703.7861      831.2395   0.4726  False
+53  2|5  usage    8623   4.0  1.9271  0.1300        0.930    0.0050     0.0     0.0            0.0  860.9983     5281.7847  150.3683     1136.8088   0.8358  False
+          hits  random_hits   spent  random_spent   saved  random_saved     net  random_net
+standard                                                                                   
+jobs      21.0          5.1  2985.8       15212.7  1817.4       12408.4 -1168.4     -2804.4
+test 1    20.0          5.0  2726.4       13998.5  1752.1       11009.1  -974.3     -2989.4
+   standard  choice  pick  alerts  hits  random_hits  p_hits  checkpoints    spent  random_spent    saved  random_saved  random_q50  random_q95  p_saved      net  random_net
+0      jobs     1|1  both    2989   3.0        0.405   0.010        656.0  262.767      1285.831  196.805      1809.245    1932.705    2102.999    0.995  -65.962     523.414
+1    test 1     1|1  both    2989   3.0        0.405   0.010        656.0  262.767      1285.831  196.805      1809.245    1932.705    2102.999    0.995  -65.962     523.414
+2      jobs     1|2  both    5765   2.0        0.655   0.104       1182.0  371.013      1796.764  233.826      2103.267    2132.713    2349.849    1.000 -137.186     306.503
+3    test 1     1|2  both    5765   2.0        0.655   0.104       1182.0  371.013      1796.764  233.826      2103.267    2132.713    2349.849    1.000 -137.186     306.503
+4      jobs     1|5  both   14438   6.0        1.350   0.005       2930.0  726.132      3759.275  484.289      2657.307    2668.586    2934.665    1.000 -241.842   -1101.968
+5    test 1     1|5  both   14438   6.0        1.350   0.005       2930.0  726.132      3759.275  484.289      2657.307    2668.586    2934.665    1.000 -241.842   -1101.968
+6      jobs  2|0.25  both     231   1.0        0.000   0.005         59.0  124.358       135.161    0.228         0.602       0.000       0.000    0.025 -124.129    -134.559
+7    test 1  2|0.25  both     231   1.0        0.000   0.005         59.0  124.358       135.161    0.228         0.602       0.000       0.000    0.025 -124.129    -134.559
+8      jobs     2|1  both    2713   1.0        0.165   0.169        608.0  259.442      1214.255   65.299      1399.288    1780.320    1856.400    0.915 -194.144     185.033
+9      jobs     2|2  both    6014   2.0        0.355   0.050       1362.0  428.413      2073.308  295.707      1750.390    1807.751    1946.987    1.000 -132.706    -322.918
+10   test 1     2|2  both    6014   2.0        0.355   0.050       1362.0  428.413      2073.308  295.707      1750.390    1807.751    1946.987    1.000 -132.706    -322.918
+11     jobs     2|5  both   17941   6.0        2.205   0.005       3869.0  813.672      4948.114  541.224      2688.259    2681.012    3082.303    1.000 -272.448   -2259.855
+done 61

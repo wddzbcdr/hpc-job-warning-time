@@ -1,0 +1,10 @@
+quantity,value
+months with a job table,28
+jobs that ended as NODE_FAIL,859
+without a list of nodes,3
+incidents,216
+with a failed node,819
+with a dated loss,755
+their incidents,150
+node came back with a new boot time,715
+silent nodes that finished a job after the last heartbeat,28

@@ -1,0 +1,8 @@
+list,stored,second,both,only_stored,only_second,largest_difference_s,dated_in_only_one,other_values,same_incidents,incidents
+mira,865,865,865,0,0,0.997655,0,0,True,760
+intrepid,63,63,63,0,0,0.985719,0,0,True,62
+theta,463,463,463,0,0,0.0,0,0,True,462
+"stampede, known lost node",1658,1658,1658,0,0,0.0,0,0,True,651
+"stampede, lost work",4394,4391,4390,4,1,240.0,0,0,True,1844
+"marconi100, ended as NODE_FAIL",859,859,859,0,0,0.0,1,0,True,216
+"marconi100, every job on a lost node",1430,1443,1430,0,13,0.0,0,0,True,145

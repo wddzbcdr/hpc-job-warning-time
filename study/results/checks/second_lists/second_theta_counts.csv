@@ -1,0 +1,10 @@
+quantity,value
+months of the log,80
+fatal machine checks,28738
+after dropping repeats within an hour,551
+with a job,470
+job named by the log,165
+job named by the log is the same,165
+lost jobs,463
+incidents,462
+jobs that ended before the machine check,28

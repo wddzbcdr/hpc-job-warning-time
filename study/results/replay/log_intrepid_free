@@ -1,0 +1,17 @@
+intrepid units that ever had a job 1280 of 1280 interval 8.0 1
+candidate sets 6 1
+differs  DIAG_0802 c=1 engine {'hits': 0.0, 'jobs': 0.0, 'events': 1.0, 'checkpoints': 4539.0, 'spent': 21485.8, 'saved': 0.0, 'sq': 0.0} toolkit {'hits': 0.0, 'lam': 4.0, 'p': 1.0, 'ev': 1.0, 'lam_ev': 2.5, 'spent': 20643.2, 'saved': 0.0}
+differs  DIAG_0802 c=10 engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 2388.0, 'spent': 11959.2, 'saved': 0.0, 'sq': 0.0} toolkit {'hits': 0.0, 'lam': 2.0, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.4, 'spent': 11249.7, 'saved': 0.0}
+differs  DIAG_0802 c=3 engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 4172.0, 'spent': 19882.4, 'saved': 0.0, 'sq': 0.0} toolkit {'hits': 0.0, 'lam': 3.2, 'p': 1.0, 'ev': 0.0, 'lam_ev': 1.8, 'spent': 19039.8, 'saved': 0.0}
+differs  DIAG_0803 c=1 engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 898.0, 'spent': 4783.5, 'saved': 0.0, 'sq': 0.0} toolkit {'hits': 0.0, 'lam': 0.8, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.2, 'spent': 4748.6, 'saved': 0.0}
+differs  DIAG_0803 c=3 engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 611.0, 'spent': 3529.6, 'saved': 0.0, 'sq': 0.0} toolkit {'hits': 0.0, 'lam': 0.6, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.2, 'spent': 3494.6, 'saved': 0.0}
+candidates 44 that differ from the toolkit 6 19
+               choices  per_choice  worst  any_choice
+standard                                             
+events               6      0.1900  0.357       0.357
+jobs                 6      0.3165  0.437       0.437
+test 1               6      0.0000  0.000       0.000
+tests 1 and 2        6      0.0000  0.000       0.000
+ratio of random hits to the Poisson mean 1.01 | test 1 the same with both p-values 44 of 44
+
+done 20

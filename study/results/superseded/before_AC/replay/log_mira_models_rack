@@ -1,0 +1,16 @@
+mira_models mean busy units 1407 of 1536 interval 8.0 4
+candidate sets 18 11
+differs 0|0.1 job engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 82.0, 'spent': 47793.2, 'saved': 242.3, 'sq': 58731.9} toolkit {'hits': 0.0, 'lam': 0.0, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 45567.9, 'saved': 242.3}
+differs 0|0.25 job engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 199.0, 'spent': 123289.2, 'saved': 70138.3, 'sq': 4885504577.5} toolkit {'hits': 0.0, 'lam': 0.0, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 119572.6, 'saved': 70138.3}
+differs 0|0.5 job engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 405.0, 'spent': 310098.9, 'saved': 110852.6, 'sq': 10603091057.5} toolkit {'hits': 0.0, 'lam': 0.0, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 303510.3, 'saved': 110852.6}
+differs 0|1 job engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 835.0, 'spent': 534476.7, 'saved': 149812.3, 'sq': 11476140514.9} toolkit {'hits': 0.0, 'lam': 2.5, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 520038.4, 'saved': 149812.3}
+differs 0|1 hw engine {'hits': 2.0, 'jobs': 2.0, 'events': 0.0, 'checkpoints': 810.0, 'spent': 1011919.5, 'saved': 150177.6, 'sq': 7908313588.6} toolkit {'hits': 2.0, 'lam': 3.1, 'p': 0.8, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 1008192.7, 'saved': 150177.6}
+candidates 54 that differ from the toolkit 36 565
+               choices  per_choice  worst  any_choice
+standard                                             
+jobs                18      0.0034  0.028        0.06
+test 1              18      0.0000  0.000        0.00
+tests 1 and 2       18      0.0000  0.000        0.00
+ratio of random hits to the Poisson mean 0.564 | test 1 the same with both p-values 54 of 54
+
+done 566

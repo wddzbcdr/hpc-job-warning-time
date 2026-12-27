@@ -1,0 +1,8 @@
+system,quantity,value
+stampede,last sample with network file system traffic (UTC),2015-11-03 08:30:00
+mira,"of the 30 messages, without a record in the last 40%",1
+mira,"of the 30 messages, with 1 to 32 records in the last 40%",4
+mira,share of the records of the 30 messages that the ten most frequent hold in the last 40%,0.9863
+theta,"of the 30 messages, without a record in the last 40%",3
+theta,"of the 30 messages, with 1 to 32 records in the last 40%",8
+theta,share of the records of the 30 messages that the ten most frequent hold in the last 40%,0.9948

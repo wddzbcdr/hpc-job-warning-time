@@ -1,0 +1,20 @@
+what,bin,size,median,mean
+"first sample, minutes since the start","(-10, 0]",30141,,
+"first sample, minutes since the start","(0, 2]",10289,0.008425115,0.057357434
+"first sample, minutes since the start","(2, 4]",10,0.83044446,0.8512786
+"first sample, minutes since the start","(4, 6]",28,0.9189398,0.7735798
+"first sample, minutes since the start","(6, 8]",37,0.9382863,0.94165164
+"first sample, minutes since the start","(8, 10]",2,0.9593029,0.9593029
+"first sample, minutes since the start","(10, 12]",15,1.0052351,1.0041404
+"first sample, minutes since the start","(12, 15]",19,1.0006624,1.0007168
+"first sample, minutes since the start","(15, 20]",104,1.0007873,1.0880034
+"first sample, minutes since the start","(20, 40]",154,1.0015349,1.0153905
+"last sample, minutes to the end","(0, 2]",4356,0.9999891,0.9059461
+"last sample, minutes to the end","(2, 4]",4652,0.9999987,0.9013335
+"last sample, minutes to the end","(4, 6]",4063,0.99999964,0.94120806
+"last sample, minutes to the end","(6, 8]",4833,0.99999475,0.92149884
+"last sample, minutes to the end","(8, 10]",4066,1.0,0.9647864
+"last sample, minutes to the end","(10, 12]",35,1.0000398,0.8327878
+"last sample, minutes to the end","(12, 15]",6,1.00003,1.0164471
+"last sample, minutes to the end","(15, 20]",28,1.0006845,0.9885574
+"last sample, minutes to the end","(20, 40]",111,0.9999979,0.9988445

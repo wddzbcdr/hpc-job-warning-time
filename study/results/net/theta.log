@@ -1,0 +1,10 @@
+theta candidate sets with a positive lower limit, weeks and four weeks: 0 0 of 142
+                      pass_test1  pass_gate2  dep
+gate                                             
+gamma limit                    0           0    0
+weeks                          0           0    0
+blocks of four weeks           0           0    0
+  standard         budgets            pick  weeks  weeks_with_savings  saved    spent      net   low_1w  lo95_1w  hi95_1w   low_4w  lo95_4w  hi95_4w
+0   events       0.5 1 2 5   MCE 64770 c=1    139                   0    0.0  14286.5 -14286.5 -20513.9 -21796.4  -7978.9 -19707.3 -20907.6  -8388.2
+1   events        0.1 0.25  MCE 64770 c=10    139                   0    0.0    501.9   -501.9  -1347.3  -1426.6      0.0  -1347.3  -1426.6      0.0
+2     jobs  0.25 0.5 1 2 5   MCE 64770 c=3    139                   0    0.0   1630.5  -1630.5  -3167.7  -3513.8   -259.3  -3208.2  -3607.0   -129.6

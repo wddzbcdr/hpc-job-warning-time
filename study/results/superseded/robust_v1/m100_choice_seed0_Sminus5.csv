@@ -1,0 +1,433 @@
+tag,evidence,fold,budget,standard,pick,later
+seed0,last,153,0.1,events,none,0
+seed0,last,153,0.1,"jobs, limit per rule",none,0
+seed0,last,153,0.1,"jobs, gate 1",none,0
+seed0,last,153,0.1,"jobs, gates 1 and 2",none,0
+seed0,last,153,0.1,"busy nodes, gate 1",none,0
+seed0,last,153,0.1,"busy nodes, gates 1 and 2",none,0
+seed0,last,153,0.25,events,none,0
+seed0,last,153,0.25,"jobs, limit per rule",none,0
+seed0,last,153,0.25,"jobs, gate 1",none,0
+seed0,last,153,0.25,"jobs, gates 1 and 2",none,0
+seed0,last,153,0.25,"busy nodes, gate 1",none,0
+seed0,last,153,0.25,"busy nodes, gates 1 and 2",none,0
+seed0,last,153,0.5,events,none,0
+seed0,last,153,0.5,"jobs, limit per rule",none,0
+seed0,last,153,0.5,"jobs, gate 1",none,0
+seed0,last,153,0.5,"jobs, gates 1 and 2",none,0
+seed0,last,153,0.5,"busy nodes, gate 1",none,0
+seed0,last,153,0.5,"busy nodes, gates 1 and 2",none,0
+seed0,last,153,1.0,events,C,0
+seed0,last,153,1.0,"jobs, limit per rule",none,0
+seed0,last,153,1.0,"jobs, gate 1",none,0
+seed0,last,153,1.0,"jobs, gates 1 and 2",none,0
+seed0,last,153,1.0,"busy nodes, gate 1",none,0
+seed0,last,153,1.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,153,2.0,events,C,0
+seed0,last,153,2.0,"jobs, limit per rule",none,0
+seed0,last,153,2.0,"jobs, gate 1",none,0
+seed0,last,153,2.0,"jobs, gates 1 and 2",none,0
+seed0,last,153,2.0,"busy nodes, gate 1",none,0
+seed0,last,153,2.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,153,5.0,events,C,0
+seed0,last,153,5.0,"jobs, limit per rule",none,0
+seed0,last,153,5.0,"jobs, gate 1",none,0
+seed0,last,153,5.0,"jobs, gates 1 and 2",none,0
+seed0,last,153,5.0,"busy nodes, gate 1",none,0
+seed0,last,153,5.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,154,0.1,events,none,0
+seed0,last,154,0.1,"jobs, limit per rule",none,0
+seed0,last,154,0.1,"jobs, gate 1",none,0
+seed0,last,154,0.1,"jobs, gates 1 and 2",none,0
+seed0,last,154,0.1,"busy nodes, gate 1",none,0
+seed0,last,154,0.1,"busy nodes, gates 1 and 2",none,0
+seed0,last,154,0.25,events,none,0
+seed0,last,154,0.25,"jobs, limit per rule",none,0
+seed0,last,154,0.25,"jobs, gate 1",none,0
+seed0,last,154,0.25,"jobs, gates 1 and 2",none,0
+seed0,last,154,0.25,"busy nodes, gate 1",none,0
+seed0,last,154,0.25,"busy nodes, gates 1 and 2",none,0
+seed0,last,154,0.5,events,none,0
+seed0,last,154,0.5,"jobs, limit per rule",none,0
+seed0,last,154,0.5,"jobs, gate 1",none,0
+seed0,last,154,0.5,"jobs, gates 1 and 2",none,0
+seed0,last,154,0.5,"busy nodes, gate 1",none,0
+seed0,last,154,0.5,"busy nodes, gates 1 and 2",none,0
+seed0,last,154,1.0,events,A,0
+seed0,last,154,1.0,"jobs, limit per rule",none,0
+seed0,last,154,1.0,"jobs, gate 1",none,0
+seed0,last,154,1.0,"jobs, gates 1 and 2",none,0
+seed0,last,154,1.0,"busy nodes, gate 1",none,0
+seed0,last,154,1.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,154,2.0,events,A,0
+seed0,last,154,2.0,"jobs, limit per rule",none,0
+seed0,last,154,2.0,"jobs, gate 1",none,0
+seed0,last,154,2.0,"jobs, gates 1 and 2",none,0
+seed0,last,154,2.0,"busy nodes, gate 1",none,0
+seed0,last,154,2.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,154,5.0,events,A,0
+seed0,last,154,5.0,"jobs, limit per rule",none,0
+seed0,last,154,5.0,"jobs, gate 1",none,0
+seed0,last,154,5.0,"jobs, gates 1 and 2",none,0
+seed0,last,154,5.0,"busy nodes, gate 1",none,0
+seed0,last,154,5.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,155,0.1,events,none,0
+seed0,last,155,0.1,"jobs, limit per rule",none,0
+seed0,last,155,0.1,"jobs, gate 1",none,0
+seed0,last,155,0.1,"jobs, gates 1 and 2",none,0
+seed0,last,155,0.1,"busy nodes, gate 1",none,0
+seed0,last,155,0.1,"busy nodes, gates 1 and 2",none,0
+seed0,last,155,0.25,events,B,0
+seed0,last,155,0.25,"jobs, limit per rule",none,0
+seed0,last,155,0.25,"jobs, gate 1",none,0
+seed0,last,155,0.25,"jobs, gates 1 and 2",none,0
+seed0,last,155,0.25,"busy nodes, gate 1",none,0
+seed0,last,155,0.25,"busy nodes, gates 1 and 2",none,0
+seed0,last,155,0.5,events,B,0
+seed0,last,155,0.5,"jobs, limit per rule",none,0
+seed0,last,155,0.5,"jobs, gate 1",none,0
+seed0,last,155,0.5,"jobs, gates 1 and 2",none,0
+seed0,last,155,0.5,"busy nodes, gate 1",none,0
+seed0,last,155,0.5,"busy nodes, gates 1 and 2",none,0
+seed0,last,155,1.0,events,B,0
+seed0,last,155,1.0,"jobs, limit per rule",none,0
+seed0,last,155,1.0,"jobs, gate 1",none,0
+seed0,last,155,1.0,"jobs, gates 1 and 2",none,0
+seed0,last,155,1.0,"busy nodes, gate 1",none,0
+seed0,last,155,1.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,155,2.0,events,B,0
+seed0,last,155,2.0,"jobs, limit per rule",none,0
+seed0,last,155,2.0,"jobs, gate 1",none,0
+seed0,last,155,2.0,"jobs, gates 1 and 2",none,0
+seed0,last,155,2.0,"busy nodes, gate 1",none,0
+seed0,last,155,2.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,155,5.0,events,none,0
+seed0,last,155,5.0,"jobs, limit per rule",none,0
+seed0,last,155,5.0,"jobs, gate 1",none,0
+seed0,last,155,5.0,"jobs, gates 1 and 2",none,0
+seed0,last,155,5.0,"busy nodes, gate 1",none,0
+seed0,last,155,5.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,156,0.1,events,C,0
+seed0,last,156,0.1,"jobs, limit per rule",none,0
+seed0,last,156,0.1,"jobs, gate 1",none,0
+seed0,last,156,0.1,"jobs, gates 1 and 2",none,0
+seed0,last,156,0.1,"busy nodes, gate 1",none,0
+seed0,last,156,0.1,"busy nodes, gates 1 and 2",none,0
+seed0,last,156,0.25,events,C,0
+seed0,last,156,0.25,"jobs, limit per rule",none,0
+seed0,last,156,0.25,"jobs, gate 1",none,0
+seed0,last,156,0.25,"jobs, gates 1 and 2",none,0
+seed0,last,156,0.25,"busy nodes, gate 1",none,0
+seed0,last,156,0.25,"busy nodes, gates 1 and 2",none,0
+seed0,last,156,0.5,events,C,0
+seed0,last,156,0.5,"jobs, limit per rule",none,0
+seed0,last,156,0.5,"jobs, gate 1",none,0
+seed0,last,156,0.5,"jobs, gates 1 and 2",none,0
+seed0,last,156,0.5,"busy nodes, gate 1",none,0
+seed0,last,156,0.5,"busy nodes, gates 1 and 2",none,0
+seed0,last,156,1.0,events,C,0
+seed0,last,156,1.0,"jobs, limit per rule",none,0
+seed0,last,156,1.0,"jobs, gate 1",none,0
+seed0,last,156,1.0,"jobs, gates 1 and 2",none,0
+seed0,last,156,1.0,"busy nodes, gate 1",none,0
+seed0,last,156,1.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,156,2.0,events,C,0
+seed0,last,156,2.0,"jobs, limit per rule",none,0
+seed0,last,156,2.0,"jobs, gate 1",none,0
+seed0,last,156,2.0,"jobs, gates 1 and 2",none,0
+seed0,last,156,2.0,"busy nodes, gate 1",none,0
+seed0,last,156,2.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,156,5.0,events,C,1
+seed0,last,156,5.0,"jobs, limit per rule",none,0
+seed0,last,156,5.0,"jobs, gate 1",none,0
+seed0,last,156,5.0,"jobs, gates 1 and 2",none,0
+seed0,last,156,5.0,"busy nodes, gate 1",none,0
+seed0,last,156,5.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,157,0.1,events,A,0
+seed0,last,157,0.1,"jobs, limit per rule",none,0
+seed0,last,157,0.1,"jobs, gate 1",none,0
+seed0,last,157,0.1,"jobs, gates 1 and 2",none,0
+seed0,last,157,0.1,"busy nodes, gate 1",none,0
+seed0,last,157,0.1,"busy nodes, gates 1 and 2",none,0
+seed0,last,157,0.25,events,A,0
+seed0,last,157,0.25,"jobs, limit per rule",none,0
+seed0,last,157,0.25,"jobs, gate 1",none,0
+seed0,last,157,0.25,"jobs, gates 1 and 2",none,0
+seed0,last,157,0.25,"busy nodes, gate 1",none,0
+seed0,last,157,0.25,"busy nodes, gates 1 and 2",none,0
+seed0,last,157,0.5,events,A,0
+seed0,last,157,0.5,"jobs, limit per rule",none,0
+seed0,last,157,0.5,"jobs, gate 1",none,0
+seed0,last,157,0.5,"jobs, gates 1 and 2",none,0
+seed0,last,157,0.5,"busy nodes, gate 1",none,0
+seed0,last,157,0.5,"busy nodes, gates 1 and 2",none,0
+seed0,last,157,1.0,events,A,0
+seed0,last,157,1.0,"jobs, limit per rule",none,0
+seed0,last,157,1.0,"jobs, gate 1",none,0
+seed0,last,157,1.0,"jobs, gates 1 and 2",none,0
+seed0,last,157,1.0,"busy nodes, gate 1",none,0
+seed0,last,157,1.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,157,2.0,events,A,0
+seed0,last,157,2.0,"jobs, limit per rule",none,0
+seed0,last,157,2.0,"jobs, gate 1",none,0
+seed0,last,157,2.0,"jobs, gates 1 and 2",none,0
+seed0,last,157,2.0,"busy nodes, gate 1",none,0
+seed0,last,157,2.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,157,5.0,events,C,1
+seed0,last,157,5.0,"jobs, limit per rule",none,0
+seed0,last,157,5.0,"jobs, gate 1",none,0
+seed0,last,157,5.0,"jobs, gates 1 and 2",none,0
+seed0,last,157,5.0,"busy nodes, gate 1",none,0
+seed0,last,157,5.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,158,0.1,events,none,0
+seed0,last,158,0.1,"jobs, limit per rule",none,0
+seed0,last,158,0.1,"jobs, gate 1",none,0
+seed0,last,158,0.1,"jobs, gates 1 and 2",none,0
+seed0,last,158,0.1,"busy nodes, gate 1",none,0
+seed0,last,158,0.1,"busy nodes, gates 1 and 2",none,0
+seed0,last,158,0.25,events,none,0
+seed0,last,158,0.25,"jobs, limit per rule",none,0
+seed0,last,158,0.25,"jobs, gate 1",none,0
+seed0,last,158,0.25,"jobs, gates 1 and 2",none,0
+seed0,last,158,0.25,"busy nodes, gate 1",none,0
+seed0,last,158,0.25,"busy nodes, gates 1 and 2",none,0
+seed0,last,158,0.5,events,none,0
+seed0,last,158,0.5,"jobs, limit per rule",none,0
+seed0,last,158,0.5,"jobs, gate 1",none,0
+seed0,last,158,0.5,"jobs, gates 1 and 2",none,0
+seed0,last,158,0.5,"busy nodes, gate 1",none,0
+seed0,last,158,0.5,"busy nodes, gates 1 and 2",none,0
+seed0,last,158,1.0,events,C,0
+seed0,last,158,1.0,"jobs, limit per rule",C,0
+seed0,last,158,1.0,"jobs, gate 1",C,0
+seed0,last,158,1.0,"jobs, gates 1 and 2",none,0
+seed0,last,158,1.0,"busy nodes, gate 1",C,0
+seed0,last,158,1.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,158,2.0,events,C,0
+seed0,last,158,2.0,"jobs, limit per rule",C,0
+seed0,last,158,2.0,"jobs, gate 1",C,0
+seed0,last,158,2.0,"jobs, gates 1 and 2",none,0
+seed0,last,158,2.0,"busy nodes, gate 1",C,0
+seed0,last,158,2.0,"busy nodes, gates 1 and 2",none,0
+seed0,last,158,5.0,events,C,0
+seed0,last,158,5.0,"jobs, limit per rule",C,0
+seed0,last,158,5.0,"jobs, gate 1",C,0
+seed0,last,158,5.0,"jobs, gates 1 and 2",none,0
+seed0,last,158,5.0,"busy nodes, gate 1",C,0
+seed0,last,158,5.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,153,0.1,events,none,0
+seed0,history,153,0.1,"jobs, limit per rule",none,0
+seed0,history,153,0.1,"jobs, gate 1",none,0
+seed0,history,153,0.1,"jobs, gates 1 and 2",none,0
+seed0,history,153,0.1,"busy nodes, gate 1",none,0
+seed0,history,153,0.1,"busy nodes, gates 1 and 2",none,0
+seed0,history,153,0.25,events,none,0
+seed0,history,153,0.25,"jobs, limit per rule",none,0
+seed0,history,153,0.25,"jobs, gate 1",none,0
+seed0,history,153,0.25,"jobs, gates 1 and 2",none,0
+seed0,history,153,0.25,"busy nodes, gate 1",none,0
+seed0,history,153,0.25,"busy nodes, gates 1 and 2",none,0
+seed0,history,153,0.5,events,none,0
+seed0,history,153,0.5,"jobs, limit per rule",none,0
+seed0,history,153,0.5,"jobs, gate 1",none,0
+seed0,history,153,0.5,"jobs, gates 1 and 2",none,0
+seed0,history,153,0.5,"busy nodes, gate 1",none,0
+seed0,history,153,0.5,"busy nodes, gates 1 and 2",none,0
+seed0,history,153,1.0,events,C,0
+seed0,history,153,1.0,"jobs, limit per rule",none,0
+seed0,history,153,1.0,"jobs, gate 1",none,0
+seed0,history,153,1.0,"jobs, gates 1 and 2",none,0
+seed0,history,153,1.0,"busy nodes, gate 1",none,0
+seed0,history,153,1.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,153,2.0,events,C,0
+seed0,history,153,2.0,"jobs, limit per rule",none,0
+seed0,history,153,2.0,"jobs, gate 1",none,0
+seed0,history,153,2.0,"jobs, gates 1 and 2",none,0
+seed0,history,153,2.0,"busy nodes, gate 1",none,0
+seed0,history,153,2.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,153,5.0,events,C,0
+seed0,history,153,5.0,"jobs, limit per rule",none,0
+seed0,history,153,5.0,"jobs, gate 1",none,0
+seed0,history,153,5.0,"jobs, gates 1 and 2",none,0
+seed0,history,153,5.0,"busy nodes, gate 1",none,0
+seed0,history,153,5.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,154,0.1,events,none,0
+seed0,history,154,0.1,"jobs, limit per rule",none,0
+seed0,history,154,0.1,"jobs, gate 1",none,0
+seed0,history,154,0.1,"jobs, gates 1 and 2",none,0
+seed0,history,154,0.1,"busy nodes, gate 1",none,0
+seed0,history,154,0.1,"busy nodes, gates 1 and 2",none,0
+seed0,history,154,0.25,events,none,0
+seed0,history,154,0.25,"jobs, limit per rule",none,0
+seed0,history,154,0.25,"jobs, gate 1",none,0
+seed0,history,154,0.25,"jobs, gates 1 and 2",none,0
+seed0,history,154,0.25,"busy nodes, gate 1",none,0
+seed0,history,154,0.25,"busy nodes, gates 1 and 2",none,0
+seed0,history,154,0.5,events,none,0
+seed0,history,154,0.5,"jobs, limit per rule",none,0
+seed0,history,154,0.5,"jobs, gate 1",none,0
+seed0,history,154,0.5,"jobs, gates 1 and 2",none,0
+seed0,history,154,0.5,"busy nodes, gate 1",none,0
+seed0,history,154,0.5,"busy nodes, gates 1 and 2",none,0
+seed0,history,154,1.0,events,A,0
+seed0,history,154,1.0,"jobs, limit per rule",none,0
+seed0,history,154,1.0,"jobs, gate 1",none,0
+seed0,history,154,1.0,"jobs, gates 1 and 2",none,0
+seed0,history,154,1.0,"busy nodes, gate 1",none,0
+seed0,history,154,1.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,154,2.0,events,C,0
+seed0,history,154,2.0,"jobs, limit per rule",none,0
+seed0,history,154,2.0,"jobs, gate 1",none,0
+seed0,history,154,2.0,"jobs, gates 1 and 2",none,0
+seed0,history,154,2.0,"busy nodes, gate 1",none,0
+seed0,history,154,2.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,154,5.0,events,C,0
+seed0,history,154,5.0,"jobs, limit per rule",none,0
+seed0,history,154,5.0,"jobs, gate 1",none,0
+seed0,history,154,5.0,"jobs, gates 1 and 2",none,0
+seed0,history,154,5.0,"busy nodes, gate 1",none,0
+seed0,history,154,5.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,155,0.1,events,none,0
+seed0,history,155,0.1,"jobs, limit per rule",none,0
+seed0,history,155,0.1,"jobs, gate 1",none,0
+seed0,history,155,0.1,"jobs, gates 1 and 2",none,0
+seed0,history,155,0.1,"busy nodes, gate 1",none,0
+seed0,history,155,0.1,"busy nodes, gates 1 and 2",none,0
+seed0,history,155,0.25,events,B,0
+seed0,history,155,0.25,"jobs, limit per rule",none,0
+seed0,history,155,0.25,"jobs, gate 1",none,0
+seed0,history,155,0.25,"jobs, gates 1 and 2",none,0
+seed0,history,155,0.25,"busy nodes, gate 1",none,0
+seed0,history,155,0.25,"busy nodes, gates 1 and 2",none,0
+seed0,history,155,0.5,events,C,0
+seed0,history,155,0.5,"jobs, limit per rule",none,0
+seed0,history,155,0.5,"jobs, gate 1",none,0
+seed0,history,155,0.5,"jobs, gates 1 and 2",none,0
+seed0,history,155,0.5,"busy nodes, gate 1",none,0
+seed0,history,155,0.5,"busy nodes, gates 1 and 2",none,0
+seed0,history,155,1.0,events,C,0
+seed0,history,155,1.0,"jobs, limit per rule",none,0
+seed0,history,155,1.0,"jobs, gate 1",none,0
+seed0,history,155,1.0,"jobs, gates 1 and 2",none,0
+seed0,history,155,1.0,"busy nodes, gate 1",none,0
+seed0,history,155,1.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,155,2.0,events,C,0
+seed0,history,155,2.0,"jobs, limit per rule",none,0
+seed0,history,155,2.0,"jobs, gate 1",none,0
+seed0,history,155,2.0,"jobs, gates 1 and 2",none,0
+seed0,history,155,2.0,"busy nodes, gate 1",none,0
+seed0,history,155,2.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,155,5.0,events,C,0
+seed0,history,155,5.0,"jobs, limit per rule",none,0
+seed0,history,155,5.0,"jobs, gate 1",none,0
+seed0,history,155,5.0,"jobs, gates 1 and 2",none,0
+seed0,history,155,5.0,"busy nodes, gate 1",none,0
+seed0,history,155,5.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,156,0.1,events,C,0
+seed0,history,156,0.1,"jobs, limit per rule",none,0
+seed0,history,156,0.1,"jobs, gate 1",none,0
+seed0,history,156,0.1,"jobs, gates 1 and 2",none,0
+seed0,history,156,0.1,"busy nodes, gate 1",none,0
+seed0,history,156,0.1,"busy nodes, gates 1 and 2",none,0
+seed0,history,156,0.25,events,C,0
+seed0,history,156,0.25,"jobs, limit per rule",none,0
+seed0,history,156,0.25,"jobs, gate 1",none,0
+seed0,history,156,0.25,"jobs, gates 1 and 2",none,0
+seed0,history,156,0.25,"busy nodes, gate 1",none,0
+seed0,history,156,0.25,"busy nodes, gates 1 and 2",none,0
+seed0,history,156,0.5,events,C,0
+seed0,history,156,0.5,"jobs, limit per rule",none,0
+seed0,history,156,0.5,"jobs, gate 1",none,0
+seed0,history,156,0.5,"jobs, gates 1 and 2",none,0
+seed0,history,156,0.5,"busy nodes, gate 1",none,0
+seed0,history,156,0.5,"busy nodes, gates 1 and 2",none,0
+seed0,history,156,1.0,events,C,0
+seed0,history,156,1.0,"jobs, limit per rule",none,0
+seed0,history,156,1.0,"jobs, gate 1",none,0
+seed0,history,156,1.0,"jobs, gates 1 and 2",none,0
+seed0,history,156,1.0,"busy nodes, gate 1",none,0
+seed0,history,156,1.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,156,2.0,events,C,0
+seed0,history,156,2.0,"jobs, limit per rule",none,0
+seed0,history,156,2.0,"jobs, gate 1",none,0
+seed0,history,156,2.0,"jobs, gates 1 and 2",none,0
+seed0,history,156,2.0,"busy nodes, gate 1",none,0
+seed0,history,156,2.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,156,5.0,events,C,1
+seed0,history,156,5.0,"jobs, limit per rule",none,0
+seed0,history,156,5.0,"jobs, gate 1",none,0
+seed0,history,156,5.0,"jobs, gates 1 and 2",none,0
+seed0,history,156,5.0,"busy nodes, gate 1",none,0
+seed0,history,156,5.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,157,0.1,events,A,0
+seed0,history,157,0.1,"jobs, limit per rule",none,0
+seed0,history,157,0.1,"jobs, gate 1",none,0
+seed0,history,157,0.1,"jobs, gates 1 and 2",none,0
+seed0,history,157,0.1,"busy nodes, gate 1",none,0
+seed0,history,157,0.1,"busy nodes, gates 1 and 2",none,0
+seed0,history,157,0.25,events,A,0
+seed0,history,157,0.25,"jobs, limit per rule",none,0
+seed0,history,157,0.25,"jobs, gate 1",none,0
+seed0,history,157,0.25,"jobs, gates 1 and 2",none,0
+seed0,history,157,0.25,"busy nodes, gate 1",none,0
+seed0,history,157,0.25,"busy nodes, gates 1 and 2",none,0
+seed0,history,157,0.5,events,A,0
+seed0,history,157,0.5,"jobs, limit per rule",none,0
+seed0,history,157,0.5,"jobs, gate 1",none,0
+seed0,history,157,0.5,"jobs, gates 1 and 2",none,0
+seed0,history,157,0.5,"busy nodes, gate 1",none,0
+seed0,history,157,0.5,"busy nodes, gates 1 and 2",none,0
+seed0,history,157,1.0,events,A,0
+seed0,history,157,1.0,"jobs, limit per rule",none,0
+seed0,history,157,1.0,"jobs, gate 1",none,0
+seed0,history,157,1.0,"jobs, gates 1 and 2",none,0
+seed0,history,157,1.0,"busy nodes, gate 1",none,0
+seed0,history,157,1.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,157,2.0,events,C,0
+seed0,history,157,2.0,"jobs, limit per rule",none,0
+seed0,history,157,2.0,"jobs, gate 1",none,0
+seed0,history,157,2.0,"jobs, gates 1 and 2",none,0
+seed0,history,157,2.0,"busy nodes, gate 1",none,0
+seed0,history,157,2.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,157,5.0,events,C,1
+seed0,history,157,5.0,"jobs, limit per rule",none,0
+seed0,history,157,5.0,"jobs, gate 1",none,0
+seed0,history,157,5.0,"jobs, gates 1 and 2",none,0
+seed0,history,157,5.0,"busy nodes, gate 1",none,0
+seed0,history,157,5.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,158,0.1,events,A,0
+seed0,history,158,0.1,"jobs, limit per rule",none,0
+seed0,history,158,0.1,"jobs, gate 1",none,0
+seed0,history,158,0.1,"jobs, gates 1 and 2",none,0
+seed0,history,158,0.1,"busy nodes, gate 1",none,0
+seed0,history,158,0.1,"busy nodes, gates 1 and 2",none,0
+seed0,history,158,0.25,events,A,0
+seed0,history,158,0.25,"jobs, limit per rule",none,0
+seed0,history,158,0.25,"jobs, gate 1",none,0
+seed0,history,158,0.25,"jobs, gates 1 and 2",none,0
+seed0,history,158,0.25,"busy nodes, gate 1",none,0
+seed0,history,158,0.25,"busy nodes, gates 1 and 2",none,0
+seed0,history,158,0.5,events,A,0
+seed0,history,158,0.5,"jobs, limit per rule",none,0
+seed0,history,158,0.5,"jobs, gate 1",none,0
+seed0,history,158,0.5,"jobs, gates 1 and 2",none,0
+seed0,history,158,0.5,"busy nodes, gate 1",none,0
+seed0,history,158,0.5,"busy nodes, gates 1 and 2",none,0
+seed0,history,158,1.0,events,A,0
+seed0,history,158,1.0,"jobs, limit per rule",none,0
+seed0,history,158,1.0,"jobs, gate 1",none,0
+seed0,history,158,1.0,"jobs, gates 1 and 2",none,0
+seed0,history,158,1.0,"busy nodes, gate 1",none,0
+seed0,history,158,1.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,158,2.0,events,A,0
+seed0,history,158,2.0,"jobs, limit per rule",A,0
+seed0,history,158,2.0,"jobs, gate 1",none,0
+seed0,history,158,2.0,"jobs, gates 1 and 2",none,0
+seed0,history,158,2.0,"busy nodes, gate 1",none,0
+seed0,history,158,2.0,"busy nodes, gates 1 and 2",none,0
+seed0,history,158,5.0,events,C,0
+seed0,history,158,5.0,"jobs, limit per rule",C,0
+seed0,history,158,5.0,"jobs, gate 1",none,0
+seed0,history,158,5.0,"jobs, gates 1 and 2",none,0
+seed0,history,158,5.0,"busy nodes, gate 1",none,0
+seed0,history,158,5.0,"busy nodes, gates 1 and 2",none,0

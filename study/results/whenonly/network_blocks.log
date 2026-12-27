@@ -1,0 +1,32 @@
+seed 0 block 0 epoch 1 22
+seed 0 block 1 epoch 1 38
+seed 0 block 2 epoch 1 54
+seed 0 block 3 epoch 1 74
+seed 0 block 4 epoch 1 95
+seed 0 block 5 epoch 1 115
+seed 0 block 6 epoch 1 135
+seed 0 block 7 epoch 2 156
+seed 0 block 8 epoch 1 180
+seed 0 block 9 epoch 1 206
+seed 1 block 0 epoch 1 229
+seed 1 block 1 epoch 1 249
+seed 1 block 2 epoch 1 269
+seed 1 block 3 epoch 5 292
+seed 1 block 4 epoch 1 315
+seed 1 block 5 epoch 2 336
+seed 1 block 6 epoch 3 357
+seed 1 block 7 epoch 4 376
+seed 1 block 8 epoch 9 397
+seed 1 block 9 epoch 2 420
+seed 2 block 0 epoch 1 442
+seed 2 block 1 epoch 1 460
+seed 2 block 2 epoch 1 478
+seed 2 block 3 epoch 1 500
+seed 2 block 4 epoch 1 523
+seed 2 block 5 epoch 1 544
+seed 2 block 6 epoch 1 566
+seed 2 block 7 epoch 4 586
+seed 2 block 8 epoch 1 606
+seed 2 block 9 epoch 3 629
+{'incidents': 297, 'cases': 2850, 'when': np.float64(0.832645459291201), 'when_lo': np.float64(0.8126433057362473), 'when_hi': np.float64(0.8541237043475021), 'age': np.float64(0.8521605388524729), 'age_lo': np.float64(0.837231897980639), 'age_hi': np.float64(0.8662875186224325), 'd': np.float64(-0.01951507956127189), 'd_lo': np.float64(-0.03354982841088977), 'd_hi': np.float64(-0.005063179388269008), 'system': 'Stampede', 'design': 'ten blocks in turn', 'model': 'GRU'} 629
+network minus trees [-0.014, -0.034, 0.006] 297 629

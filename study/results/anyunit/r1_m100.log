@@ -1,0 +1,33 @@
+nodes 846 scorable 730 losses 1177 jobs 721 incidents 154 3 s
+fold 158 budget 1
+    alerts  hits  expected      p     saved     low  displaced
+A  14892.0   2.0     2.860  0.779   136.588  11.175  91293.838
+B    869.0   0.0     0.515  1.000     0.000   0.000   8404.812
+C  10358.0   1.0     1.571  0.792  1151.520  59.065  72505.619
+fold 158 budget 5
+    alerts  hits  expected      p     saved      low   displaced
+A  53009.0   3.0     8.065  0.987   162.364   22.147  419804.038
+B   7974.0   3.0     7.899  0.985   811.130  112.510   83935.027
+C  35061.0   6.0     8.638  0.860  1809.425  312.533  313691.673
+m100 6 h both deploys 0 of 108 | later hits 0.0 expected 0.0 saved 0 displaced 0
+m100 6 h test 1 deploys 1 of 108 | later hits 0.0 expected 0.0 saved 0 displaced 0
+m100 24 h both deploys 0 of 108 | later hits 0.0 expected 0.0 saved 0 displaced 0
+m100 24 h test 1 deploys 0 of 108 | later hits 0.0 expected 0.0 saved 0 displaced 0
+m100 72 h both deploys 0 of 108 | later hits 0.0 expected 0.0 saved 0 displaced 0
+m100 72 h test 1 deploys 0 of 108 | later hits 0.0 expected 0.0 saved 0 displaced 0
+m100 168 h both deploys 0 of 108 | later hits 0.0 expected 0.0 saved 0 displaced 0
+m100 168 h test 1 deploys 0 of 108 | later hits 0.0 expected 0.0 saved 0 displaced 0
+Empty DataFrame
+Columns: [system, hours, budget, seed, fold, candidates, standard, pick, sel_hits, sel_expected, sel_p, sel_saved, sel_low, sel_displaced, later_alerts, later_windows, later_hits, later_jobs, later_expected, later_p, later_saved, later_low, later_saved_nockpt, later_displaced, later_incidents, later_lost]
+Index: []
+quarantine after a failure
+system  hours    period  alerts  windows  hits  jobs  expected     p   saved   low  saved_nockpt  displaced  incidents      lost
+  m100    6.0 selection     576      494     3     9     1.416 0.170 115.109 5.904       115.109    576.574         52  9452.667
+  m100    6.0     later     601      490     3     6     1.292 0.141   0.000 0.000         0.000    231.114        102 11586.235
+  m100   24.0 selection     576      490     4    10     1.896 0.125 115.109 5.904       115.109   4793.421         52  9452.667
+  m100   24.0     later     601      489     4     7     1.872 0.121   0.015 0.001         0.015   2253.682        102 11586.235
+  m100   72.0 selection     576      490     4    10     2.529 0.249 115.109 5.904       115.109  24132.834         52  9452.667
+  m100   72.0     later     601      485     8    11     2.517 0.004   2.564 0.383         2.564  24862.615        102 11586.235
+  m100  168.0 selection     576      488     7    19     5.027 0.242 115.310 5.966       115.310  67110.156         52  9452.667
+  m100  168.0     later     601      481    11    15     4.254 0.004 109.426 6.464       109.426  76192.706        102 11586.235
+35 s

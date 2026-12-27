@@ -1,0 +1,32 @@
+hosts 982 jobs on hosts 13669709 5 s
+             alerts  hits  expected       p   saved     low  saved_nockpt   displaced
+2|0.1|both    101.0   1.0    0.0293  0.0289  0.2997  0.0154        0.2997    615.0522
+2|0.25|both   356.0   1.0    0.2260  0.2023  0.2997  0.0154        0.2997   2288.0878
+1|0.5|both   1004.0   1.0    0.3358  0.2852  0.2997  0.0154        0.2997   6840.3358
+0|0.25|both  1395.0   1.0    0.5158  0.4030  0.2997  0.0154        0.2997  11700.9431
+2|0.5|both   1133.0   1.0    0.7586  0.5317  0.2997  0.0154        0.2997   7283.0833
+1|1|both     2389.0   1.0    0.8253  0.5619  0.2997  0.0154        0.2997  14728.7981
+0|0.5|both   2419.0   1.0    0.9213  0.6020  0.2997  0.0154        0.2997  18585.8744
+2|2|usage    3618.0   1.0    0.9702  0.6210  0.4631  0.0238        0.4631  26186.7225
+stampede 6 h both deploys 0 of 18 | later hits 0.0 expected 0.0 saved 0 displaced 0
+stampede 6 h test 1 deploys 0 of 18 | later hits 0.0 expected 0.0 saved 0 displaced 0
+stampede 24 h both deploys 0 of 18 | later hits 0.0 expected 0.0 saved 0 displaced 0
+stampede 24 h test 1 deploys 0 of 18 | later hits 0.0 expected 0.0 saved 0 displaced 0
+stampede 72 h both deploys 0 of 18 | later hits 0.0 expected 0.0 saved 0 displaced 0
+stampede 72 h test 1 deploys 0 of 18 | later hits 0.0 expected 0.0 saved 0 displaced 0
+stampede 168 h both deploys 0 of 18 | later hits 0.0 expected 0.0 saved 0 displaced 0
+stampede 168 h test 1 deploys 0 of 18 | later hits 0.0 expected 0.0 saved 0 displaced 0
+Empty DataFrame
+Columns: [system, hours, budget, seed, candidates, standard, pick]
+Index: []
+quarantine after a failure
+  system  hours    period  alerts  windows  hits  jobs  expected     p   saved    low  saved_nockpt  displaced  incidents      lost
+stampede    6.0 selection    1298     1297     3     3     0.996 0.080  17.567  2.589       254.567   1670.073        546 38133.224
+stampede    6.0     later     361      361     0     0     0.459 1.000   0.000  0.000         0.000    247.684        105 14753.798
+stampede   24.0 selection    1298     1293     9     9     4.675 0.049  70.105 22.182       490.105  11790.969        546 38133.224
+stampede   24.0     later     361      361     0     0     0.523 1.000   0.000  0.000         0.000   2210.682        105 14753.798
+stampede   72.0 selection    1298     1288    10    10     9.141 0.431  70.871 22.786       511.871  40460.399        546 38133.224
+stampede   72.0     later     361      361     0     0     0.709 1.000   0.000  0.000         0.000   9682.554        105 14753.798
+stampede  168.0 selection    1298     1284    14    16    17.075 0.804 267.678 86.058      2364.678  99587.429        546 38133.224
+stampede  168.0     later     361      361     0     0     0.981 1.000   0.000  0.000         0.000  26654.734        105 14753.798
+6 s

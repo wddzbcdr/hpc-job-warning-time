@@ -1,0 +1,30 @@
+seed2
+share of cases in which the standard would deploy the model
+std               J_inc  J_job  L_event  L_time  S_busy_inc
+what    evidence                                           
+real    history   0.000  0.014    0.278   0.000       0.000
+        last      0.000  0.000    0.292   0.125       0.028
+shifted history   0.002  0.013    0.033   0.002       0.000
+        last      0.004  0.009    0.024   0.006       0.006
+std           J_inc  J_job  L_event  L_time  S_busy_inc
+set evidence                                           
+A   history   0.003  0.015    0.039   0.001       0.000
+    last      0.006  0.014    0.032   0.007       0.009
+B   history   0.002  0.014    0.027   0.001       0.000
+    last      0.002  0.003    0.018   0.006       0.003
+C   history   0.002  0.011    0.034   0.004       0.000
+    last      0.005  0.010    0.023   0.006       0.005
+real alerts above the 95% point of their own shifted copies
+                    sum        size        
+set                   A  B   C    A   B   C
+evidence std                               
+history  J_inc        0  0   1   24  24  24
+         J_job        0  0   0   24  24  24
+         L_event      7  3  13   24  24  24
+         L_time       1  7   8   24  24  24
+         S_busy_inc   0  1   1   24  24  24
+last     J_inc        0  0   1   24  24  24
+         J_job        0  0   0   24  24  24
+         L_event     10  7   9   24  24  24
+         L_time       6  8   8   24  24  24
+         S_busy_inc   0  1   1   24  24  24

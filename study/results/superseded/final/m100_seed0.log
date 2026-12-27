@@ -1,0 +1,59 @@
+break-even precision by fold {153: np.float64(0.0034), 154: np.float64(0.0037), 155: np.float64(0.0043), 156: np.float64(0.0048), 157: np.float64(0.0051), 158: np.float64(0.0061)}
+                                    deployed  later
+evidence standard                                  
+last     events                           25      2
+         jobs, limit per rule              2      0
+         jobs, gate 1                      2      0
+         jobs, gates 1 and 2               0      0
+         busy nodes, gate 1                2      0
+         busy nodes, gates 1 and 2         0      0
+history  events                           29      2
+         jobs, limit per rule              2      0
+         jobs, gate 1                      0      0
+         jobs, gates 1 and 2               0      0
+         busy nodes, gate 1                0      0
+         busy nodes, gates 1 and 2         0      0
+false deployments, alerts without information
+evidence                   history
+events                       0.029
+jobs, limit per rule         0.000
+jobs, gate 1                 0.000
+jobs, gates 1 and 2          0.000
+busy nodes, gate 1           0.004
+busy nodes, gates 1 and 2    0.000
+positive control: share of choices, all folds and budgets
+pick                              none  useless  useful  real model
+recall standard                                                    
+0.1    events                     0.03     0.26    0.11        0.60
+       jobs, limit per rule       0.42     0.00    0.58        0.00
+       jobs, gate 1               0.42     0.00    0.58        0.00
+       jobs, gates 1 and 2        0.74     0.00    0.26        0.00
+       busy nodes, gate 1         0.33     0.00    0.67        0.00
+       busy nodes, gates 1 and 2  0.50     0.00    0.50        0.00
+0.2    events                     0.01     0.42    0.15        0.42
+       jobs, limit per rule       0.33     0.00    0.67        0.00
+       jobs, gate 1               0.35     0.00    0.65        0.00
+       jobs, gates 1 and 2        0.61     0.00    0.39        0.00
+       busy nodes, gate 1         0.21     0.00    0.79        0.00
+       busy nodes, gates 1 and 2  0.44     0.00    0.56        0.00
+0.4    events                     0.00     0.56    0.29        0.15
+       jobs, limit per rule       0.19     0.00    0.81        0.00
+       jobs, gate 1               0.26     0.00    0.74        0.00
+       jobs, gates 1 and 2        0.67     0.00    0.33        0.00
+       busy nodes, gate 1         0.22     0.00    0.78        0.00
+       busy nodes, gates 1 and 2  0.26     0.00    0.74        0.00
+0.8    events                     0.00     0.44    0.53        0.03
+       jobs, limit per rule       0.07     0.00    0.93        0.00
+       jobs, gate 1               0.18     0.00    0.82        0.00
+       jobs, gates 1 and 2        0.31     0.00    0.69        0.00
+       busy nodes, gate 1         0.03     0.00    0.97        0.00
+       busy nodes, gates 1 and 2  0.03     0.00    0.97        0.00
+incidents protected per fold
+recall                      0.1   0.2   0.4   0.8
+standard                                         
+events                     0.03  0.06  0.18  1.53
+jobs, limit per rule       0.53  1.10  2.25  4.85
+jobs, gate 1               0.53  1.08  2.11  4.56
+jobs, gates 1 and 2        0.31  0.72  1.15  4.24
+busy nodes, gate 1         0.67  1.24  2.22  4.93
+busy nodes, gates 1 and 2  0.47  1.00  2.11  4.93

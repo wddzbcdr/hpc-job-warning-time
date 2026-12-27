@@ -1,0 +1,33 @@
+interval by fold, hours {153: 8.0, 154: 16.0, 155: 16.0, 156: 12.0, 157: 12.0, 158: 16.0}
+break-even precision by fold {153: np.float64(0.015), 154: np.float64(0.0089), 155: np.float64(0.0108), 156: np.float64(0.0131), 157: np.float64(0.0115), 158: np.float64(0.0105)}
+nodes with readings, mean over months: 590 of 846
+               deployed  later  expected  saved  spent
+standard                                              
+jobs                  0      0       0.0    0.0    0.0
+test 1                0      0       0.0    0.0    0.0
+tests 1 and 2         0      0       0.0    0.0    0.0
+Series([], )
+             alarms  per_day  hits  expected      p      saved  saved_low      spent       verdict
+name                                                                                              
+avail<0.558  393270   15.382    12    18.881  0.963   3038.940    864.234  27780.293  not worth it
+avail<0.271   87525    4.566     2     3.938  0.904     10.888      1.710   3850.880  not worth it
+avail<0.228   52238    3.313     2     3.115  0.817     11.305      1.744   2053.733  not worth it
+avail<0.1      5797    0.698     0     0.035  1.000      0.000      0.000    545.707  not worth it
+avail<0.05      700    0.189     0     0.000  1.000      0.000      0.000     20.667    not proven
+swap>0.1     460661   16.337    18    18.302  0.559  12152.056   5911.453  73770.187  not worth it
+swap>0.5      18155    3.019     0     0.374  1.000      8.451      0.433   2501.173  not worth it
+swap>0.9       6947    1.195     0     0.203  1.000      8.484      0.435    373.360  not worth it
+load>128      86812   12.039     6    11.883  0.978    813.271    128.711   4238.053  not worth it
+load>192      15603    3.398     0     1.385  1.000      0.000      0.000   1066.907  not worth it
+load>256       2305    1.307     0     0.145  1.000      0.000      0.000    593.093  not worth it
+load>512       1116    0.699     0     0.006  1.000      0.000      0.000    273.173  not worth it
+system>25     15062    1.733     0     0.566  1.000      0.000      0.000    503.227  not worth it
+stall        135470   13.486     2    13.287  1.000     16.180      4.951   4823.760  not worth it
+procs x1.5     2163    1.200     1     1.496  0.776      1.409      0.100    178.613    not proven
+system>50       469    0.228     0     0.004  1.000      0.000      0.000     16.400    not proven
+system>75        11    0.010     0     0.000  1.000      0.000      0.000      0.107    not proven
+avail<0.02      165    0.063     0     0.000  1.000      0.000      0.000      0.560    not proven
+avail<0.01       45    0.045     0     0.000  1.000      0.000      0.000      0.453    not proven
+wio>10           10    0.015     0     0.000  1.000      0.000      0.000     10.693    not proven
+wio>25            7    0.010     0     0.000  1.000      0.000      0.000     10.507    not proven
+wio>50            7    0.010     0     0.000  1.000      0.000      0.000     10.507    not proven

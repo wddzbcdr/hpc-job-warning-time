@@ -1,0 +1,7 @@
+break-even precision by fold {153: np.float64(0.0151), 154: np.float64(0.0159), 155: np.float64(0.0115), 156: np.float64(0.0103), 157: np.float64(0.0097), 158: np.float64(0.0103)}
+               deployed  later  expected    saved    spent
+standard                                                  
+events               29      5      4.34  1775.37  3566.87
+jobs                  0      0      0.00     0.00     0.00
+test 1                0      0      0.00     0.00     0.00
+tests 1 and 2         0      0      0.00     0.00     0.00

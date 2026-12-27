@@ -1,0 +1,20 @@
+theta units that ever had a job 4401 of 4392 interval 16.0 3
+candidate sets 6 6
+candidates 142 that differ from the toolkit 0 272
+               choices  per_choice  worst  any_choice
+standard                                             
+events               6      0.0540  0.122       0.122
+jobs                 6      0.1493  0.215       0.215
+test 1               6      0.0000  0.000       0.000
+tests 1 and 2        6      0.0000  0.000       0.000
+ratio of random hits to the Poisson mean 0.98 | test 1 the same with both p-values 142 of 142
+
+          hits  random_hits    spent  random_spent  saved  random_saved      net  random_net
+standard                                                                                    
+events     0.0          0.0  14788.5       15903.8    0.0           0.0 -14788.5    -15903.8
+jobs       0.0          0.0   1630.5        1802.3    0.0           0.0  -1630.5     -1802.3
+  standard          choice            pick  alerts  hits  random_hits  p_hits  checkpoints      spent  random_spent  saved  random_saved  random_q50  random_q95  p_saved        net  random_net
+0   events       0.5 1 2 5   MCE 64770 c=1      87   0.0          0.0     1.0         62.0  14286.535     15495.055    0.0           0.0         0.0         0.0      1.0 -14286.535  -15495.055
+1   events        0.1 0.25  MCE 64770 c=10       4   0.0          0.0     1.0          4.0    501.935       408.760    0.0           0.0         0.0         0.0      1.0   -501.935    -408.760
+2     jobs  0.25 0.5 1 2 5   MCE 64770 c=3      15   0.0          0.0     1.0         14.0   1630.489      1802.299    0.0           0.0         0.0         0.0      1.0  -1630.489   -1802.299
+done 275

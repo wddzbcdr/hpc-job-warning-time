@@ -1,0 +1,8 @@
+theta hours 1 17402 26103 34804 cut of the rules 34804 58006
+messages kept ['NIC CORRECTABLE_MEMORY 23299', 'MCE 64784', 'MCE 64783', 'TRANSIENT 20025', 'NIC CRITICAL 26392', 'NIC CORRECTABLE_MEMORY 26880', 'TRANSIENT 20029', 'TRANSACTION 20004'] 4
+training rows 1599878 positive 246 losses with a row 203 share of negatives kept 0.0498 33
+fitted seed 0 186
+fitted seed 1 340
+fitted seed 2 501
+scored to 22083 934
+scored to 29283 1620

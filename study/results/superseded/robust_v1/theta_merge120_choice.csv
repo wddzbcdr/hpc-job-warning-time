@@ -1,0 +1,25 @@
+system,budget,candidates,standard,pick,hits,later_incidents,later_net
+theta,0.1,121,events,MCE 64770 c=10,1,0,-476
+theta,0.1,121,"jobs, limit per rule",MCE 64777 c=3,1,0,-7469
+theta,0.1,121,"jobs, gate 1",MCE 64777 c=3,1,0,-7469
+theta,0.1,121,"jobs, gates 1 and 2",none,0,0,0
+theta,0.25,126,events,MCE 64770 c=10,1,0,-476
+theta,0.25,126,"jobs, limit per rule",MCE 64777 c=3,1,0,-7469
+theta,0.25,126,"jobs, gate 1",MCE 64777 c=3,1,0,-7469
+theta,0.25,126,"jobs, gates 1 and 2",none,0,0,0
+theta,0.5,133,events,MCE 64770 c=1,1,0,-13779
+theta,0.5,133,"jobs, limit per rule",MCE 64777 c=3,1,0,-7469
+theta,0.5,133,"jobs, gate 1",MCE 64777 c=3,1,0,-7469
+theta,0.5,133,"jobs, gates 1 and 2",none,0,0,0
+theta,1.0,137,events,MCE 64770 c=1,1,0,-13779
+theta,1.0,137,"jobs, limit per rule",MCE 64777 c=3,1,0,-7469
+theta,1.0,137,"jobs, gate 1",MCE 64777 c=3,1,0,-7469
+theta,1.0,137,"jobs, gates 1 and 2",none,0,0,0
+theta,2.0,140,events,MCE 64770 c=1,1,0,-13779
+theta,2.0,140,"jobs, limit per rule",MCE 64777 c=3,1,0,-7469
+theta,2.0,140,"jobs, gate 1",MCE 64777 c=3,1,0,-7469
+theta,2.0,140,"jobs, gates 1 and 2",none,0,0,0
+theta,5.0,142,events,MCE 64770 c=1,1,0,-13779
+theta,5.0,142,"jobs, limit per rule",MCE 64777 c=3,1,0,-7469
+theta,5.0,142,"jobs, gate 1",MCE 64777 c=3,1,0,-7469
+theta,5.0,142,"jobs, gates 1 and 2",none,0,0,0

@@ -1,0 +1,51 @@
+theta: jobs 463, incidents 462, first part 272, last part 190
+share of events that hit a job 0.847, recall ratio needed 0.18, break-even precision 0.0709
+ lead  jobs  incidents    lo    hi  work
+    5 0.942      0.942 0.920 0.961 0.988
+   15 0.870      0.870 0.838 0.900 0.965
+   30 0.801      0.801 0.764 0.838 0.933
+   60 0.700      0.700 0.658 0.742 0.874
+system  budget  candidates             standard           pick  hits  later_incidents  later_net
+ theta    0.10         107               events MCE 64770 c=10     1                0       -502
+ theta    0.10         107 jobs, limit per rule  MCE 64777 c=3     1                0     -11950
+ theta    0.10         107         jobs, gate 1  MCE 64777 c=3     1                0     -11950
+ theta    0.10         107  jobs, gates 1 and 2           none     0                0          0
+ theta    0.25         125               events MCE 64770 c=10     1                0       -502
+ theta    0.25         125 jobs, limit per rule  MCE 64777 c=3     1                0     -11950
+ theta    0.25         125         jobs, gate 1  MCE 64777 c=3     1                0     -11950
+ theta    0.25         125  jobs, gates 1 and 2           none     0                0          0
+ theta    0.50         132               events  MCE 64770 c=1     1                0     -14287
+ theta    0.50         132 jobs, limit per rule  MCE 64777 c=3     1                0     -11950
+ theta    0.50         132         jobs, gate 1  MCE 64777 c=3     1                0     -11950
+ theta    0.50         132  jobs, gates 1 and 2           none     0                0          0
+ theta    1.00         133               events  MCE 64770 c=1     1                0     -14287
+ theta    1.00         133 jobs, limit per rule  MCE 64777 c=3     1                0     -11950
+ theta    1.00         133         jobs, gate 1  MCE 64777 c=3     1                0     -11950
+ theta    1.00         133  jobs, gates 1 and 2           none     0                0          0
+ theta    2.00         138               events  MCE 64770 c=1     1                0     -14287
+ theta    2.00         138 jobs, limit per rule  MCE 64777 c=3     1                0     -11950
+ theta    2.00         138         jobs, gate 1  MCE 64777 c=3     1                0     -11950
+ theta    2.00         138  jobs, gates 1 and 2           none     0                0          0
+ theta    5.00         142               events  MCE 64770 c=1     1                0     -14287
+ theta    5.00         142 jobs, limit per rule  MCE 64777 c=3     1                0     -11950
+ theta    5.00         142         jobs, gate 1  MCE 64777 c=3     1                0     -11950
+ theta    5.00         142  jobs, gates 1 and 2           none     0                0          0
+verdict
+not proven      115
+not worth it     27
+                hits  jobs  expected       p  notifications      saved  saved_low  saved_high       spent  gate1  gate2       verdict
+name                                                                                                                                 
+MCE 64770 c=1      1     1    0.0002  0.0002            588   143.6444     7.3680  11398.9287  81327.3374   True  False  not worth it
+MCE 64770 c=3      1     1    0.0002  0.0002            269   143.6444     7.3680  11398.9287  29524.7065   True  False  not worth it
+MCE 64777 c=3      1     1    0.0002  0.0002             82  4959.3600   254.3819  20807.5431   7516.4577   True  False    not proven
+MCE 64770 c=10     1     1    0.0005  0.0005            132    88.9956     4.5649  11347.6686   8763.6899  False  False    not proven
+MCE 64777 c=1      1     1    0.0011  0.0011            192  5263.3600   269.9751  21592.0465  47374.2585  False  False  not worth it
+false deployments, alerts without information
+        limit per rule  gate 1  gates 1 and 2
+budget                                       
+0.10              0.02    0.01            0.0
+0.25              0.04    0.01            0.0
+0.50              0.04    0.01            0.0
+1.00              0.06    0.01            0.0
+2.00              0.06    0.01            0.0
+5.00              0.09    0.01            0.0

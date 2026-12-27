@@ -1,0 +1,89 @@
+system,source,first,last,days,days_with_records,gap_from,gap_to,gap_days
+mira,event log,2013-04-01,2020-03-09,2535.0,2529.0,,,0
+mira,event log,,,,,2019-09-07,2019-09-09,3
+mira,event log,,,,,2019-12-07,2019-12-08,2
+intrepid,event log (errors and fatal events),2012-11-01,2014-01-17,443.0,441.0,,,0
+intrepid,event log (errors and fatal events),,,,,2013-11-06,2013-11-07,2
+theta,hardware error log,2017-06-20,2024-01-31,2417.0,2391.0,,,0
+theta,hardware error log,,,,,2018-11-06,2018-11-07,2
+theta,hardware error log,,,,,2019-09-06,2019-09-09,4
+theta,hardware error log,,,,,2020-07-14,2020-07-16,3
+theta,hardware error log,,,,,2021-11-20,2021-11-21,2
+theta,hardware error log,,,,,2023-05-06,2023-05-11,6
+theta,hardware error log,,,,,2023-07-29,2023-07-30,2
+stampede,samples of the nodes,2013-02-12,2018-04-26,1900.0,1657.0,,,0
+stampede,samples of the nodes,,,,,2013-04-13,2013-04-14,2
+stampede,samples of the nodes,,,,,2013-05-29,2013-06-03,6
+stampede,samples of the nodes,,,,,2013-06-07,2013-06-08,2
+stampede,samples of the nodes,,,,,2013-06-10,2013-06-11,2
+stampede,samples of the nodes,,,,,2013-12-26,2013-12-27,2
+stampede,samples of the nodes,,,,,2014-01-28,2014-01-29,2
+stampede,samples of the nodes,,,,,2014-06-12,2014-06-14,3
+stampede,samples of the nodes,,,,,2014-09-03,2014-09-11,9
+stampede,samples of the nodes,,,,,2015-04-01,2015-04-30,30
+stampede,samples of the nodes,,,,,2015-05-21,2015-05-23,3
+stampede,samples of the nodes,,,,,2015-05-25,2015-05-27,3
+stampede,samples of the nodes,,,,,2015-06-05,2015-06-06,2
+stampede,samples of the nodes,,,,,2015-06-14,2015-06-16,3
+stampede,samples of the nodes,,,,,2015-06-24,2015-06-25,2
+stampede,samples of the nodes,,,,,2015-07-26,2015-07-30,5
+stampede,samples of the nodes,,,,,2015-08-13,2015-08-14,2
+stampede,samples of the nodes,,,,,2016-03-22,2016-03-23,2
+stampede,samples of the nodes,,,,,2016-06-05,2016-06-06,2
+stampede,samples of the nodes,,,,,2016-09-16,2016-09-17,2
+stampede,samples of the nodes,,,,,2016-10-25,2016-10-27,3
+stampede,samples of the nodes,,,,,2017-04-25,2017-04-26,2
+stampede,samples of the nodes,,,,,2017-05-03,2017-05-04,2
+stampede,samples of the nodes,,,,,2017-05-06,2017-05-07,2
+stampede,samples of the nodes,,,,,2017-09-26,2017-09-27,2
+stampede,samples of the nodes,,,,,2017-10-11,2017-10-16,6
+stampede,samples of the nodes,,,,,2017-10-19,2017-10-21,3
+stampede,samples of the nodes,,,,,2017-12-02,2017-12-03,2
+stampede,samples of the nodes,,,,,2017-12-21,2017-12-22,2
+stampede,samples of the nodes,,,,,2017-12-25,2017-12-26,2
+stampede,samples of the nodes,,,,,2017-12-28,2017-12-31,4
+stampede,samples of the nodes,,,,,2018-01-02,2018-01-05,4
+stampede,samples of the nodes,,,,,2018-01-07,2018-01-08,2
+stampede,samples of the nodes,,,,,2018-01-10,2018-01-11,2
+stampede,samples of the nodes,,,,,2018-01-13,2018-01-14,2
+stampede,samples of the nodes,,,,,2018-01-31,2018-02-28,29
+stampede,samples of the nodes,,,,,2018-03-10,2018-03-13,4
+stampede,samples of the nodes,,,,,2018-03-25,2018-03-26,2
+stampede,samples of the nodes,,,,,2018-03-28,2018-04-01,5
+stampede,samples of the nodes,,,,,2018-04-05,2018-04-15,11
+stampede,samples of the nodes,,,,,2018-04-21,2018-04-23,3
+marconi100,job table,2020-05-05,2022-09-29,878.0,767.0,,,0
+marconi100,job table,,,,,2020-05-15,2020-05-17,3
+marconi100,job table,,,,,2020-08-02,2020-08-03,2
+marconi100,job table,,,,,2020-10-14,2020-11-21,39
+marconi100,job table,,,,,2020-12-02,2020-12-03,2
+marconi100,job table,,,,,2021-02-11,2021-04-04,53
+marconi100,job table,,,,,2021-06-12,2021-06-15,4
+marconi100,job table,,,,,2021-09-15,2021-09-22,8
+mira,job table,2013-03-31,2020-03-09,2536.0,2525.0,,,0
+mira,job table,,,,,2019-09-07,2019-09-10,4
+mira,job table,,,,,2019-12-07,2019-12-09,3
+mira,job table,,,,,2020-01-19,2020-01-20,2
+theta,job table,2017-06-30,2024-01-10,2386.0,2353.0,,,0
+theta,job table,,,,,2018-11-06,2018-11-08,3
+theta,job table,,,,,2019-09-07,2019-09-09,3
+theta,job table,,,,,2019-12-07,2019-12-08,2
+theta,job table,,,,,2020-07-14,2020-07-20,7
+theta,job table,,,,,2021-07-19,2021-07-20,2
+theta,job table,,,,,2021-11-20,2021-11-22,3
+theta,job table,,,,,2023-05-06,2023-05-11,6
+theta,job table,,,,,2023-07-29,2023-07-31,3
+intrepid,job table,2011-12-31,2014-01-24,756.0,753.0,,,0
+intrepid,job table,,,,,2013-04-02,2013-04-03,2
+stampede,job table,2013-02-12,2018-04-26,1900.0,1802.0,,,0
+stampede,job table,,,,,2013-05-30,2013-06-02,4
+stampede,job table,,,,,2014-09-05,2014-09-09,5
+stampede,job table,,,,,2015-04-03,2015-04-30,28
+stampede,job table,,,,,2017-10-13,2017-10-14,2
+stampede,job table,,,,,2017-12-30,2017-12-31,2
+stampede,job table,,,,,2018-02-02,2018-02-28,27
+stampede,job table,,,,,2018-03-10,2018-03-13,4
+stampede,job table,,,,,2018-03-25,2018-03-26,2
+stampede,job table,,,,,2018-03-28,2018-04-01,5
+stampede,job table,,,,,2018-04-05,2018-04-15,11
+stampede,job table,,,,,2018-04-21,2018-04-23,3

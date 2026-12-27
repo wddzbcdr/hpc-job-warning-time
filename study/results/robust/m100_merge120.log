@@ -1,0 +1,8 @@
+interval by fold, hours {153: 16.0, 154: 16.0, 155: inf, 156: inf, 157: inf, 158: inf}
+break-even precision by fold {153: np.float64(0.0275), 154: np.float64(0.0291), 155: np.float64(0.0085), 156: np.float64(0.0096), 157: np.float64(0.0102), 158: np.float64(0.0122)}
+               deployed  later  expected     saved    spent
+standard                                                   
+events               29      5      4.36  15782.16  5332.53
+jobs                  0      0      0.00      0.00     0.00
+test 1                0      0      0.00      0.00     0.00
+tests 1 and 2         0      0      0.00      0.00     0.00

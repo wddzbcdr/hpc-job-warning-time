@@ -1,0 +1,32 @@
+# k3_restart.py, SHA-256 of the script 468c30a6aefe665e, exit code 0
+next counts
+next      CANCELLED  COMPLETED  FAILED  NODE_FAIL  TIMEOUT  none
+full                                                            
+full              3         29       6          8        1    66
+no row           94        385     114        505      138  1572
+not full         39        112      40         37       70   647
+next      CANCELLED  COMPLETED  FAILED  NODE_FAIL  TIMEOUT
+full                                                      
+full          0.064      0.617   0.128      0.170    0.021
+no row        0.076      0.311   0.092      0.409    0.112
+not full      0.131      0.376   0.134      0.124    0.235
+prev counts
+prev      CANCELLED  COMPLETED  FAILED  NODE_FAIL  TIMEOUT  none
+full                                                            
+full              5         23      11          8        5    61
+no row          112        391     150        496      116  1543
+not full         52        136      49         48       50   610
+prev      CANCELLED  COMPLETED  FAILED  NODE_FAIL  TIMEOUT
+full                                                      
+full          0.096      0.442   0.212      0.154    0.096
+no row        0.089      0.309   0.119      0.392    0.092
+not full      0.155      0.406   0.146      0.143    0.149
+all jobs {'COMPLETED': 0.7205, 'FAILED': 0.1149, 'TIMEOUT': 0.0939, 'CANCELLED': 0.0691, 'NODE_FAIL': 0.0016}
+node-failure jobs 3866 users 1056 top users share {313: 0.02, 1358: 0.02, 469: 0.017, 1461: 0.017, 1442: 0.016}
+          size  nunique
+full                   
+full       113       53
+no row    2808      860
+not full   945      436
+next similar jobs 1581 again NODE_FAIL 0.3479 | completed 0.3327 | one value per user 0.1774
+by run time of the failed job: under an hour 0.5301 of 764, an hour or more 0.1775 of 817

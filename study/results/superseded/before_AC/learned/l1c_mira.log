@@ -1,0 +1,12 @@
+mira hours 2352 20539 29633 38726 cut of the rules 38726 62976
+messages kept ['0006100E', '00090202', '00040127', '00080013', '00040108', '00061011', '0009000F', '00061001'] 10
+training rows 1599154 positive 392 losses with a row 325 share of negatives kept 0.0346 71
+fitted seed 0 287
+fitted seed 1 502
+fitted seed 2 711
+scored to 27740 930
+scored to 34940 1138
+scored to 42140 1320
+scored to 49340 1439
+scored to 56540 1551
+done 1657

@@ -1,0 +1,14 @@
+mira interval 8 h
+mira: 1576 numbers equal, 0 different
+theta interval 16 h
+theta: 1363 numbers equal, 0 different
+intrepid interval 8 h
+intrepid: 415 numbers equal, 0 different
+stampede interval 3 h
+stampede: 564 numbers equal, 0 different
+m100 partner intervals by block {153: 16, 154: 16, 155: inf, 156: inf, 157: inf, 158: inf}
+m100: 3414 numbers equal, 0 different
+m100 lost_node intervals by block {153: 16, 154: 16, 155: 16, 156: 16, 157: 16, 158: 16}
+m100_lost_node: 3414 numbers equal, 0 different
+m100 any_node intervals by block {153: 16, 154: 16, 155: inf, 156: inf, 157: inf, 158: inf}
+m100_any_node: 3432 numbers equal, 0 different

@@ -1,0 +1,23 @@
+mira units that ever had a job 1536 of 1536 interval 8.0 2
+candidate sets 6 6
+differs  00070218 c=1 engine {'hits': 1.0, 'jobs': 1.0, 'events': 52.0, 'checkpoints': 293.0, 'spent': 89465.4, 'saved': 50647.0, 'sq': 1290829207.2} toolkit {'hits': 1.0, 'lam': 0.6, 'p': 0.5, 'ev': 52.0, 'lam_ev': 77.5, 'spent': 89092.6, 'saved': 50647.0}
+differs  00080020 c=3 engine {'hits': 1.0, 'jobs': 1.0, 'events': 0.0, 'checkpoints': 462.0, 'spent': 700820.1, 'saved': 5239.5, 'sq': 19377820.6} toolkit {'hits': 1.0, 'lam': 1.2, 'p': 0.7, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 700820.1, 'saved': 5202.1}
+differs  0008002D c=3 engine {'hits': 5.0, 'jobs': 5.0, 'events': 0.0, 'checkpoints': 3801.0, 'spent': 5857973.2, 'saved': 5205.5, 'sq': 4120622.9} toolkit {'hits': 5.0, 'lam': 6.3, 'p': 0.7, 'ev': 0.0, 'lam_ev': 0.9, 'spent': 5857798.5, 'saved': 5194.1}
+candidates 165 that differ from the toolkit 3 101
+               choices  per_choice  worst  any_choice
+standard                                             
+events               6      0.8018  0.834       0.834
+jobs                 6      0.1602  0.203       0.203
+test 1               6      0.0000  0.000       0.000
+tests 1 and 2        6      0.0000  0.000       0.000
+ratio of random hits to the Poisson mean 1.007 | test 1 the same with both p-values 165 of 165
+
+          hits  random_hits     spent  random_spent  saved  random_saved       net  random_net
+standard                                                                                      
+events     0.0          0.0       0.0           0.0    0.0           0.0       0.0         0.0
+jobs       0.0          0.4  102697.8      183274.4    0.0        2356.2 -102697.8   -180918.3
+  standard              choice           pick  alerts  hits  random_hits  p_hits  checkpoints       spent  random_spent  saved  random_saved  random_q50  random_q95  p_saved         net  random_net
+0   events  0.1 0.25 0.5 1 2 5   00061010 c=1       2   0.0        0.000     1.0          0.0       0.000         0.000    0.0         0.000        0.00       0.000      1.0       0.000       0.000
+1     jobs                 0.1  00010010 c=30       0   0.0          NaN     NaN          NaN       0.000           NaN    0.0           NaN         NaN         NaN      NaN         NaN         NaN
+2     jobs      0.25 0.5 1 2 5  00080013 c=30     313   0.0        0.392     1.0        161.0  102697.825    183274.439    0.0      2356.172     1111.45    7643.934      1.0 -102697.825 -180918.267
+done 102

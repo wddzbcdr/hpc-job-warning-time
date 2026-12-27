@@ -1,0 +1,1729 @@
+recall,standard,pick,later
+0.1,events,none,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useful,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useful,1
+0.1,"jobs, limit per rule",useful,1
+0.1,"jobs, gate 1",useful,1
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,1
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useful,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",useful,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",useful,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,useful,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",useful,1
+0.1,"jobs, gate 1",useful,1
+0.1,"jobs, gates 1 and 2",useful,1
+0.1,"busy nodes, gate 1",useful,1
+0.1,"busy nodes, gates 1 and 2",useful,1
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",useful,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",useful,2
+0.1,"jobs, gate 1",useful,2
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,2
+0.1,"busy nodes, gates 1 and 2",useful,2
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,2
+0.1,"jobs, gate 1",useful,2
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,2
+0.1,"busy nodes, gates 1 and 2",useful,2
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,2
+0.1,"jobs, gate 1",useful,2
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,2
+0.1,"busy nodes, gates 1 and 2",useful,2
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,2
+0.1,"jobs, gate 1",useful,2
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,2
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,1
+0.1,"jobs, gate 1",useful,1
+0.1,"jobs, gates 1 and 2",useful,1
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,2
+0.1,"jobs, gate 1",useful,2
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,2
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,4
+0.1,"jobs, gate 1",useful,4
+0.1,"jobs, gates 1 and 2",useful,4
+0.1,"busy nodes, gate 1",useful,4
+0.1,"busy nodes, gates 1 and 2",useful,4
+0.1,events,useless,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",useful,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",useful,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",useful,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,none,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useful,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",useful,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useful,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,2
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,3
+0.1,"busy nodes, gates 1 and 2",useful,3
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,1
+0.1,"jobs, gate 1",useful,1
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,1
+0.1,"busy nodes, gates 1 and 2",useful,1
+0.1,events,useless,0
+0.1,"jobs, limit per rule",useful,6
+0.1,"jobs, gate 1",useful,6
+0.1,"jobs, gates 1 and 2",useful,6
+0.1,"busy nodes, gate 1",useful,6
+0.1,"busy nodes, gates 1 and 2",useful,6
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,2
+0.1,"jobs, gate 1",useful,2
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,2
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",useful,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",useful,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",useful,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useful,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useful,1
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,1
+0.1,"jobs, gate 1",useful,1
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,1
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",none,0
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",useful,1
+0.1,"jobs, gate 1",useful,1
+0.1,"jobs, gates 1 and 2",useful,1
+0.1,"busy nodes, gate 1",useful,1
+0.1,"busy nodes, gates 1 and 2",useful,1
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,3
+0.1,"busy nodes, gates 1 and 2",useful,3
+0.1,events,useless,0
+0.1,"jobs, limit per rule",useful,1
+0.1,"jobs, gate 1",useful,1
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,1
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,3
+0.1,"busy nodes, gates 1 and 2",none,0
+0.1,events,useless,0
+0.1,"jobs, limit per rule",useful,4
+0.1,"jobs, gate 1",useful,4
+0.1,"jobs, gates 1 and 2",useful,4
+0.1,"busy nodes, gate 1",useful,4
+0.1,"busy nodes, gates 1 and 2",useful,4
+0.1,events,useless,0
+0.1,"jobs, limit per rule",useful,3
+0.1,"jobs, gate 1",useful,3
+0.1,"jobs, gates 1 and 2",useful,3
+0.1,"busy nodes, gate 1",useful,3
+0.1,"busy nodes, gates 1 and 2",useful,3
+0.1,events,real model,0
+0.1,"jobs, limit per rule",none,0
+0.1,"jobs, gate 1",none,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,2
+0.1,"jobs, gate 1",useful,2
+0.1,"jobs, gates 1 and 2",useful,2
+0.1,"busy nodes, gate 1",useful,2
+0.1,"busy nodes, gates 1 and 2",useful,2
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",useful,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.1,events,real model,0
+0.1,"jobs, limit per rule",useful,0
+0.1,"jobs, gate 1",useful,0
+0.1,"jobs, gates 1 and 2",none,0
+0.1,"busy nodes, gate 1",useful,0
+0.1,"busy nodes, gates 1 and 2",useful,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useful,1
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,1
+0.2,"busy nodes, gates 1 and 2",useful,1
+0.2,events,useless,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,1
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,2
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useful,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useful,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",useful,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useful,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,2
+0.2,"jobs, gate 1",useful,2
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,1
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,3
+0.2,"jobs, gate 1",useful,3
+0.2,"jobs, gates 1 and 2",useful,3
+0.2,"busy nodes, gate 1",useful,3
+0.2,"busy nodes, gates 1 and 2",useful,3
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,1
+0.2,"jobs, gate 1",useful,1
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,1
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,3
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,3
+0.2,"jobs, gate 1",useful,3
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,3
+0.2,"busy nodes, gates 1 and 2",useful,3
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,5
+0.2,"jobs, gate 1",useful,5
+0.2,"jobs, gates 1 and 2",useful,5
+0.2,"busy nodes, gate 1",useful,5
+0.2,"busy nodes, gates 1 and 2",useful,5
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,3
+0.2,"jobs, gate 1",useful,3
+0.2,"jobs, gates 1 and 2",useful,3
+0.2,"busy nodes, gate 1",useful,3
+0.2,"busy nodes, gates 1 and 2",useful,3
+0.2,events,useful,3
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,6
+0.2,"jobs, gate 1",useful,6
+0.2,"jobs, gates 1 and 2",useful,6
+0.2,"busy nodes, gate 1",useful,6
+0.2,"busy nodes, gates 1 and 2",useful,6
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,2
+0.2,"jobs, gate 1",useful,2
+0.2,"jobs, gates 1 and 2",useful,2
+0.2,"busy nodes, gate 1",useful,2
+0.2,"busy nodes, gates 1 and 2",useful,2
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,2
+0.2,"jobs, gate 1",useful,2
+0.2,"jobs, gates 1 and 2",useful,2
+0.2,"busy nodes, gate 1",useful,2
+0.2,"busy nodes, gates 1 and 2",useful,2
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",useful,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",useful,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",useful,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,none,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,1
+0.2,"jobs, gate 1",useful,1
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,1
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",useful,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,3
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,1
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,3
+0.2,"jobs, gate 1",useful,3
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,3
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,2
+0.2,"jobs, gate 1",useful,2
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,2
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,4
+0.2,"jobs, gate 1",useful,4
+0.2,"jobs, gates 1 and 2",useful,4
+0.2,"busy nodes, gate 1",useful,4
+0.2,"busy nodes, gates 1 and 2",useful,4
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,5
+0.2,"jobs, gate 1",useful,5
+0.2,"jobs, gates 1 and 2",useful,5
+0.2,"busy nodes, gate 1",useful,5
+0.2,"busy nodes, gates 1 and 2",useful,5
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,5
+0.2,"jobs, gate 1",useful,5
+0.2,"jobs, gates 1 and 2",useful,5
+0.2,"busy nodes, gate 1",useful,5
+0.2,"busy nodes, gates 1 and 2",useful,5
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,3
+0.2,"jobs, gate 1",useful,3
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useful,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",useful,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,1
+0.2,"jobs, gate 1",useful,1
+0.2,"jobs, gates 1 and 2",useful,1
+0.2,"busy nodes, gate 1",useful,1
+0.2,"busy nodes, gates 1 and 2",useful,1
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,3
+0.2,"jobs, gate 1",useful,3
+0.2,"jobs, gates 1 and 2",useful,3
+0.2,"busy nodes, gate 1",useful,3
+0.2,"busy nodes, gates 1 and 2",useful,3
+0.2,events,useful,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",useful,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useful,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useful,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,1
+0.2,"jobs, gate 1",useful,1
+0.2,"jobs, gates 1 and 2",useful,1
+0.2,"busy nodes, gate 1",useful,1
+0.2,"busy nodes, gates 1 and 2",useful,1
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",useful,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",useful,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,1
+0.2,"busy nodes, gates 1 and 2",useful,1
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,useful,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",none,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",useful,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,4
+0.2,"jobs, gate 1",useful,4
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,4
+0.2,"busy nodes, gates 1 and 2",useful,4
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",none,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,5
+0.2,"jobs, gate 1",useful,5
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,5
+0.2,"busy nodes, gates 1 and 2",useful,5
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,2
+0.2,"jobs, gate 1",useful,2
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,2
+0.2,"busy nodes, gates 1 and 2",useful,2
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,3
+0.2,"jobs, gate 1",useful,3
+0.2,"jobs, gates 1 and 2",useful,3
+0.2,"busy nodes, gate 1",useful,3
+0.2,"busy nodes, gates 1 and 2",useful,3
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,6
+0.2,"jobs, gate 1",useful,6
+0.2,"jobs, gates 1 and 2",useful,6
+0.2,"busy nodes, gate 1",useful,6
+0.2,"busy nodes, gates 1 and 2",useful,6
+0.2,events,useless,0
+0.2,"jobs, limit per rule",none,0
+0.2,"jobs, gate 1",none,0
+0.2,"jobs, gates 1 and 2",none,0
+0.2,"busy nodes, gate 1",useful,4
+0.2,"busy nodes, gates 1 and 2",useful,4
+0.2,events,useful,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",useful,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,0
+0.2,"jobs, gate 1",useful,0
+0.2,"jobs, gates 1 and 2",useful,0
+0.2,"busy nodes, gate 1",useful,0
+0.2,"busy nodes, gates 1 and 2",useful,0
+0.2,events,real model,0
+0.2,"jobs, limit per rule",useful,1
+0.2,"jobs, gate 1",useful,1
+0.2,"jobs, gates 1 and 2",useful,1
+0.2,"busy nodes, gate 1",useful,1
+0.2,"busy nodes, gates 1 and 2",useful,1
+0.2,events,useless,0
+0.2,"jobs, limit per rule",useful,2
+0.2,"jobs, gate 1",useful,2
+0.2,"jobs, gates 1 and 2",useful,2
+0.2,"busy nodes, gate 1",useful,2
+0.2,"busy nodes, gates 1 and 2",useful,2
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,0
+0.4,"jobs, gate 1",useful,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,0
+0.4,"busy nodes, gates 1 and 2",useful,0
+0.4,events,useless,0
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,2
+0.4,"busy nodes, gates 1 and 2",useful,2
+0.4,events,useful,1
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",useful,1
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,0
+0.4,"jobs, gate 1",useful,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,0
+0.4,"busy nodes, gates 1 and 2",useful,0
+0.4,events,useful,1
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useful,0
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useful,0
+0.4,"jobs, limit per rule",useful,0
+0.4,"jobs, gate 1",useful,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,0
+0.4,"busy nodes, gates 1 and 2",useful,0
+0.4,events,useful,0
+0.4,"jobs, limit per rule",useful,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,0
+0.4,"busy nodes, gates 1 and 2",useful,0
+0.4,events,useful,0
+0.4,"jobs, limit per rule",useful,0
+0.4,"jobs, gate 1",useful,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,2
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,2
+0.4,"busy nodes, gates 1 and 2",useful,2
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,1
+0.4,"jobs, gate 1",useful,1
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",useful,1
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,2
+0.4,"jobs, gate 1",useful,2
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,real model,0
+0.4,"jobs, limit per rule",useful,4
+0.4,"jobs, gate 1",useful,4
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,4
+0.4,"busy nodes, gates 1 and 2",useful,4
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,3
+0.4,"jobs, gate 1",useful,3
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,3
+0.4,"busy nodes, gates 1 and 2",useful,3
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,5
+0.4,"jobs, gate 1",useful,5
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,5
+0.4,"busy nodes, gates 1 and 2",useful,5
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,4
+0.4,"jobs, gate 1",useful,4
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,4
+0.4,"busy nodes, gates 1 and 2",useful,4
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,10
+0.4,"jobs, gate 1",useful,10
+0.4,"jobs, gates 1 and 2",useful,10
+0.4,"busy nodes, gate 1",useful,10
+0.4,"busy nodes, gates 1 and 2",useful,10
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,7
+0.4,"jobs, gate 1",useful,7
+0.4,"jobs, gates 1 and 2",useful,7
+0.4,"busy nodes, gate 1",useful,7
+0.4,"busy nodes, gates 1 and 2",useful,7
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,6
+0.4,"jobs, gate 1",useful,6
+0.4,"jobs, gates 1 and 2",useful,6
+0.4,"busy nodes, gate 1",useful,6
+0.4,"busy nodes, gates 1 and 2",useful,6
+0.4,events,real model,0
+0.4,"jobs, limit per rule",useful,8
+0.4,"jobs, gate 1",useful,8
+0.4,"jobs, gates 1 and 2",useful,8
+0.4,"busy nodes, gate 1",useful,8
+0.4,"busy nodes, gates 1 and 2",useful,8
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,3
+0.4,"jobs, gate 1",useful,3
+0.4,"jobs, gates 1 and 2",useful,3
+0.4,"busy nodes, gate 1",useful,3
+0.4,"busy nodes, gates 1 and 2",useful,3
+0.4,events,real model,0
+0.4,"jobs, limit per rule",useful,3
+0.4,"jobs, gate 1",useful,3
+0.4,"jobs, gates 1 and 2",useful,3
+0.4,"busy nodes, gate 1",useful,3
+0.4,"busy nodes, gates 1 and 2",useful,3
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,1
+0.4,"jobs, gate 1",useful,1
+0.4,"jobs, gates 1 and 2",useful,1
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",useful,1
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,1
+0.4,"jobs, gate 1",useful,1
+0.4,"jobs, gates 1 and 2",useful,1
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",useful,1
+0.4,events,useful,1
+0.4,"jobs, limit per rule",useful,1
+0.4,"jobs, gate 1",useful,1
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",useful,1
+0.4,events,useful,2
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useless,0
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,real model,0
+0.4,"jobs, limit per rule",useful,2
+0.4,"jobs, gate 1",useful,2
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useful,0
+0.4,"jobs, limit per rule",useful,0
+0.4,"jobs, gate 1",useful,0
+0.4,"jobs, gates 1 and 2",useful,0
+0.4,"busy nodes, gate 1",useful,0
+0.4,"busy nodes, gates 1 and 2",useful,0
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,1
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",useful,1
+0.4,events,useless,0
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useless,0
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",useful,1
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,0
+0.4,"jobs, gate 1",useful,0
+0.4,"jobs, gates 1 and 2",useful,0
+0.4,"busy nodes, gate 1",useful,0
+0.4,"busy nodes, gates 1 and 2",useful,0
+0.4,events,useful,2
+0.4,"jobs, limit per rule",useful,2
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,2
+0.4,"busy nodes, gates 1 and 2",useful,2
+0.4,events,useful,0
+0.4,"jobs, limit per rule",useful,0
+0.4,"jobs, gate 1",useful,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,0
+0.4,"busy nodes, gates 1 and 2",useful,0
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,2
+0.4,"jobs, gate 1",useful,2
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,real model,0
+0.4,"jobs, limit per rule",useful,3
+0.4,"jobs, gate 1",useful,3
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,3
+0.4,"busy nodes, gates 1 and 2",useful,3
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,4
+0.4,"jobs, gate 1",useful,4
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,4
+0.4,"busy nodes, gates 1 and 2",useful,4
+0.4,events,real model,0
+0.4,"jobs, limit per rule",useful,5
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,5
+0.4,"busy nodes, gates 1 and 2",useful,5
+0.4,events,real model,0
+0.4,"jobs, limit per rule",useful,5
+0.4,"jobs, gate 1",useful,5
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,5
+0.4,"busy nodes, gates 1 and 2",useful,5
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,2
+0.4,"jobs, gate 1",useful,2
+0.4,"jobs, gates 1 and 2",useful,2
+0.4,"busy nodes, gate 1",useful,2
+0.4,"busy nodes, gates 1 and 2",useful,2
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,8
+0.4,"jobs, gate 1",useful,8
+0.4,"jobs, gates 1 and 2",useful,8
+0.4,"busy nodes, gate 1",useful,8
+0.4,"busy nodes, gates 1 and 2",useful,8
+0.4,events,real model,0
+0.4,"jobs, limit per rule",useful,4
+0.4,"jobs, gate 1",useful,4
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,4
+0.4,"busy nodes, gates 1 and 2",useful,4
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,7
+0.4,"jobs, gate 1",useful,7
+0.4,"jobs, gates 1 and 2",useful,7
+0.4,"busy nodes, gate 1",useful,7
+0.4,"busy nodes, gates 1 and 2",useful,7
+0.4,events,useful,0
+0.4,"jobs, limit per rule",useful,0
+0.4,"jobs, gate 1",useful,0
+0.4,"jobs, gates 1 and 2",useful,0
+0.4,"busy nodes, gate 1",useful,0
+0.4,"busy nodes, gates 1 and 2",useful,0
+0.4,events,useful,1
+0.4,"jobs, limit per rule",useful,1
+0.4,"jobs, gate 1",useful,1
+0.4,"jobs, gates 1 and 2",useful,1
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",useful,1
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,1
+0.4,"jobs, gate 1",useful,1
+0.4,"jobs, gates 1 and 2",useful,1
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",useful,1
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,1
+0.4,"jobs, gate 1",useful,1
+0.4,"jobs, gates 1 and 2",useful,1
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",useful,1
+0.4,events,useful,1
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useful,0
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useful,0
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useful,0
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,1
+0.4,"jobs, gate 1",useful,1
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useful,1
+0.4,"jobs, limit per rule",useful,1
+0.4,"jobs, gate 1",useful,1
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",useful,1
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,0
+0.4,"jobs, gate 1",useful,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,0
+0.4,"busy nodes, gates 1 and 2",useful,0
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,0
+0.4,"jobs, gate 1",useful,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useful,1
+0.4,"jobs, limit per rule",useful,1
+0.4,"jobs, gate 1",useful,1
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useless,0
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,0
+0.4,"jobs, gate 1",useful,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,0
+0.4,"busy nodes, gates 1 and 2",useful,0
+0.4,events,useful,0
+0.4,"jobs, limit per rule",none,0
+0.4,"jobs, gate 1",none,0
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",none,0
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,6
+0.4,"jobs, gate 1",useful,6
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,6
+0.4,"busy nodes, gates 1 and 2",useful,6
+0.4,events,real model,0
+0.4,"jobs, limit per rule",useful,6
+0.4,"jobs, gate 1",useful,6
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,6
+0.4,"busy nodes, gates 1 and 2",useful,6
+0.4,events,real model,0
+0.4,"jobs, limit per rule",useful,2
+0.4,"jobs, gate 1",useful,2
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,2
+0.4,"busy nodes, gates 1 and 2",useful,2
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,6
+0.4,"jobs, gate 1",useful,6
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,6
+0.4,"busy nodes, gates 1 and 2",none,0
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,7
+0.4,"jobs, gate 1",useful,7
+0.4,"jobs, gates 1 and 2",useful,7
+0.4,"busy nodes, gate 1",useful,7
+0.4,"busy nodes, gates 1 and 2",useful,7
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,7
+0.4,"jobs, gate 1",useful,7
+0.4,"jobs, gates 1 and 2",useful,7
+0.4,"busy nodes, gate 1",useful,7
+0.4,"busy nodes, gates 1 and 2",useful,7
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,6
+0.4,"jobs, gate 1",useful,6
+0.4,"jobs, gates 1 and 2",none,0
+0.4,"busy nodes, gate 1",useful,6
+0.4,"busy nodes, gates 1 and 2",useful,6
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,5
+0.4,"jobs, gate 1",useful,5
+0.4,"jobs, gates 1 and 2",useful,5
+0.4,"busy nodes, gate 1",useful,5
+0.4,"busy nodes, gates 1 and 2",useful,5
+0.4,events,useful,2
+0.4,"jobs, limit per rule",useful,2
+0.4,"jobs, gate 1",useful,2
+0.4,"jobs, gates 1 and 2",useful,2
+0.4,"busy nodes, gate 1",useful,2
+0.4,"busy nodes, gates 1 and 2",useful,2
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,2
+0.4,"jobs, gate 1",useful,2
+0.4,"jobs, gates 1 and 2",useful,2
+0.4,"busy nodes, gate 1",useful,2
+0.4,"busy nodes, gates 1 and 2",useful,2
+0.4,events,useless,0
+0.4,"jobs, limit per rule",useful,0
+0.4,"jobs, gate 1",useful,0
+0.4,"jobs, gates 1 and 2",useful,0
+0.4,"busy nodes, gate 1",useful,0
+0.4,"busy nodes, gates 1 and 2",useful,0
+0.4,events,real model,0
+0.4,"jobs, limit per rule",useful,1
+0.4,"jobs, gate 1",useful,1
+0.4,"jobs, gates 1 and 2",useful,1
+0.4,"busy nodes, gate 1",useful,1
+0.4,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,2
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",none,0
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,2
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",none,0
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,2
+0.8,"jobs, limit per rule",none,0
+0.8,"jobs, gate 1",none,0
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",useful,1
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",useful,1
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,1
+0.8,"jobs, limit per rule",none,0
+0.8,"jobs, gate 1",none,0
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",none,0
+0.8,"busy nodes, gates 1 and 2",none,0
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",useful,1
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",useful,2
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,2
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",useful,2
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",useful,1
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,2
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",useful,2
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,9
+0.8,"jobs, limit per rule",useful,9
+0.8,"jobs, gate 1",useful,9
+0.8,"jobs, gates 1 and 2",useful,9
+0.8,"busy nodes, gate 1",useful,9
+0.8,"busy nodes, gates 1 and 2",useful,9
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,11
+0.8,"jobs, gate 1",useful,11
+0.8,"jobs, gates 1 and 2",useful,11
+0.8,"busy nodes, gate 1",useful,11
+0.8,"busy nodes, gates 1 and 2",useful,11
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,12
+0.8,"jobs, gate 1",useful,12
+0.8,"jobs, gates 1 and 2",useful,12
+0.8,"busy nodes, gate 1",useful,12
+0.8,"busy nodes, gates 1 and 2",useful,12
+0.8,events,real model,0
+0.8,"jobs, limit per rule",useful,12
+0.8,"jobs, gate 1",useful,12
+0.8,"jobs, gates 1 and 2",useful,12
+0.8,"busy nodes, gate 1",useful,12
+0.8,"busy nodes, gates 1 and 2",useful,12
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,12
+0.8,"jobs, gate 1",useful,12
+0.8,"jobs, gates 1 and 2",useful,12
+0.8,"busy nodes, gate 1",useful,12
+0.8,"busy nodes, gates 1 and 2",useful,12
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,11
+0.8,"jobs, gate 1",useful,11
+0.8,"jobs, gates 1 and 2",useful,11
+0.8,"busy nodes, gate 1",useful,11
+0.8,"busy nodes, gates 1 and 2",useful,11
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,12
+0.8,"jobs, gate 1",useful,12
+0.8,"jobs, gates 1 and 2",useful,12
+0.8,"busy nodes, gate 1",useful,12
+0.8,"busy nodes, gates 1 and 2",useful,12
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,12
+0.8,"jobs, gate 1",useful,12
+0.8,"jobs, gates 1 and 2",useful,12
+0.8,"busy nodes, gate 1",useful,12
+0.8,"busy nodes, gates 1 and 2",useful,12
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,3
+0.8,"jobs, gate 1",useful,3
+0.8,"jobs, gates 1 and 2",useful,3
+0.8,"busy nodes, gate 1",useful,3
+0.8,"busy nodes, gates 1 and 2",useful,3
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",useful,2
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,3
+0.8,"jobs, gate 1",useful,3
+0.8,"jobs, gates 1 and 2",useful,3
+0.8,"busy nodes, gate 1",useful,3
+0.8,"busy nodes, gates 1 and 2",useful,3
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",useful,1
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,2
+0.8,"jobs, limit per rule",none,0
+0.8,"jobs, gate 1",none,0
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",none,0
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,2
+0.8,"jobs, limit per rule",none,0
+0.8,"jobs, gate 1",none,0
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,2
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",none,0
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,0
+0.8,"jobs, gate 1",useful,0
+0.8,"jobs, gates 1 and 2",useful,0
+0.8,"busy nodes, gate 1",useful,0
+0.8,"busy nodes, gates 1 and 2",useful,0
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",useful,1
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",useful,2
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",useful,2
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,2
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,2
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,8
+0.8,"jobs, limit per rule",useful,8
+0.8,"jobs, gate 1",useful,8
+0.8,"jobs, gates 1 and 2",useful,8
+0.8,"busy nodes, gate 1",useful,8
+0.8,"busy nodes, gates 1 and 2",useful,8
+0.8,events,real model,0
+0.8,"jobs, limit per rule",useful,12
+0.8,"jobs, gate 1",useful,12
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,12
+0.8,"busy nodes, gates 1 and 2",useful,12
+0.8,events,useful,10
+0.8,"jobs, limit per rule",useful,10
+0.8,"jobs, gate 1",none,0
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,10
+0.8,"busy nodes, gates 1 and 2",useful,10
+0.8,events,useful,9
+0.8,"jobs, limit per rule",useful,9
+0.8,"jobs, gate 1",useful,9
+0.8,"jobs, gates 1 and 2",useful,9
+0.8,"busy nodes, gate 1",useful,9
+0.8,"busy nodes, gates 1 and 2",useful,9
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,11
+0.8,"jobs, gate 1",useful,11
+0.8,"jobs, gates 1 and 2",useful,11
+0.8,"busy nodes, gate 1",useful,11
+0.8,"busy nodes, gates 1 and 2",useful,11
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,16
+0.8,"jobs, gate 1",useful,16
+0.8,"jobs, gates 1 and 2",useful,16
+0.8,"busy nodes, gate 1",useful,16
+0.8,"busy nodes, gates 1 and 2",useful,16
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,12
+0.8,"jobs, gate 1",useful,12
+0.8,"jobs, gates 1 and 2",useful,12
+0.8,"busy nodes, gate 1",useful,12
+0.8,"busy nodes, gates 1 and 2",useful,12
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,13
+0.8,"jobs, gate 1",useful,13
+0.8,"jobs, gates 1 and 2",useful,13
+0.8,"busy nodes, gate 1",useful,13
+0.8,"busy nodes, gates 1 and 2",useful,13
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",useful,1
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",useful,2
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",useful,2
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,3
+0.8,"jobs, gate 1",useful,3
+0.8,"jobs, gates 1 and 2",useful,3
+0.8,"busy nodes, gate 1",useful,3
+0.8,"busy nodes, gates 1 and 2",useful,3
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",none,0
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,2
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",none,0
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,2
+0.8,"jobs, limit per rule",none,0
+0.8,"jobs, gate 1",none,0
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",none,0
+0.8,"busy nodes, gates 1 and 2",none,0
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",none,0
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",useful,1
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",useful,1
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",useful,2
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,1
+0.8,"jobs, limit per rule",useful,1
+0.8,"jobs, gate 1",useful,1
+0.8,"jobs, gates 1 and 2",useful,1
+0.8,"busy nodes, gate 1",useful,1
+0.8,"busy nodes, gates 1 and 2",useful,1
+0.8,events,useful,2
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",useful,2
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,2
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",none,0
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useful,10
+0.8,"jobs, limit per rule",useful,10
+0.8,"jobs, gate 1",useful,10
+0.8,"jobs, gates 1 and 2",useful,10
+0.8,"busy nodes, gate 1",useful,10
+0.8,"busy nodes, gates 1 and 2",useful,10
+0.8,events,useful,11
+0.8,"jobs, limit per rule",useful,11
+0.8,"jobs, gate 1",useful,11
+0.8,"jobs, gates 1 and 2",useful,11
+0.8,"busy nodes, gate 1",useful,11
+0.8,"busy nodes, gates 1 and 2",useful,11
+0.8,events,useful,8
+0.8,"jobs, limit per rule",useful,8
+0.8,"jobs, gate 1",useful,8
+0.8,"jobs, gates 1 and 2",useful,8
+0.8,"busy nodes, gate 1",useful,8
+0.8,"busy nodes, gates 1 and 2",useful,8
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,11
+0.8,"jobs, gate 1",useful,11
+0.8,"jobs, gates 1 and 2",useful,11
+0.8,"busy nodes, gate 1",useful,11
+0.8,"busy nodes, gates 1 and 2",useful,11
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,15
+0.8,"jobs, gate 1",useful,15
+0.8,"jobs, gates 1 and 2",useful,15
+0.8,"busy nodes, gate 1",useful,15
+0.8,"busy nodes, gates 1 and 2",useful,15
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,14
+0.8,"jobs, gate 1",useful,14
+0.8,"jobs, gates 1 and 2",useful,14
+0.8,"busy nodes, gate 1",useful,14
+0.8,"busy nodes, gates 1 and 2",useful,14
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,14
+0.8,"jobs, gate 1",useful,14
+0.8,"jobs, gates 1 and 2",useful,14
+0.8,"busy nodes, gate 1",useful,14
+0.8,"busy nodes, gates 1 and 2",useful,14
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,12
+0.8,"jobs, gate 1",useful,12
+0.8,"jobs, gates 1 and 2",useful,12
+0.8,"busy nodes, gate 1",useful,12
+0.8,"busy nodes, gates 1 and 2",useful,12
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,3
+0.8,"jobs, gate 1",useful,3
+0.8,"jobs, gates 1 and 2",useful,3
+0.8,"busy nodes, gate 1",useful,3
+0.8,"busy nodes, gates 1 and 2",useful,3
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,2
+0.8,"jobs, gate 1",useful,2
+0.8,"jobs, gates 1 and 2",useful,2
+0.8,"busy nodes, gate 1",useful,2
+0.8,"busy nodes, gates 1 and 2",useful,2
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,3
+0.8,"jobs, gate 1",useful,3
+0.8,"jobs, gates 1 and 2",useful,3
+0.8,"busy nodes, gate 1",useful,3
+0.8,"busy nodes, gates 1 and 2",useful,3
+0.8,events,useless,0
+0.8,"jobs, limit per rule",useful,3
+0.8,"jobs, gate 1",useful,3
+0.8,"jobs, gates 1 and 2",useful,3
+0.8,"busy nodes, gate 1",useful,3
+0.8,"busy nodes, gates 1 and 2",useful,3

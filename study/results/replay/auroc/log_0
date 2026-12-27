@@ -1,0 +1,6 @@
+m100_seed0 scored node slots 28725405 intervals {153: 16.0, 154: 16.0, 155: inf, 156: inf, 157: inf, 158: inf} 9
+          hits  random_hits    saved  random_saved   spent  random_spent
+standard                                                                
+ap         6.0          7.8  22279.2       25868.6  8596.9       11096.9
+auc        1.0          1.4   4806.7        7335.8  5929.3        7905.9 | choices 65 saved more than 95% of the random ones 0
+end 0 01:33:57

@@ -1,0 +1,54 @@
+the lost job is among the jobs found a minute earlier 0.9833333333333333
+real models scored 9 s
+recall 0.1 53 s {'test1_useful': np.float64(0.491), 'both_useful': np.float64(0.329), 'both_useless': np.float64(0.0), 'test1_useless': np.float64(0.0)}
+      hits  saved    low  spent  less  less_low  less_spent      x
+fold                                                              
+153    0.7  269.0   14.4    1.9   0.5       0.0         1.2  0.165
+154    1.0  337.7   21.5    2.8   0.6       0.0         2.3  0.215
+155    1.4  366.8   25.8    4.5   1.4       0.1         3.6  0.150
+156    1.6  418.2   34.0    6.0   1.5       0.1         6.2  0.195
+157    3.0  629.2   78.6    6.7   1.9       0.1         8.5  0.475
+158    5.3  836.1  129.0    8.9   6.9       0.4        10.2  0.775
+recall 0.2 106 s {'test1_useful': np.float64(0.638), 'both_useful': np.float64(0.506), 'both_useless': np.float64(0.0), 'test1_useless': np.float64(0.0)}
+      hits   saved    low  spent  less  less_low  less_spent      x
+fold                                                               
+153    1.6   657.3   53.6    4.4   1.3       0.1         1.9  0.275
+154    2.1   641.4   49.0    5.5   2.3       0.1         4.4  0.315
+155    2.7   751.8   59.1    8.8   1.3       0.1         7.7  0.315
+156    3.0   868.6   68.9   11.9   1.2       0.1        13.0  0.295
+157    6.7  1392.8  224.4   15.2   4.9       0.3        17.0  0.855
+158   10.6  1606.3  340.6   17.5   5.6       0.3        20.8  0.980
+recall 0.4 171 s {'test1_useful': np.float64(0.758), 'both_useful': np.float64(0.679), 'both_useless': np.float64(0.0), 'test1_useless': np.float64(0.0)}
+      hits   saved     low  spent  less  less_low  less_spent      x
+fold                                                                
+153    3.2  1351.2   128.8    9.5   2.2       0.1         4.2  0.345
+154    4.0  1399.8   140.5   11.3   4.5       0.2         8.7  0.490
+155    5.3  1479.1   146.0   18.7   3.7       0.2        15.5  0.575
+156    6.0  1491.2   157.8   22.1   2.6       0.1        26.1  0.670
+157   13.0  2706.7   658.4   28.9  29.2       1.5        34.4  0.995
+158   21.1  3322.2  1029.4   35.5   4.6       0.2        41.5  1.000
+recall 0.8 263 s {'test1_useful': np.float64(0.948), 'both_useful': np.float64(0.946), 'both_useless': np.float64(0.0), 'test1_useless': np.float64(0.0)}
+      hits   saved     low  spent  less  less_low  less_spent      x
+fold                                                                
+153    6.3  2756.7   383.7   19.0   5.7       0.4         7.2  0.745
+154    8.0  2882.8   408.4   22.6   6.4       0.4        16.6  0.945
+155   10.4  2846.4   419.8   35.8   5.1       0.3        29.4  0.990
+156   12.1  2920.3   443.4   44.2   5.6       0.3        48.0  0.995
+157   25.7  5258.1  1842.0   57.7  14.7       0.9        63.2  1.000
+158   42.2  6727.3  2915.8   71.1  36.2       2.5        79.5  1.000
+fold 153 266 s
+fold 154 268 s
+fold 155 271 s
+fold 156 274 s
+fold 157 278 s
+fold 158 283 s
+          each   test1  both
+budget                      
+0.10    0.0007  0.0004   0.0
+0.25    0.0027  0.0007   0.0
+0.50    0.0044  0.0014   0.0
+1.00    0.0091  0.0018   0.0
+2.00    0.0118  0.0033   0.0
+5.00    0.0140  0.0037   0.0
+{'each': 0.0071, 'test1': 0.0019, 'both': 0.0}
+done 283 s

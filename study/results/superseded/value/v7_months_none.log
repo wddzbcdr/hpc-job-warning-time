@@ -1,0 +1,42 @@
+marconi100 incidents per month 3.77 mean and median node-hours saved per caught incident 290 3 its checkpoints 0 a false one 0.38 share of units held (median) 0.0047
+stampede incidents per month 9.62 mean and median node-hours saved per caught incident 414 9 its checkpoints 0 a false one 1.18 share of units held (median) 0.0031
+mira incidents per month 8.89 mean and median node-hours saved per caught incident 48132 6480 its checkpoints 1067 a false one 1477.33 share of units held (median) 0.1667
+theta incidents per month 5.81 mean and median node-hours saved per caught incident 7156 1269 its checkpoints 217 a false one 284.72 share of units held (median) 0.1878
+both
+precision          0.50   0.10   0.05   0.02
+system     recall                           
+marconi100 0.05    24.0   48.0   84.0  120.0
+           0.10    12.0   24.0   36.0   60.0
+           0.20     6.0   12.0   18.0   30.0
+           0.40     3.0    6.0   10.0   15.0
+stampede   0.05     8.0   24.0   30.0   60.0
+           0.10     6.0   10.0   15.0   30.0
+           0.20     3.0    6.0    8.0   15.0
+           0.40     2.0    3.0    4.0    8.0
+mira       0.05    15.0   60.0    NaN    NaN
+           0.10     8.0   30.0  120.0    NaN
+           0.20     4.0   15.0   48.0    NaN
+           0.40     2.0    8.0   24.0    NaN
+theta      0.05    24.0  120.0    NaN    NaN
+           0.10    12.0   48.0    NaN    NaN
+           0.20     6.0   24.0  120.0    NaN
+           0.40     3.0   12.0   60.0    NaN
+test1
+precision          0.50  0.10  0.05  0.02
+system     recall                        
+marconi100 0.05      15    15    15    24
+           0.10       8     8     8    10
+           0.20       4     4     4     6
+           0.40       2     2     2     3
+stampede   0.05       6     6     6     8
+           0.10       3     3     3     3
+           0.20       2     2     2     2
+           0.40       1     1     1     1
+mira       0.05       8    10    15    36
+           0.10       4     6     8    18
+           0.20       2     3     4     8
+           0.40       1     2     2     4
+theta      0.05       8    15    15    30
+           0.10       4     8     8    15
+           0.20       2     4     4     8
+           0.40       1     2     2     4

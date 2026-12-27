@@ -1,0 +1,12 @@
+# j1_clock.py S, SHA-256 of the script ca1668be50433890, exit code 0
+jobs 3187768 months 61 to 2018-04
+NODE_FAIL jobs 4770 by nodes {1.0: 527, 3.0: 294, 15.0: 268, 8.0: 268, 4.0: 254}
+primary sample: jobs 451 incidents 211
+visible loss (D>=12.0 min): node-fail 0.313 (0.25-0.37), matched controls 0.108 (0.09-0.12), difference 0.205 (0.15-0.26)
+median D over incidents 8.75 (8.22-10.02) 10-90% [1.7, 5.0, 15.8, 169.2]
+lag of visible losses (D-5.0): incidents 71, median 63.53 (37.73-155.32) 10-90% [9.8, 14.1, 415.4, 1052.6] share <=20 min 0.296
+histogram of D, minutes (array([ 0, 47, 72, 26,  9, 10,  2,  3,  5,  5,  5, 12, 11,  4]), array([-1.00e+09,  0.00e+00,  5.00e+00,  1.00e+01,  1.20e+01,  1.50e+01,
+        2.00e+01,  2.50e+01,  3.00e+01,  4.50e+01,  6.00e+01,  1.20e+02,
+        3.60e+02,  1.44e+03,  1.00e+09]))
+multi-node jobs 2859 with >=2 hosts seen 2139 one host stops >=10 min before the others 661
+  their D [14.0, 16.8, 149.5, 702.5, 1085.9]  D of the last host [1.3, 5.3, 9.5]

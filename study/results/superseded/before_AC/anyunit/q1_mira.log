@@ -1,0 +1,59 @@
+system   run group  candidates test1 both  pass2  net_positive  free_pass2
+  mira rules   0.1         135  none none      1             5           1
+  mira rules  0.25         147  none none      1             5           1
+  mira rules   0.5         149  none none      1             5           1
+  mira rules     1         150  none none      1             5           1
+  mira rules     2         160  none none      1             5           1
+  mira rules     5         162  none none      1             5           1
+               hits  expected      p  notifications       saved  saved_low       spent  free_saved   free_low        net
+name                                                                                                                    
+0004012E c=1      0     0.250  1.000             27   87998.131   4513.714   29342.652   87998.131   4513.714  58655.480
+00040133 c=1      0     0.250  1.000             35   87998.117   4513.713   29628.097   87998.117   4513.713  58370.019
+00010011 c=1      7     4.667  0.191             34  119916.475  42299.181  107251.849  181266.138  67603.038  12664.626
+00010010 c=30     2     0.284  0.034             28   12462.425   1161.580    3123.883   45230.425   2790.069   9338.542
+00061015 c=1      0     0.000  1.000              2    7699.035    394.909     131.072    7699.035    394.909   7567.963
+00040089 c=1      0     0.000  1.000              1       0.000      0.000       0.000       0.000      0.000      0.000
+00040004 c=1      0     0.000  1.000              1       0.000      0.000       0.000       0.000      0.000      0.000
+00040085 c=3      0     0.000  1.000              2       0.000      0.000       0.000       0.000      0.000      0.000
+00040006 c=1      0     0.000  1.000              4       0.000      0.000       0.000       0.000      0.000      0.000
+00040005 c=10     0     0.000  1.000              7       0.000      0.000       0.000       0.000      0.000      0.000
+00040082 c=1      0     0.000  1.000              6       0.000      0.000       0.000       0.000      0.000      0.000
+00040082 c=10     0     0.000  1.000              1       0.000      0.000       0.000       0.000      0.000      0.000
+system    run     group  candidates test1 both  pass2  net_positive  free_pass2
+  mira models  (0, 0.1)         138  none none      1             2           1
+  mira models (0, 0.25)         150  none none      1             2           1
+  mira models  (0, 0.5)         152  none none      1             2           1
+  mira models    (0, 1)         153  none none      1             2           1
+  mira models    (0, 2)         163  none none      1             2           1
+  mira models    (0, 5)         165  none none      1             2           1
+  mira models  (1, 0.1)         138  none none      1             2           1
+  mira models (1, 0.25)         150  none none      1             2           1
+  mira models  (1, 0.5)         152  none none      1             2           1
+  mira models    (1, 1)         153  none none      1             2           1
+  mira models    (1, 2)         163  none none      1             2           1
+  mira models    (1, 5)         165  none none      1             2           1
+  mira models  (2, 0.1)         138  none none      1             3           1
+  mira models (2, 0.25)         150  none none      1             2           1
+  mira models  (2, 0.5)         152  none none      1             2           1
+  mira models    (2, 1)         153  none none      1             2           1
+  mira models    (2, 2)         163  none none      1             2           1
+  mira models    (2, 5)         165  none none      1             2           1
+                   hits  expected    p  notifications       saved  saved_low       spent  free_saved   free_low         net
+name                                                                                                                       
+model job|2|0.1       0     0.000  1.0             74   70138.311   3659.956   46976.205  594426.311  30552.142   23162.106
+model both|2|0.1      0     0.000  1.0             75    8080.498    414.475   28398.933    8080.498    414.475  -20318.436
+model job|0|0.1       0     0.000  1.0             75     242.347     12.431   45567.909     242.347     12.431  -45325.562
+model job|0|0.25      0     0.000  1.0            188   70138.311   3659.956  119572.617  683150.222  61517.695  -49434.305
+model job|1|0.1       0     0.000  1.0             75     242.347     12.431   50557.383    4627.342    303.868  -50315.036
+model hw|0|0.1        0     0.501  1.0             75       0.000      0.000   55903.664       0.000      0.000  -55903.664
+model both|0|0.1      0     0.000  1.0             75   42552.889   2182.678  107940.705  108942.222   5588.005  -65387.816
+model job|1|0.25      0     0.000  1.0            189  102906.311   5340.636  171251.393  636606.009  35188.386  -68345.082
+model both|1|0.1      0     0.021  1.0             75       0.000      0.000   85878.374    9124.978    468.050  -85878.374
+model hw|2|0.1        0     0.000  1.0             75       0.000      0.000   88150.289       0.000      0.000  -88150.289
+model job|2|0.25      0     0.000  1.0            188  102906.311   5340.636  193354.502  627194.311  32232.919  -90448.191
+model both|2|0.25     0     0.000  1.0            189    8080.498    414.475  145371.955    8080.498    414.475 -137291.457
+mira choices 24 | test 1 deploys 0 | both tests deploy 0 | choices with a candidate whose lower limit exceeds the cost 24 | the same if jobs write no checkpoints 24
+
+real	0m4.452s
+user	0m4.978s
+sys	0m0.188s

@@ -1,0 +1,11 @@
+mira_models mean busy units 1420 of 1536 interval 8.0 3
+candidate sets 18 6
+candidates 54 that differ from the toolkit 0 322
+               choices  per_choice  worst  any_choice
+standard                                             
+jobs                18      0.0031  0.027       0.054
+test 1              18      0.0002  0.003       0.003
+tests 1 and 2       18      0.0000  0.000       0.000
+ratio of random hits to the Poisson mean 0.593 | test 1 the same with both p-values 54 of 54
+
+done 323

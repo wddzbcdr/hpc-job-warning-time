@@ -1,0 +1,2 @@
+name,hits,jobs,expected,p,notifications,saved,saved_low,saved_high,spent,gate1,gate2,verdict,later_later,later_expected,later_saved,later_spent,later_checkpoints,later_alerts,later_notifications,later_days
+00080013 c=30,5,5,0.5629578055341222,0.00029570982916054216,170,15403.644805817075,3096.137927971833,76439.11025454628,43824.65137777777,True,False,not proven,0.0,0.3680598284125326,0.0,102697.8247111111,161.0,313.0,107.0,1010.4

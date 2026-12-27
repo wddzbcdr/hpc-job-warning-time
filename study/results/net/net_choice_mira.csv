@@ -1,0 +1,19 @@
+system,budget,gate,candidates,pass_test1,pass_gate2,pick
+mira,0.1,gamma limit,137,0,1,none
+mira,0.1,weeks,137,0,0,none
+mira,0.1,blocks of four weeks,137,0,0,none
+mira,0.25,gamma limit,149,0,1,none
+mira,0.25,weeks,149,0,0,none
+mira,0.25,blocks of four weeks,149,0,0,none
+mira,0.5,gamma limit,152,0,1,none
+mira,0.5,weeks,152,0,0,none
+mira,0.5,blocks of four weeks,152,0,0,none
+mira,1.0,gamma limit,153,0,1,none
+mira,1.0,weeks,153,0,0,none
+mira,1.0,blocks of four weeks,153,0,0,none
+mira,2.0,gamma limit,163,0,1,none
+mira,2.0,weeks,163,0,0,none
+mira,2.0,blocks of four weeks,163,0,0,none
+mira,5.0,gamma limit,165,0,1,none
+mira,5.0,weeks,165,0,0,none
+mira,5.0,blocks of four weeks,165,0,0,none

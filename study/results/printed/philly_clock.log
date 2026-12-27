@@ -1,0 +1,12 @@
+# p1_philly.py, SHA-256 of the script 3b0e048699617273, exit code 0
+attempt-machine rows 179668 machine not in the readings 0 no end 7767
+offset h: step at start, step at end {-8: (0.01, 0.25), -7: (0.15, -0.03), -1: (-0.32, 1.79), 0: (7.61, -7.45), 1: (-1.92, -0.04), 7: (-0.11, -0.16), 8: (-0.18, 0.02)}
+machines 552 median online 407.0 minutes with less than half online 138557
+silences of more than 15 min 986 of them collection gaps 815
+attempts running at a loss 589 without an end time 544 losses with an attempt 36
+incidents 16 ended within 60 min: 0.924 (0.81-1.00), placebo 0.091 (0.04-0.14), excess 0.833 (0.69-0.95)
+L2 median time of the excess, min: 1 (1.0-1.0)
+excess by minute [0.142 0.682 0.679 0.735 0.791 0.785 0.779 0.776 0.776 0.772 0.772 0.772
+ 0.767 0.823 0.825 0.833]
+one machine 39 lag histogram [-3,0,1,2,5,8,10,11,12,13,15,20,30,60,inf] [ 5 12  0  2  0  0  0  0  0  0  0  1  9 10]
+several machines 6 lag histogram [-3,0,1,2,5,8,10,11,12,13,15,20,30,60,inf] [1 2 0 1 0 0 0 0 0 0 0 0 1 1]

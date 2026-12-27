@@ -1,0 +1,25 @@
+system,budget,candidates,standard,pick,hits,later_incidents,later_net
+mira,0.1,135,events,00061010 c=1,0,0,0
+mira,0.1,135,"jobs, limit per rule",00080015 c=10,15,5,516622
+mira,0.1,135,"jobs, gate 1",00080015 c=10,15,5,516622
+mira,0.1,135,"jobs, gates 1 and 2",00080015 c=10,15,5,516622
+mira,0.25,147,events,00061010 c=1,0,0,0
+mira,0.25,147,"jobs, limit per rule",000400E5 c=1,104,88,2016272
+mira,0.25,147,"jobs, gate 1",000400E5 c=1,104,88,2016272
+mira,0.25,147,"jobs, gates 1 and 2",000400E5 c=1,104,88,2016272
+mira,0.5,149,events,00061010 c=1,0,0,0
+mira,0.5,149,"jobs, limit per rule",000400E5 c=1,104,88,2016272
+mira,0.5,149,"jobs, gate 1",000400E5 c=1,104,88,2016272
+mira,0.5,149,"jobs, gates 1 and 2",000400E5 c=1,104,88,2016272
+mira,1.0,150,events,00061010 c=1,0,0,0
+mira,1.0,150,"jobs, limit per rule",000400E5 c=1,104,88,2016272
+mira,1.0,150,"jobs, gate 1",000400E5 c=1,104,88,2016272
+mira,1.0,150,"jobs, gates 1 and 2",000400E5 c=1,104,88,2016272
+mira,2.0,160,events,00061010 c=1,0,0,0
+mira,2.0,160,"jobs, limit per rule",000400E5 c=1,104,88,2016272
+mira,2.0,160,"jobs, gate 1",000400E5 c=1,104,88,2016272
+mira,2.0,160,"jobs, gates 1 and 2",000400E5 c=1,104,88,2016272
+mira,5.0,162,events,00061010 c=1,0,0,0
+mira,5.0,162,"jobs, limit per rule",000400E5 c=1,104,88,2016272
+mira,5.0,162,"jobs, gate 1",000400E5 c=1,104,88,2016272
+mira,5.0,162,"jobs, gates 1 and 2",000400E5 c=1,104,88,2016272

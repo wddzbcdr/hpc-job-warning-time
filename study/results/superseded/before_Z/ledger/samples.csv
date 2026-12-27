@@ -1,0 +1,27 @@
+system,analysis,rows,unit,jobs,incidents
+Marconi100,"NODE_FAIL jobs: opportunity (all; loss = heartbeat, else recorded end)",859,jobs,859,216
+Marconi100,"NODE_FAIL jobs with a heartbeat before the loss: clocks, effective lead",770,jobs,770,157
+Marconi100,NODE_FAIL jobs without: only the recorded end,89,jobs,89,62
+Marconi100,"NODE_FAIL jobs that a replayed warning could reach 15 to 90 min ahead: funnel, AUROC to the loss, two views",129,jobs,129,59
+Marconi100,"node losses under a job: tests 1 and 2, controls",1900,node losses,841,160
+Marconi100,"of these, scored by the models before: blocks 152 to 158",1489,node losses,610,93
+Marconi100,known when block 153 is chosen,1081,node losses,431,10
+Marconi100,known when block 158 is chosen,1484,node losses,605,88
+Marconi100,later data: blocks 153 to 158,408,node losses,179,83
+Mira,"jobs ended by a hardware event: clocks, opportunity, effective lead",842,jobs,842,739
+Mira,first 60%: selection,496,jobs,496,438
+Mira,last 40%: later data,346,jobs,346,301
+Theta,"jobs hit by a fatal machine check: clocks, opportunity, effective lead",463,jobs,463,462
+Theta,first 60%: selection,273,jobs,273,272
+Theta,last 40%: later data,190,jobs,190,190
+Intrepid,"jobs ended by a hardware event: clocks, opportunity",63,jobs,63,62
+Intrepid,first 60%: selection,37,jobs,37,36
+Intrepid,last 40%: later data,26,jobs,26,26
+Stampede,NODE_FAIL jobs with telemetry: opportunity,4770,jobs,4770,651
+Stampede,single-node jobs of 30 min or more: clocks,439,jobs,439,211
+Stampede,jobs with a dated loss of a node: test 1,1658,jobs,1658,651
+Stampede,jobs that ran when a node was lost: bill,4394,jobs,4394,1845
+Stampede,"middle 30%: test 1, selection",125,jobs,125,98
+Stampede,middle 30%: bill,428,jobs,428,297
+Stampede,"last 40%: test 1, later data",349,jobs,349,101
+Stampede,last 40%: bill,882,jobs,882,225

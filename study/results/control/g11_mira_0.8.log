@@ -1,0 +1,24 @@
+mira failure events 38379 that ended a job 825 share 0.021 | jobs 865 incidents 760 train/test incidents 459 301
+pick        I    U
+std  r            
+job  0.8  0.0  1.0
+node 0.8  1.0  0.0
+r       0.8
+std        
+job   155.1
+node    0.0
+by budget
+pick         I    U
+std  B             
+job  0.10  0.0  1.0
+     0.25  0.0  1.0
+     0.50  0.0  1.0
+     1.00  0.0  1.0
+     2.00  0.0  1.0
+     5.00  0.0  1.0
+node 0.10  1.0  0.0
+     0.25  1.0  0.0
+     0.50  1.0  0.0
+     1.00  1.0  0.0
+     2.00  1.0  0.0
+     5.00  1.0  0.0

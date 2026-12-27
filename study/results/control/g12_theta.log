@@ -1,0 +1,14 @@
+theta incidents in the training period 238 rules up to 5 per day 142
+ budget  rules  false_per_rule  false_family  real_per_rule  real_family
+   0.10    107           0.007         0.003           True         True
+   0.25    125           0.013         0.007           True         True
+   0.50    132           0.040         0.007           True         True
+   1.00    133           0.043         0.007           True         True
+   2.00    138           0.047         0.007           True         True
+   5.00    142           0.067         0.007           True         True
+           lab  tr_rate  inc_hits      lam        p  te_job
+ MCE 64770 c=1 0.405481       1.0 0.000228 0.000228       0
+ MCE 64770 c=3 0.185501       1.0 0.000228 0.000228       0
+ MCE 64777 c=3 0.056547       1.0 0.000228 0.000228       0
+MCE 64770 c=10 0.091026       1.0 0.000455 0.000455       0
+ MCE 64777 c=1 0.132402       1.0 0.001138 0.001138       0

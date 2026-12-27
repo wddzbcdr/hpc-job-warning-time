@@ -1,0 +1,20 @@
+nodes 846 scorable 730 losses 1900 jobs 841 incidents 161 3 s
+fold 158 budget 1
+    alerts  hits  expected      p    saved      low  displaced
+A  14892.0   3.0     3.127  0.605  495.329   27.075  91293.838
+B    869.0   0.0     0.674  1.000    0.000    0.000   8404.812
+C  10358.0   4.0     2.863  0.322  997.818  144.029  72505.619
+fold 158 budget 5
+    alerts  hits  expected      p     saved      low   displaced
+A  53009.0   6.0     8.445  0.846  1411.035   89.897  419804.038
+B   7974.0   4.0     5.806  0.831  1550.845  264.260   83935.027
+C  35061.0  10.0     6.769  0.147  2477.598  792.042  313691.673
+m100 24 h both deploys 0 of 108 | later hits 0.0 expected 0.0 saved 0 displaced 0
+m100 24 h test 1 deploys 1 of 108 | later hits 0.0 expected 0.0 saved 0 displaced 0
+system  hours  budget  seed  fold  candidates standard pick  sel_hits  sel_expected  sel_p  sel_saved  sel_low  sel_displaced  later_alerts  later_windows  later_hits  later_jobs  later_expected  later_p  later_saved  later_low  later_saved_nockpt  later_displaced  later_incidents  later_lost
+  m100   24.0     0.1     2   155           3   test 1    C       1.0         0.014  0.014      0.058    0.003        519.626           0.0            0.0         0.0         0.0             0.0      1.0          0.0        0.0                 0.0              0.0              3.0      12.168
+quarantine after a failure
+system  hours    period  alerts  windows  hits  jobs  expected     p   saved    low  saved_nockpt  displaced  incidents       lost
+  m100   24.0 selection    1455     1443     5    14     3.703 0.313 267.877 74.024       267.877  19248.801         64  60072.331
+  m100   24.0     later     444      443     1     1     0.796 0.549   0.015  0.001         0.015   2037.117         96 121508.950
+7 s

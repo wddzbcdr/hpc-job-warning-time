@@ -1,0 +1,433 @@
+seed,fold,budget,standard,pick,scope,alerts,hits,expected
+0,153,0.1,auc,B,failing node,0,0,0.0
+0,153,0.1,auc,B,any node of the job,0,0,0.0
+0,153,0.25,auc,B,failing node,1,0,0.0
+0,153,0.25,auc,B,any node of the job,1,0,0.0
+0,153,0.5,auc,B,failing node,5,0,0.0
+0,153,0.5,auc,B,any node of the job,5,0,0.0
+0,153,1.0,auc,B,failing node,17,0,0.0
+0,153,1.0,auc,B,any node of the job,17,0,0.0
+0,153,2.0,auc,B,failing node,44,0,0.0
+0,153,2.0,auc,B,any node of the job,44,0,0.0
+0,153,5.0,auc,B,failing node,361,0,0.0
+0,153,5.0,auc,B,any node of the job,361,0,0.0
+0,153,0.1,ap,B,failing node,0,0,0.0
+0,153,0.1,ap,B,any node of the job,0,0,0.0
+0,153,0.25,ap,B,failing node,1,0,0.0
+0,153,0.25,ap,B,any node of the job,1,0,0.0
+0,153,0.5,ap,B,failing node,5,0,0.0
+0,153,0.5,ap,B,any node of the job,5,0,0.0
+0,153,1.0,ap,B,failing node,17,0,0.0
+0,153,1.0,ap,B,any node of the job,17,0,0.0
+0,153,2.0,ap,B,failing node,44,0,0.0
+0,153,2.0,ap,B,any node of the job,44,0,0.0
+0,153,5.0,ap,B,failing node,361,0,0.0
+0,153,5.0,ap,B,any node of the job,361,0,0.0
+0,154,0.1,auc,C,failing node,0,0,0.0
+0,154,0.1,auc,C,any node of the job,0,0,0.0
+0,154,0.25,auc,C,failing node,31,0,0.0
+0,154,0.25,auc,C,any node of the job,31,0,0.0
+0,154,0.5,auc,C,failing node,4134,0,0.0
+0,154,0.5,auc,C,any node of the job,4134,0,0.0
+0,154,1.0,auc,C,failing node,6997,0,0.0
+0,154,1.0,auc,C,any node of the job,6997,0,0.0
+0,154,2.0,auc,C,failing node,8362,0,0.0
+0,154,2.0,auc,C,any node of the job,8362,0,0.0
+0,154,5.0,auc,C,failing node,14133,0,0.01091958693860251
+0,154,5.0,auc,C,any node of the job,14133,0,0.010609014360850821
+0,154,0.1,ap,C,failing node,0,0,0.0
+0,154,0.1,ap,C,any node of the job,0,0,0.0
+0,154,0.25,ap,C,failing node,31,0,0.0
+0,154,0.25,ap,C,any node of the job,31,0,0.0
+0,154,0.5,ap,C,failing node,4134,0,0.0
+0,154,0.5,ap,C,any node of the job,4134,0,0.0
+0,154,1.0,ap,C,failing node,6997,0,0.0
+0,154,1.0,ap,C,any node of the job,6997,0,0.0
+0,154,2.0,ap,C,failing node,8362,0,0.0
+0,154,2.0,ap,C,any node of the job,8362,0,0.0
+0,154,5.0,ap,C,failing node,14133,0,0.01091958693860251
+0,154,5.0,ap,C,any node of the job,14133,0,0.010609014360850821
+0,155,0.1,auc,C,failing node,0,0,0.0
+0,155,0.1,auc,C,any node of the job,0,0,0.0
+0,155,0.25,auc,C,failing node,0,0,0.0
+0,155,0.25,auc,C,any node of the job,0,0,0.0
+0,155,0.5,auc,C,failing node,2,0,0.0
+0,155,0.5,auc,C,any node of the job,2,0,0.0
+0,155,1.0,auc,C,failing node,2,0,0.0
+0,155,1.0,auc,C,any node of the job,2,0,0.0
+0,155,2.0,auc,C,failing node,15,0,0.0
+0,155,2.0,auc,C,any node of the job,15,0,0.0
+0,155,5.0,auc,C,failing node,177,0,0.0
+0,155,5.0,auc,C,any node of the job,177,0,0.0
+0,155,0.1,ap,B,failing node,25,0,0.0
+0,155,0.1,ap,B,any node of the job,25,0,0.0
+0,155,0.25,ap,B,failing node,40,0,0.0
+0,155,0.25,ap,B,any node of the job,40,0,0.0
+0,155,0.5,ap,B,failing node,72,0,0.0
+0,155,0.5,ap,B,any node of the job,72,0,0.0
+0,155,1.0,ap,B,failing node,192,0,0.004103962037648845
+0,155,1.0,ap,B,any node of the job,192,0,0.014117437154008372
+0,155,2.0,ap,B,failing node,479,0,0.013614494258094911
+0,155,2.0,ap,B,any node of the job,479,0,0.046287917728671246
+0,155,5.0,ap,B,failing node,1578,0,0.03103661005238334
+0,155,5.0,ap,B,any node of the job,1578,0,0.1032740153607119
+0,156,0.1,auc,B,failing node,7,0,0.0
+0,156,0.1,auc,B,any node of the job,7,0,0.0
+0,156,0.25,auc,B,failing node,18,0,0.0
+0,156,0.25,auc,B,any node of the job,18,0,0.0
+0,156,0.5,auc,B,failing node,57,0,0.0
+0,156,0.5,auc,B,any node of the job,57,0,0.0
+0,156,1.0,auc,B,failing node,116,0,0.0
+0,156,1.0,auc,B,any node of the job,116,0,0.0
+0,156,2.0,auc,B,failing node,299,0,0.0
+0,156,2.0,auc,B,any node of the job,299,0,0.0
+0,156,5.0,auc,B,failing node,952,0,0.005473825051347525
+0,156,5.0,auc,B,any node of the job,952,0,0.008261663464463997
+0,156,0.1,ap,C,failing node,482,0,0.0
+0,156,0.1,ap,C,any node of the job,482,0,0.0
+0,156,0.25,ap,C,failing node,1066,0,0.0
+0,156,0.25,ap,C,any node of the job,1066,0,0.0
+0,156,0.5,ap,C,failing node,1494,0,0.0
+0,156,0.5,ap,C,any node of the job,1494,0,0.0
+0,156,1.0,ap,C,failing node,2141,0,0.05594767903238895
+0,156,1.0,ap,C,any node of the job,2141,1,0.5660333649420735
+0,156,2.0,ap,C,failing node,3425,0,0.18250289186413715
+0,156,2.0,ap,C,any node of the job,3425,1,0.9461609742742929
+0,156,5.0,ap,C,failing node,13329,1,0.690931295605087
+0,156,5.0,ap,C,any node of the job,13329,2,1.5621539362453603
+0,157,0.1,auc,C,failing node,765,0,0.0
+0,157,0.1,auc,C,any node of the job,765,0,0.0
+0,157,0.25,auc,C,failing node,1200,0,0.0
+0,157,0.25,auc,C,any node of the job,1200,0,0.0
+0,157,0.5,auc,C,failing node,1553,0,0.0
+0,157,0.5,auc,C,any node of the job,1553,0,0.0
+0,157,1.0,auc,C,failing node,2095,0,0.00273972602739736
+0,157,1.0,auc,C,any node of the job,2095,0,0.010638297872340385
+0,157,2.0,auc,C,failing node,3208,0,0.015029147770132534
+0,157,2.0,auc,C,any node of the job,3208,0,0.021255644315252176
+0,157,5.0,auc,C,failing node,8798,1,0.6619839479034092
+0,157,5.0,auc,C,any node of the job,8798,1,1.0024793842296296
+0,157,0.1,ap,A,failing node,602,0,0.0
+0,157,0.1,ap,A,any node of the job,602,0,0.0
+0,157,0.25,ap,A,failing node,1774,0,0.0
+0,157,0.25,ap,A,any node of the job,1774,0,0.0
+0,157,0.5,ap,A,failing node,2966,0,0.12210317418130112
+0,157,0.5,ap,A,any node of the job,2966,0,0.11229314420803782
+0,157,1.0,ap,A,failing node,2966,0,0.12210317418130112
+0,157,1.0,ap,A,any node of the job,2966,0,0.11229314420803782
+0,157,2.0,ap,A,failing node,5870,0,0.7564604355512303
+0,157,2.0,ap,A,any node of the job,5870,1,1.6186175304928871
+0,157,5.0,ap,A,failing node,12225,0,1.1254790950221136
+0,157,5.0,ap,A,any node of the job,12225,1,2.0553867651531834
+0,158,0.1,auc,C,failing node,0,0,0.0
+0,158,0.1,auc,C,any node of the job,0,0,0.0
+0,158,0.25,auc,C,failing node,2,0,0.0
+0,158,0.25,auc,C,any node of the job,2,0,0.0
+0,158,0.5,auc,C,failing node,10,0,0.0
+0,158,0.5,auc,C,any node of the job,10,0,0.0
+0,158,1.0,auc,C,failing node,34,0,0.0
+0,158,1.0,auc,C,any node of the job,34,0,0.0
+0,158,2.0,auc,C,failing node,82,0,0.0
+0,158,2.0,auc,C,any node of the job,82,0,0.0
+0,158,5.0,auc,C,failing node,357,0,0.0
+0,158,5.0,auc,C,any node of the job,357,0,0.0
+0,158,0.1,ap,B,failing node,2,0,0.0
+0,158,0.1,ap,B,any node of the job,2,0,0.0
+0,158,0.25,ap,B,failing node,2,0,0.0
+0,158,0.25,ap,B,any node of the job,2,0,0.0
+0,158,0.5,ap,B,failing node,4,0,0.0
+0,158,0.5,ap,B,any node of the job,4,0,0.0
+0,158,1.0,ap,B,failing node,8,0,0.0
+0,158,1.0,ap,B,any node of the job,8,0,0.0
+0,158,2.0,ap,B,failing node,31,0,0.0
+0,158,2.0,ap,B,any node of the job,31,0,0.0
+0,158,5.0,ap,B,failing node,212,0,0.0
+0,158,5.0,ap,B,any node of the job,212,0,0.0
+1,153,0.1,auc,B,failing node,0,0,0.0
+1,153,0.1,auc,B,any node of the job,0,0,0.0
+1,153,0.25,auc,B,failing node,2,0,0.0
+1,153,0.25,auc,B,any node of the job,2,0,0.0
+1,153,0.5,auc,B,failing node,11,0,0.0
+1,153,0.5,auc,B,any node of the job,11,0,0.0
+1,153,1.0,auc,B,failing node,27,0,0.0
+1,153,1.0,auc,B,any node of the job,27,0,0.0
+1,153,2.0,auc,B,failing node,59,0,0.0
+1,153,2.0,auc,B,any node of the job,59,0,0.0
+1,153,5.0,auc,B,failing node,442,0,0.0
+1,153,5.0,auc,B,any node of the job,442,0,0.0
+1,153,0.1,ap,B,failing node,0,0,0.0
+1,153,0.1,ap,B,any node of the job,0,0,0.0
+1,153,0.25,ap,B,failing node,2,0,0.0
+1,153,0.25,ap,B,any node of the job,2,0,0.0
+1,153,0.5,ap,B,failing node,11,0,0.0
+1,153,0.5,ap,B,any node of the job,11,0,0.0
+1,153,1.0,ap,B,failing node,27,0,0.0
+1,153,1.0,ap,B,any node of the job,27,0,0.0
+1,153,2.0,ap,B,failing node,59,0,0.0
+1,153,2.0,ap,B,any node of the job,59,0,0.0
+1,153,5.0,ap,B,failing node,442,0,0.0
+1,153,5.0,ap,B,any node of the job,442,0,0.0
+1,154,0.1,auc,C,failing node,6,0,0.0
+1,154,0.1,auc,C,any node of the job,6,0,0.0
+1,154,0.25,auc,C,failing node,321,0,0.0
+1,154,0.25,auc,C,any node of the job,321,0,0.0
+1,154,0.5,auc,C,failing node,3548,0,0.0
+1,154,0.5,auc,C,any node of the job,3548,0,0.0
+1,154,1.0,auc,C,failing node,5916,0,0.0
+1,154,1.0,auc,C,any node of the job,5916,0,0.0
+1,154,2.0,auc,C,failing node,7624,0,0.0
+1,154,2.0,auc,C,any node of the job,7624,0,0.0
+1,154,5.0,auc,C,failing node,13535,0,0.002737849502721046
+1,154,5.0,auc,C,any node of the job,13535,0,0.0023626689916110832
+1,154,0.1,ap,C,failing node,6,0,0.0
+1,154,0.1,ap,C,any node of the job,6,0,0.0
+1,154,0.25,ap,C,failing node,321,0,0.0
+1,154,0.25,ap,C,any node of the job,321,0,0.0
+1,154,0.5,ap,C,failing node,3548,0,0.0
+1,154,0.5,ap,C,any node of the job,3548,0,0.0
+1,154,1.0,ap,C,failing node,5916,0,0.0
+1,154,1.0,ap,C,any node of the job,5916,0,0.0
+1,154,2.0,ap,C,failing node,7624,0,0.0
+1,154,2.0,ap,C,any node of the job,7624,0,0.0
+1,154,5.0,ap,C,failing node,13535,0,0.002737849502721046
+1,154,5.0,ap,C,any node of the job,13535,0,0.0023626689916110832
+1,155,0.1,auc,C,failing node,0,0,0.0
+1,155,0.1,auc,C,any node of the job,0,0,0.0
+1,155,0.25,auc,C,failing node,0,0,0.0
+1,155,0.25,auc,C,any node of the job,0,0,0.0
+1,155,0.5,auc,C,failing node,3,0,0.0
+1,155,0.5,auc,C,any node of the job,3,0,0.0
+1,155,1.0,auc,C,failing node,10,0,0.0
+1,155,1.0,auc,C,any node of the job,10,0,0.0
+1,155,2.0,auc,C,failing node,33,0,0.0
+1,155,2.0,auc,C,any node of the job,33,0,0.0
+1,155,5.0,auc,C,failing node,266,0,0.0
+1,155,5.0,auc,C,any node of the job,266,0,0.0
+1,155,0.1,ap,B,failing node,27,0,0.0
+1,155,0.1,ap,B,any node of the job,27,0,0.0
+1,155,0.25,ap,B,failing node,38,0,0.0
+1,155,0.25,ap,B,any node of the job,38,0,0.0
+1,155,0.5,ap,B,failing node,89,0,0.0
+1,155,0.5,ap,B,any node of the job,89,0,0.0
+1,155,1.0,ap,B,failing node,286,0,0.002737849502721046
+1,155,1.0,ap,B,any node of the job,286,0,0.009433909539538043
+1,155,2.0,ap,B,failing node,657,0,0.013614494258094911
+1,155,2.0,ap,B,any node of the job,657,0,0.046287917728671246
+1,155,5.0,ap,B,failing node,1804,0,0.031077305178636605
+1,155,5.0,ap,B,any node of the job,1804,0,0.10019606753298627
+1,156,0.1,auc,B,failing node,8,0,0.0
+1,156,0.1,auc,B,any node of the job,8,0,0.0
+1,156,0.25,auc,B,failing node,31,0,0.0
+1,156,0.25,auc,B,any node of the job,31,0,0.0
+1,156,0.5,auc,B,failing node,43,0,0.0
+1,156,0.5,auc,B,any node of the job,43,0,0.0
+1,156,1.0,auc,B,failing node,105,0,0.0
+1,156,1.0,auc,B,any node of the job,105,0,0.0
+1,156,2.0,auc,B,failing node,376,0,0.00136986301369868
+1,156,2.0,auc,B,any node of the job,376,0,0.0011820330969266601
+1,156,5.0,auc,B,failing node,1133,0,0.008213551078744885
+1,156,5.0,auc,B,any node of the job,1133,0,0.12410090696328191
+1,156,0.1,ap,C,failing node,145,0,0.0
+1,156,0.1,ap,C,any node of the job,145,0,0.0
+1,156,0.25,ap,C,failing node,502,0,0.02837645100192654
+1,156,0.25,ap,C,any node of the job,502,0,0.34123855982766704
+1,156,0.5,ap,C,failing node,611,0,0.0376551876537935
+1,156,0.5,ap,C,any node of the job,611,0,0.4268025797921904
+1,156,1.0,ap,C,failing node,980,1,0.07389246215034528
+1,156,1.0,ap,C,any node of the job,980,1,0.6714447174671117
+1,156,2.0,ap,C,failing node,2234,1,0.2282399576800287
+1,156,2.0,ap,C,any node of the job,2234,1,0.9766356591710177
+1,156,5.0,ap,C,failing node,12066,1,0.8615322027533825
+1,156,5.0,ap,C,any node of the job,12066,1,1.0246178727832889
+1,157,0.1,auc,C,failing node,251,0,0.0
+1,157,0.1,auc,C,any node of the job,251,0,0.0
+1,157,0.25,auc,C,failing node,723,0,0.0
+1,157,0.25,auc,C,any node of the job,723,0,0.0
+1,157,0.5,auc,C,failing node,1174,0,0.0
+1,157,0.5,auc,C,any node of the job,1174,0,0.0
+1,157,1.0,auc,C,failing node,1946,0,0.0
+1,157,1.0,auc,C,any node of the job,1946,0,0.0
+1,157,2.0,auc,C,failing node,3250,1,0.006843688065046205
+1,157,2.0,auc,C,any node of the job,3250,1,0.30239617079648606
+1,157,5.0,auc,C,failing node,10153,0,0.09265037899702744
+1,157,5.0,auc,C,any node of the job,10153,1,0.9517490506329989
+1,157,0.1,ap,A,failing node,225,0,0.0
+1,157,0.1,ap,A,any node of the job,225,0,0.0
+1,157,0.25,ap,A,failing node,1195,0,0.0
+1,157,0.25,ap,A,any node of the job,1195,0,0.0
+1,157,0.5,ap,A,failing node,1624,0,0.0
+1,157,0.5,ap,A,any node of the job,1624,0,0.0
+1,157,1.0,ap,A,failing node,2837,0,0.0
+1,157,1.0,ap,A,any node of the job,2837,0,0.0
+1,157,2.0,ap,A,failing node,6265,0,0.027208689146410503
+1,157,2.0,ap,A,any node of the job,6265,1,0.4772021885381087
+1,157,5.0,ap,A,failing node,7867,0,0.06968369674092123
+1,157,5.0,ap,A,any node of the job,7867,1,0.5303514629105991
+1,158,0.1,auc,C,failing node,0,0,0.0
+1,158,0.1,auc,C,any node of the job,0,0,0.0
+1,158,0.25,auc,C,failing node,1,0,0.0
+1,158,0.25,auc,C,any node of the job,1,0,0.0
+1,158,0.5,auc,C,failing node,13,0,0.0
+1,158,0.5,auc,C,any node of the job,13,0,0.0
+1,158,1.0,auc,C,failing node,41,0,0.0
+1,158,1.0,auc,C,any node of the job,41,0,0.0
+1,158,2.0,auc,C,failing node,70,0,0.0
+1,158,2.0,auc,C,any node of the job,70,0,0.0
+1,158,5.0,auc,C,failing node,328,0,0.0
+1,158,5.0,auc,C,any node of the job,328,0,0.0
+1,158,0.1,ap,B,failing node,2,0,0.0
+1,158,0.1,ap,B,any node of the job,2,0,0.0
+1,158,0.25,ap,B,failing node,2,0,0.0
+1,158,0.25,ap,B,any node of the job,2,0,0.0
+1,158,0.5,ap,B,failing node,2,0,0.0
+1,158,0.5,ap,B,any node of the job,2,0,0.0
+1,158,1.0,ap,B,failing node,7,0,0.0
+1,158,1.0,ap,B,any node of the job,7,0,0.0
+1,158,2.0,ap,B,failing node,38,0,0.0
+1,158,2.0,ap,B,any node of the job,38,0,0.0
+1,158,5.0,ap,B,failing node,199,0,0.004107712516419726
+1,158,5.0,ap,B,any node of the job,199,0,0.0035460992907800915
+2,153,0.1,auc,B,failing node,1,0,0.0
+2,153,0.1,auc,B,any node of the job,1,0,0.0
+2,153,0.25,auc,B,failing node,1,0,0.0
+2,153,0.25,auc,B,any node of the job,1,0,0.0
+2,153,0.5,auc,B,failing node,2,0,0.0
+2,153,0.5,auc,B,any node of the job,2,0,0.0
+2,153,1.0,auc,B,failing node,12,0,0.0
+2,153,1.0,auc,B,any node of the job,12,0,0.0
+2,153,2.0,auc,B,failing node,40,0,0.0
+2,153,2.0,auc,B,any node of the job,40,0,0.0
+2,153,5.0,auc,B,failing node,420,0,0.0
+2,153,5.0,auc,B,any node of the job,420,0,0.0
+2,153,0.1,ap,B,failing node,1,0,0.0
+2,153,0.1,ap,B,any node of the job,1,0,0.0
+2,153,0.25,ap,B,failing node,1,0,0.0
+2,153,0.25,ap,B,any node of the job,1,0,0.0
+2,153,0.5,ap,B,failing node,2,0,0.0
+2,153,0.5,ap,B,any node of the job,2,0,0.0
+2,153,1.0,ap,B,failing node,12,0,0.0
+2,153,1.0,ap,B,any node of the job,12,0,0.0
+2,153,2.0,ap,B,failing node,40,0,0.0
+2,153,2.0,ap,B,any node of the job,40,0,0.0
+2,153,5.0,ap,B,failing node,420,0,0.0
+2,153,5.0,ap,B,any node of the job,420,0,0.0
+2,154,0.1,auc,A,failing node,0,0,0.0
+2,154,0.1,auc,A,any node of the job,0,0,0.0
+2,154,0.25,auc,A,failing node,0,0,0.0
+2,154,0.25,auc,A,any node of the job,0,0,0.0
+2,154,0.5,auc,A,failing node,852,0,0.0
+2,154,0.5,auc,A,any node of the job,852,0,0.0
+2,154,1.0,auc,A,failing node,852,0,0.0
+2,154,1.0,auc,A,any node of the job,852,0,0.0
+2,154,2.0,auc,A,failing node,12803,0,0.0
+2,154,2.0,auc,A,any node of the job,12803,0,0.0
+2,154,5.0,auc,A,failing node,32866,0,0.03765518765379372
+2,154,5.0,auc,A,any node of the job,32866,0,0.06412393483903223
+2,154,0.1,ap,A,failing node,0,0,0.0
+2,154,0.1,ap,A,any node of the job,0,0,0.0
+2,154,0.25,ap,A,failing node,0,0,0.0
+2,154,0.25,ap,A,any node of the job,0,0,0.0
+2,154,0.5,ap,A,failing node,852,0,0.0
+2,154,0.5,ap,A,any node of the job,852,0,0.0
+2,154,1.0,ap,A,failing node,852,0,0.0
+2,154,1.0,ap,A,any node of the job,852,0,0.0
+2,154,2.0,ap,A,failing node,12803,0,0.0
+2,154,2.0,ap,A,any node of the job,12803,0,0.0
+2,154,5.0,ap,A,failing node,32866,0,0.03765518765379372
+2,154,5.0,ap,A,any node of the job,32866,0,0.06412393483903223
+2,155,0.1,auc,C,failing node,0,0,0.0
+2,155,0.1,auc,C,any node of the job,0,0,0.0
+2,155,0.25,auc,C,failing node,0,0,0.0
+2,155,0.25,auc,C,any node of the job,0,0,0.0
+2,155,0.5,auc,C,failing node,0,0,0.0
+2,155,0.5,auc,C,any node of the job,0,0,0.0
+2,155,1.0,auc,C,failing node,8,0,0.0
+2,155,1.0,auc,C,any node of the job,8,0,0.0
+2,155,2.0,auc,C,failing node,38,0,0.0
+2,155,2.0,auc,C,any node of the job,38,0,0.0
+2,155,5.0,auc,C,failing node,294,0,0.00136986301369868
+2,155,5.0,auc,C,any node of the job,294,0,0.004728132387706863
+2,155,0.1,ap,B,failing node,23,0,0.0
+2,155,0.1,ap,B,any node of the job,23,0,0.0
+2,155,0.25,ap,B,failing node,38,0,0.0
+2,155,0.25,ap,B,any node of the job,38,0,0.0
+2,155,0.5,ap,B,failing node,67,0,0.00136986301369868
+2,155,0.5,ap,B,any node of the job,67,0,0.004728132387706863
+2,155,1.0,ap,B,failing node,176,0,0.005468203185542531
+2,155,1.0,ap,B,any node of the job,176,0,0.018778820429875887
+2,155,2.0,ap,B,failing node,493,0,0.012261427720726026
+2,155,2.0,ap,B,any node of the job,493,0,0.04175721900054141
+2,155,5.0,ap,B,failing node,1808,0,0.03368948598770627
+2,155,5.0,ap,B,any node of the job,1808,0,0.1117336471815521
+2,156,0.1,auc,B,failing node,13,0,0.0
+2,156,0.1,auc,B,any node of the job,13,0,0.0
+2,156,0.25,auc,B,failing node,38,0,0.0
+2,156,0.25,auc,B,any node of the job,38,0,0.0
+2,156,0.5,auc,B,failing node,75,0,0.0
+2,156,0.5,auc,B,any node of the job,75,0,0.0
+2,156,1.0,auc,B,failing node,126,0,0.0
+2,156,1.0,auc,B,any node of the job,126,0,0.0
+2,156,2.0,auc,B,failing node,324,0,0.00136986301369868
+2,156,2.0,auc,B,any node of the job,324,0,0.0011820330969266601
+2,156,5.0,auc,B,failing node,952,0,0.00273972602739736
+2,156,5.0,auc,B,any node of the job,952,0,0.11465721040189114
+2,156,0.1,ap,C,failing node,491,0,0.0
+2,156,0.1,ap,C,any node of the job,491,0,0.0
+2,156,0.25,ap,C,failing node,769,0,0.00954972392490383
+2,156,0.25,ap,C,any node of the job,769,0,0.12988619968730997
+2,156,0.5,ap,C,failing node,947,0,0.00954972392490383
+2,156,0.5,ap,C,any node of the job,947,0,0.12988619968730997
+2,156,1.0,ap,C,failing node,1535,0,0.02837645100192654
+2,156,1.0,ap,C,any node of the job,1535,0,0.34123855982766704
+2,156,2.0,ap,C,failing node,2775,0,0.10017210732065074
+2,156,2.0,ap,C,any node of the job,2775,1,0.7835604489024067
+2,156,5.0,ap,C,failing node,8014,1,0.5296423291226044
+2,156,5.0,ap,C,any node of the job,8014,1,1.002343307784603
+2,157,0.1,auc,C,failing node,145,0,0.0
+2,157,0.1,auc,C,any node of the job,145,0,0.0
+2,157,0.25,auc,C,failing node,415,0,0.0
+2,157,0.25,auc,C,any node of the job,415,0,0.0
+2,157,0.5,auc,C,failing node,639,0,0.0
+2,157,0.5,auc,C,any node of the job,639,0,0.0
+2,157,1.0,auc,C,failing node,1356,0,0.0
+2,157,1.0,auc,C,any node of the job,1356,0,0.0
+2,157,2.0,auc,C,failing node,3023,0,0.005473825051347525
+2,157,2.0,auc,C,any node of the job,3023,0,0.012998174111006344
+2,157,5.0,auc,C,failing node,9270,0,0.16173368363460994
+2,157,5.0,auc,C,any node of the job,9270,0,0.30676174924599464
+2,157,0.1,ap,A,failing node,710,0,0.0
+2,157,0.1,ap,A,any node of the job,710,0,0.0
+2,157,0.25,ap,A,failing node,1394,0,0.0
+2,157,0.25,ap,A,any node of the job,1394,0,0.0
+2,157,0.5,ap,A,failing node,2346,0,0.0
+2,157,0.5,ap,A,any node of the job,2346,0,0.0
+2,157,1.0,ap,A,failing node,2346,0,0.0
+2,157,1.0,ap,A,any node of the job,2346,0,0.0
+2,157,2.0,ap,A,failing node,7027,0,0.9362211768810647
+2,157,2.0,ap,A,any node of the job,7027,0,1.1146018103863475
+2,157,5.0,ap,A,failing node,17611,1,1.3469310280570848
+2,157,5.0,ap,A,any node of the job,17611,2,2.4979833142932475
+2,158,0.1,auc,C,failing node,0,0,0.0
+2,158,0.1,auc,C,any node of the job,0,0,0.0
+2,158,0.25,auc,C,failing node,1,0,0.0
+2,158,0.25,auc,C,any node of the job,1,0,0.0
+2,158,0.5,auc,C,failing node,10,0,0.0
+2,158,0.5,auc,C,any node of the job,10,0,0.0
+2,158,1.0,auc,C,failing node,38,0,0.0
+2,158,1.0,auc,C,any node of the job,38,0,0.0
+2,158,2.0,auc,C,failing node,85,0,0.0
+2,158,2.0,auc,C,any node of the job,85,0,0.0
+2,158,5.0,auc,C,failing node,315,0,0.0
+2,158,5.0,auc,C,any node of the job,315,0,0.0
+2,158,0.1,ap,B,failing node,2,0,0.0
+2,158,0.1,ap,B,any node of the job,2,0,0.0
+2,158,0.25,ap,B,failing node,4,0,0.0
+2,158,0.25,ap,B,any node of the job,4,0,0.0
+2,158,0.5,ap,B,failing node,5,0,0.0
+2,158,0.5,ap,B,any node of the job,5,0,0.0
+2,158,1.0,ap,B,failing node,9,0,0.0
+2,158,1.0,ap,B,any node of the job,9,0,0.0
+2,158,2.0,ap,B,failing node,32,0,0.0
+2,158,2.0,ap,B,any node of the job,32,0,0.0
+2,158,5.0,ap,B,failing node,193,0,0.0
+2,158,5.0,ap,B,any node of the job,193,0,0.0

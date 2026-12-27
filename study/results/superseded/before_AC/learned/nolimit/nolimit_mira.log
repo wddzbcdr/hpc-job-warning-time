@@ -1,0 +1,57 @@
+model  seed    period   auc    lo    hi  incidents
+ both     0 selection 0.494 0.449 0.541        166
+ both     0     later 0.483 0.442 0.525        209
+ both     1 selection 0.502 0.454 0.547        166
+ both     1     later 0.495 0.456 0.534        209
+ both     2 selection 0.507 0.456 0.553        166
+ both     2     later 0.494 0.452 0.535        209
+  job     0 selection 0.482 0.439 0.525        166
+  job     0     later 0.514 0.475 0.551        209
+  job     1 selection 0.488 0.441 0.532        166
+  job     1     later 0.505 0.467 0.542        209
+  job     2 selection 0.487 0.445 0.532        166
+  job     2     later 0.511 0.474 0.551        209
+                                choices  deployed  model  later  expected
+candidates       standard                                                
+models           jobs                18         0      0      0      0.00
+                 test 1              18         0      0      0      0.00
+                 tests 1 and 2       18         0      0      0      0.00
+models and rules jobs                18         9      0     36     16.54
+                 test 1              18         0      0      0      0.00
+                 tests 1 and 2       18         0      0      0      0.00
+                   hits  jobs  expected      p  notifications   alerts  checkpoints       saved  saved_low  saved_high        spent  later_hits  later_expected
+model both|0|0.25   1.0   1.0     0.083  0.080          189.0    556.0        192.0   55296.000   3686.761         inf   283753.404         0.0           2.004
+model both|0|0.5    1.0   1.0     0.167  0.154          378.0   1112.0        372.0   55296.000   3686.761         inf   497464.843         0.0           3.082
+model both|0|1      1.0   1.0     0.480  0.381          757.0   2709.0        770.0   55296.000   3686.761         inf   882803.416         3.0           4.953
+model both|1|2      3.0   3.0     4.233  0.794         1515.0   3400.0       1608.0  146206.720  45012.403         inf  1464757.271        11.0          10.027
+model job|1|0.5     1.0   1.0     1.946  0.857          355.0  16640.0        374.0  185640.960  43194.602         inf   525916.206         0.0           0.000
+model both|0|2      3.0   3.0     4.844  0.862         1515.0   6317.0       1572.0  157722.169  34215.450         inf  1546787.954         7.0           9.118
+largest share of later incidents that a model warns in time 0.0797 expected there 0.1007
+
+losses 599 control pairs 11980
+hazard rows 501 losses with one 411
+job 0 done
+job 1 done
+job 2 done
+both 0 done
+both 1 done
+both 2 done
+model  seed    period   who  who_lo  who_hi  n_who  when  when_lo  when_hi  n_when   age  age_lo  age_hi  excess
+  job     0 selection 0.496   0.450   0.541    167 0.442    0.368    0.521      78 0.487   0.447   0.528  -0.045
+  job     0     later 0.500   0.465   0.535    214 0.411    0.335    0.487      84 0.430   0.389   0.472  -0.019
+  job     1 selection 0.495   0.453   0.539    167 0.451    0.378    0.527      78 0.467   0.427   0.508  -0.016
+  job     1     later 0.504   0.466   0.541    214 0.404    0.329    0.489      84 0.412   0.370   0.453  -0.008
+  job     2 selection 0.490   0.448   0.531    167 0.441    0.359    0.521      78 0.482   0.438   0.528  -0.041
+  job     2     later 0.517   0.482   0.554    214 0.404    0.333    0.482      84 0.454   0.410   0.500  -0.050
+ both     0 selection 0.495   0.451   0.538    167 0.433    0.356    0.515      78 0.502   0.469   0.537  -0.070
+ both     0     later 0.471   0.431   0.512    214 0.450    0.366    0.528      84 0.489   0.465   0.515  -0.039
+ both     1 selection 0.498   0.454   0.542    167 0.516    0.438    0.595      78 0.495   0.461   0.530   0.021
+ both     1     later 0.477   0.435   0.518    214 0.460    0.390    0.529      84 0.503   0.475   0.534  -0.043
+ both     2 selection 0.507   0.462   0.551    167 0.506    0.432    0.578      78 0.508   0.477   0.538  -0.002
+ both     2     later 0.488   0.446   0.530    214 0.415    0.340    0.493      84 0.508   0.476   0.541  -0.093
+                   who   when    age  excess
+period    model                             
+later     both   0.479  0.441  0.500  -0.058
+          job    0.507  0.406  0.432  -0.026
+selection both   0.500  0.485  0.502  -0.017
+          job    0.493  0.445  0.479  -0.034

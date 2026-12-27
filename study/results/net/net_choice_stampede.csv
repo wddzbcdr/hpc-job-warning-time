@@ -1,0 +1,55 @@
+system,seed,budget,gate,candidates,pass_test1,pass_gate2,pick
+stampede,0,0.1,gamma limit,3,0,0,none
+stampede,0,0.1,weeks,3,0,0,none
+stampede,0,0.1,blocks of four weeks,3,0,0,none
+stampede,0,0.25,gamma limit,3,0,0,none
+stampede,0,0.25,weeks,3,0,0,none
+stampede,0,0.25,blocks of four weeks,3,0,0,none
+stampede,0,0.5,gamma limit,3,0,0,none
+stampede,0,0.5,weeks,3,0,0,none
+stampede,0,0.5,blocks of four weeks,3,0,0,none
+stampede,0,1.0,gamma limit,3,0,0,none
+stampede,0,1.0,weeks,3,0,0,none
+stampede,0,1.0,blocks of four weeks,3,0,0,none
+stampede,0,2.0,gamma limit,3,0,0,none
+stampede,0,2.0,weeks,3,0,0,none
+stampede,0,2.0,blocks of four weeks,3,0,0,none
+stampede,0,5.0,gamma limit,3,0,0,none
+stampede,0,5.0,weeks,3,0,0,none
+stampede,0,5.0,blocks of four weeks,3,0,0,none
+stampede,1,0.1,gamma limit,3,0,0,none
+stampede,1,0.1,weeks,3,0,0,none
+stampede,1,0.1,blocks of four weeks,3,0,0,none
+stampede,1,0.25,gamma limit,3,0,0,none
+stampede,1,0.25,weeks,3,0,0,none
+stampede,1,0.25,blocks of four weeks,3,0,0,none
+stampede,1,0.5,gamma limit,3,0,0,none
+stampede,1,0.5,weeks,3,0,0,none
+stampede,1,0.5,blocks of four weeks,3,0,0,none
+stampede,1,1.0,gamma limit,3,1,0,none
+stampede,1,1.0,weeks,3,1,0,none
+stampede,1,1.0,blocks of four weeks,3,1,0,none
+stampede,1,2.0,gamma limit,3,1,0,none
+stampede,1,2.0,weeks,3,1,0,none
+stampede,1,2.0,blocks of four weeks,3,1,0,none
+stampede,1,5.0,gamma limit,3,1,0,none
+stampede,1,5.0,weeks,3,1,0,none
+stampede,1,5.0,blocks of four weeks,3,1,0,none
+stampede,2,0.1,gamma limit,3,0,0,none
+stampede,2,0.1,weeks,3,0,0,none
+stampede,2,0.1,blocks of four weeks,3,0,0,none
+stampede,2,0.25,gamma limit,3,1,0,none
+stampede,2,0.25,weeks,3,1,0,none
+stampede,2,0.25,blocks of four weeks,3,1,0,none
+stampede,2,0.5,gamma limit,3,0,0,none
+stampede,2,0.5,weeks,3,0,0,none
+stampede,2,0.5,blocks of four weeks,3,0,0,none
+stampede,2,1.0,gamma limit,3,0,0,none
+stampede,2,1.0,weeks,3,0,0,none
+stampede,2,1.0,blocks of four weeks,3,0,0,none
+stampede,2,2.0,gamma limit,3,1,0,none
+stampede,2,2.0,weeks,3,1,0,none
+stampede,2,2.0,blocks of four weeks,3,1,0,none
+stampede,2,5.0,gamma limit,3,1,0,none
+stampede,2,5.0,weeks,3,1,0,none
+stampede,2,5.0,blocks of four weeks,3,1,0,none

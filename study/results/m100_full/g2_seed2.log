@@ -1,0 +1,18 @@
+label events 22664 with a job 30 min before 7859
+seed2
+                  cell set  targets  groups   auc    lo    hi  top1
+ loss, job on the node   A      107      81 0.556 0.481 0.635 0.049
+ loss, job on the node   B      107      81 0.591 0.534 0.648 0.012
+ loss, job on the node   C      107      81 0.618 0.560 0.681 0.037
+      loss, node empty   A       84      49 0.560 0.485 0.646 0.020
+      loss, node empty   B       84      49 0.708 0.651 0.764 0.020
+      loss, node empty   C       84      49 0.731 0.677 0.786 0.020
+   loss, NODE_FAIL job   A       90      68 0.570 0.486 0.646 0.074
+   loss, NODE_FAIL job   B       90      68 0.595 0.535 0.659 0.000
+   loss, NODE_FAIL job   C       90      68 0.624 0.550 0.694 0.044
+label, job on the node   A     3000     585 0.558 0.534 0.582 0.021
+label, job on the node   B     3000     585 0.572 0.549 0.594 0.019
+label, job on the node   C     3000     585 0.575 0.553 0.598 0.027
+     label, node empty   A      858      81 0.636 0.576 0.693 0.012
+     label, node empty   B      858      81 0.673 0.624 0.724 0.037
+     label, node empty   C      858      81 0.784 0.745 0.818 0.062

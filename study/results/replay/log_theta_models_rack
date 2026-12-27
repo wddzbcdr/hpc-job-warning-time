@@ -1,0 +1,16 @@
+theta_models mean busy units 1015 of 1152 interval 16.0 4
+candidate sets 18 12
+differs 0|0.1 job engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 186.0, 'spent': 17599.6, 'saved': 184.3, 'sq': 33973.9} toolkit {'hits': 0.0, 'lam': 0.0, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 8646.9, 'saved': 0.0}
+differs 0|0.1 hw engine {'hits': 1.0, 'jobs': 1.0, 'events': 0.0, 'checkpoints': 129.0, 'spent': 20399.1, 'saved': 5529.6, 'sq': 30576476.2} toolkit {'hits': 1.0, 'lam': 0.2, 'p': 0.2, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 14402.6, 'saved': 5529.6}
+differs 0|0.1 both engine {'hits': 2.0, 'jobs': 2.0, 'events': 0.0, 'checkpoints': 111.0, 'spent': 29197.9, 'saved': 10022.1, 'sq': 50759172.2} toolkit {'hits': 2.0, 'lam': 0.7, 'p': 0.2, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 23194.2, 'saved': 10022.1}
+differs 0|0.25 job engine {'hits': 0.0, 'jobs': 0.0, 'events': 0.0, 'checkpoints': 384.0, 'spent': 63566.4, 'saved': 13584.7, 'sq': 92584137.5} toolkit {'hits': 0.0, 'lam': 0.9, 'p': 1.0, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 46544.1, 'saved': 13400.4}
+differs 0|0.25 hw engine {'hits': 1.0, 'jobs': 1.0, 'events': 0.0, 'checkpoints': 306.0, 'spent': 56237.6, 'saved': 5529.6, 'sq': 30576476.2} toolkit {'hits': 1.0, 'lam': 0.2, 'p': 0.2, 'ev': 0.0, 'lam_ev': 0.0, 'spent': 41466.0, 'saved': 5529.6}
+candidates 54 that differ from the toolkit 54 517
+               choices  per_choice  worst  any_choice
+standard                                             
+jobs                18      0.0011  0.012       0.019
+test 1              18      0.0000  0.000       0.000
+tests 1 and 2       18      0.0000  0.000       0.000
+ratio of random hits to the Poisson mean 1.072 | test 1 the same with both p-values 54 of 54
+
+done 518

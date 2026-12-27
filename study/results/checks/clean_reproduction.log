@@ -1,0 +1,151 @@
+clean copy of the frozen version, 2026-12-27 06:02 Pacific time, 4 processes
+entries visible in work: 0
+entries visible in pkg: 0
+entries visible in alcf: 0
+entries visible in paper: 0
+entries visible in tables: 0
+entries visible in ae: 0
+entries visible in project-files: 0
+3076 files in the manifest; changed: none; missing: none; new: none
+1. tests of the library
+toolkit_tests                exit code 0, 27 s
+43 passed in 26.32s
+2. choices of all standards on the five systems, main endpoint and wider lists of lost jobs
+final                        exit code 0, 107 s
+3. second programs, written from the text of the paper
+second_program               exit code 0, 69 s
+mira: 1576 numbers equal, 0 different
+theta: 1363 numbers equal, 0 different
+intrepid: 415 numbers equal, 0 different
+stampede: 564 numbers equal, 0 different
+m100: 3414 numbers equal, 0 different
+m100_lost_node: 3414 numbers equal, 0 different
+m100_any_node: 3432 numbers equal, 0 different
+second_events                exit code 0, 8 s
+second_leads_costs           exit code 0, 33 s
+second_stampede_delay        exit code 0, 16 s
+bounds                       exit code 0, 5 s
+bound on the saving: 20000 cases, smallest distance to the bound 4.09e-14
+tail of test 1: 20000 cases, 312598 tails, above the Poisson value 0
+one hit: the exact value is at most 2.6% above the Poisson value
+4. checkpoint intervals, policies, months of records
+intervals                    exit code 0, 38 s
+policies_0.1_partner         exit code 0, 8 s
+policies_0.1_shared          exit code 0, 9 s
+policies_0.1_local           exit code 0, 9 s
+policies_0.3_partner         exit code 0, 8 s
+policies_0.3_shared          exit code 0, 10 s
+policies_0.3_local           exit code 0, 9 s
+policies_1_partner           exit code 0, 9 s
+policies_1_shared            exit code 0, 8 s
+policies_1_local             exit code 0, 9 s
+breakeven                    exit code 0, 39 s
+months                       exit code 0, 94 s
+months_no_schedule           exit code 0, 85 s
+second_months                exit code 0, 46 s
+intervals_all                exit code 0, 37 s
+small_numbers                exit code 0, 1 s
+5. later savings with resampled weeks, distinct incidents, warnings moved in time, outages
+net_m100                     exit code 0, 55 s
+net_mira                     exit code 0, 8 s
+net_theta                    exit code 0, 7 s
+net_intrepid                 exit code 0, 3 s
+net_stampede                 exit code 0, 6 s
+distinct                     exit code 0, 5 s
+by_budget                    exit code 0, 1 s
+shift_m100                   exit code 0, 80 s
+second_shift                 exit code 0, 78 s
+   side by side: warnings moved in time (15 minutes); second programs for the positive control (15 minutes) and for rules on random units
+second_control               exit code 0, 2 s
+second_replays               exit code 0, 56 s
+time_shift                   exit code 0, 1457 s
+outages                      exit code 0, 10 s
+before_outages               exit code 0, 1 s
+total_change                 exit code 0, 10 s
+point_estimates              exit code 0, 14 s
+saving_jobs                  exit code 0, 4 s
+history_rank                 exit code 0, 10 s
+second_history               exit code 0, 7 s
+6. positive control on Marconi100
+7. other settings, wrong loss times, losses dated with weaker evidence
+robust_settings              exit code 0, 203 s
+second_variants              exit code 0, 168 s
+27 settings, 98 runs: 114329 numbers equal, 0 different, 0 runs without a result
+robust_shift                 exit code 0, 91 s
+second_clock_error           exit code 0, 15 s
+1404 choices, 1404 equal in the rule, the incidents warned later, the number expected by chance, the savings and the cost
+robust_summary               exit code 0, 3 s
+loss_dates                   exit code 0, 60 s
+event_window                 exit code 0, 17 s
+plan_hashes                  exit code 0, 1 s
+8. tables, figures and numbers of the paper
+tables                       exit code 0, 1 s
+figures                      exit code 0, 6 s
+numbers                      exit code 0, 7 s
+numbers in the text: 2567; covered: 2567; open: 0
+9. comparison with the stored results
+folder            same  different  no stored
+anyunit              3          0          0
+audit                5          0          0
+checks              13          0          0
+control              3          0          0
+final4              47          0          0
+net                 15          0          0
+netop                4          0          0
+policies            12          0          0
+robust             257          0          0
+selection            2          0          0
+shift              254          0          0
+timeshift            8          0          0
+all                623          0          0
+folder            same  different  no stored
+budgets.tex          1          0          0
+choice.tex           1          0          0
+control.tex          1          0          0
+nolimit.tex          1          0          0
+policies.tex         1          0          0
+replays.tex          1          0          0
+robust.tex           1          0          0
+schemes.tex          1          0          0
+all                  8          0          0
+finished 07:02, 60 minutes
+
+last steps once more, with the final files
+final files, 2026-12-27 07:04 Pacific time
+files visible in /tmp/work: 0, in the project folder: 0
+saving_jobs                  exit code 0, 5 s
+bounds                       exit code 0, 5 s
+toolkit_tests                exit code 0, 23 s
+plan_hashes                  exit code 0, 0 s
+tables                       exit code 0, 2 s
+figures                      exit code 0, 5 s
+numbers                      exit code 0, 7 s
+43 passed in 21.66s
+claims that hold: 523; statements found: 433; not matched: 0
+numbers in the text: 2612; covered: 2612; open: 0
+results
+folder            same  different  no stored
+anyunit              3          0          0
+audit                5          0          0
+checks              13          0          0
+control              3          0          0
+final4              47          0          0
+net                 15          0          0
+netop                4          0          0
+policies            12          0          0
+robust             257          0          0
+selection            2          0          0
+shift              254          0          0
+timeshift            8          0          0
+all                623          0          0
+tables
+folder            same  different  no stored
+budgets.tex          1          0          0
+choice.tex           1          0          0
+control.tex          1          0          0
+nolimit.tex          1          0          0
+policies.tex         1          0          0
+replays.tex          1          0          0
+robust.tex           1          0          0
+schemes.tex          1          0          0
+all                  8          0          0

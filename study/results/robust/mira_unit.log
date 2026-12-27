@@ -1,0 +1,65 @@
+mira: jobs 865, incidents 760, first part 459, last part 301
+share of events that hit a job 0.021, recall ratio needed 45.52, break-even precision 0.0340 without and 0.0717 with a checkpoint every 8 hours
+system  budget  candidates      standard          pick  hits  later  expected  saved     spent  checkpoints  alerts  notifications   days
+  mira    0.10         137        events  00061010 c=1     0      0      0.00    0.0      0.00            0       2              1 1010.4
+  mira    0.10         137          jobs 00010010 c=30     1      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    0.10         137        test 1          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    0.10         137 tests 1 and 2          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    0.25         149        events  00061010 c=1     0      0      0.00    0.0      0.00            0       2              1 1010.4
+  mira    0.25         149          jobs 00080013 c=30     3      0      0.01    0.0 102697.82          161     313            107 1010.4
+  mira    0.25         149        test 1 00080013 c=30     3      0      0.01    0.0 102697.82          161     313            107 1010.4
+  mira    0.25         149 tests 1 and 2          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    0.50         152        events  00061010 c=1     0      0      0.00    0.0      0.00            0       2              1 1010.4
+  mira    0.50         152          jobs 00080013 c=30     3      0      0.01    0.0 102697.82          161     313            107 1010.4
+  mira    0.50         152        test 1 00080013 c=30     3      0      0.01    0.0 102697.82          161     313            107 1010.4
+  mira    0.50         152 tests 1 and 2          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    1.00         153        events  00061010 c=1     0      0      0.00    0.0      0.00            0       2              1 1010.4
+  mira    1.00         153          jobs 00080013 c=30     3      0      0.01    0.0 102697.82          161     313            107 1010.4
+  mira    1.00         153        test 1 00080013 c=30     3      0      0.01    0.0 102697.82          161     313            107 1010.4
+  mira    1.00         153 tests 1 and 2          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    2.00         163        events  00061010 c=1     0      0      0.00    0.0      0.00            0       2              1 1010.4
+  mira    2.00         163          jobs 00080013 c=30     3      0      0.01    0.0 102697.82          161     313            107 1010.4
+  mira    2.00         163        test 1 00080013 c=30     3      0      0.01    0.0 102697.82          161     313            107 1010.4
+  mira    2.00         163 tests 1 and 2          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+  mira    5.00         165        events  00061010 c=1     0      0      0.00    0.0      0.00            0       2              1 1010.4
+  mira    5.00         165          jobs 00080013 c=30     3      0      0.01    0.0 102697.82          161     313            107 1010.4
+  mira    5.00         165        test 1 00080013 c=30     3      0      0.01    0.0 102697.82          161     313            107 1010.4
+  mira    5.00         165 tests 1 and 2          none     0      0      0.00    0.0      0.00            0       0              0 1010.4
+last part: checkpoints every 8 hours cost 0.473% of the node-hours used, failures still destroy 0.878%
+verdict
+not proven      145
+not worth it     20
+               hits  jobs  expected       p  notifications       saved  saved_low   saved_high         spent  gate1  gate2       verdict
+name                                                                                                                                    
+00080013 c=30     3     3    0.0078  0.0000            170  17362.0140  1591.3029  142417.2581  4.382465e+04   True  False    not proven
+00080013 c=10     3     3    0.0091  0.0000            340  16707.9811  1696.7372  141144.1946  1.936632e+05   True  False  not worth it
+00010010 c=10     1     1    0.0020  0.0020             36   1598.8933    82.0125  122992.5611  1.082072e+04  False  False    not proven
+00010010 c=3      1     1    0.0020  0.0020             41   1598.8933    82.0125  122992.5611  1.152123e+04  False  False    not proven
+00010010 c=1      1     1    0.0026  0.0026             82   1598.8933    82.0125  122992.5611  3.647151e+04  False  False    not proven
+00010010 c=30     1     1    0.0033  0.0032             28    718.5511    36.8569  122170.8961  3.123883e+03  False  False    not proven
+0008003B c=1      1     1    0.0098  0.0097           1644    568.2311    29.1464  122034.3397  2.205064e+06  False  False  not worth it
+00040108 c=10     2     2    0.1822  0.0147           1730   4406.1117   777.1254  125615.9872  1.510884e+06  False  False  not worth it
+00040108 c=3      2     2    0.1924  0.0163           2146   4255.2897   524.0432  125536.7004  1.954856e+06  False  False  not worth it
+00040108 c=30     1     1    0.0298  0.0294           1519   3176.2014   162.9178  124560.0067  1.290302e+06  False  False  not worth it
+00040127 c=1      1     1    0.1131  0.1069            612   3432.6578   176.0723  124826.5675  9.418251e+04  False  False    not proven
+only one test passed: name                 00080013 c=10  00080013 c=30
+hits                             3              3
+jobs                             3              3
+expected                   0.00911       0.007806
+p                              0.0            0.0
+notifications                  340            170
+saved                 16707.981111   17362.014028
+saved_low              1696.737208    1591.302921
+saved_high           141144.194599  142417.258086
+spent                193663.249067   43824.651378
+gate1                         True           True
+gate2                        False          False
+verdict               not worth it     not proven
+later_later                    0.0            0.0
+later_expected            0.175443       0.013002
+later_saved                    0.0            0.0
+later_spent          387729.908622  102697.824711
+later_checkpoints            298.0          161.0
+later_alerts                 650.0          313.0
+later_notifications          227.0          107.0
+later_days                  1010.4         1010.4

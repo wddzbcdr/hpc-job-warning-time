@@ -1,0 +1,11 @@
+jobs in file 395914 users 608 states {3: 309037, 4: 53980, 5: 21349, 6: 7089, 11: 4414, 7: 44, 1024: 1} time 2021-01-05 00:24:57 2021-10-01 15:12:11
+kept 337402 node list length equals nodes_alloc 1.0
+nodes 712 rows 348979 matched rows 314968 days 256 failed share 0.067
+user observed node-days with >=1, 2, 3 users {1: np.int64(23), 2: np.int64(2), 3: np.int64(0)} of 31598
+placebo mean {1: 14.35, 2: 1.05, 3: 0.0} max {1: 20, 2: 4, 3: 0}
+flagged: nodes 2 days 2 failed 21.0 expected 1.2
+       node    day   n     O    E  users   pv
+26092   310  18814  30  16.0  0.8      2  0.0
+6023     57  18743   8   5.0  0.4      2  0.0
+failed jobs on flagged node-days 21 NODE_FAIL 0 users 4 median run s 941.0
+NODE_FAIL jobs in the log 43

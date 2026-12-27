@@ -1,0 +1,4 @@
+standard,choices,per_choice,worst,any_choice
+jobs,18,0.004,0.027,0.072
+test 1,18,0.00022222222222222223,0.002,0.004
+tests 1 and 2,18,0.0,0.0,0.0

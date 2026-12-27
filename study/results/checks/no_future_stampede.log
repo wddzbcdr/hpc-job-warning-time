@@ -1,0 +1,7 @@
+2016-12 rows 3725665 kept 1232658 22 MB 21 s
+2016-12 rows 3725665 kept 1232658 23 MB 19 s
+stampede samples of 2016-12 rows before the cut 689516 values 12 identical True | values that differ after it 12
+stampede inputs of 2016-09 rows up to the cut 337013 inputs 23 identical True | inputs that differ after it 9
+stampede inputs of 2017-03 rows up to the cut 568496 inputs 23 identical True | inputs that differ after it 9
+stampede inputs of 2017-10 rows up to the cut 58633 inputs 23 identical True | inputs that differ after it 9
+passed

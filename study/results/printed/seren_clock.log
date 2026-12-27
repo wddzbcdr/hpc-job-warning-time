@@ -1,0 +1,75 @@
+# a3_seren_clock.py, SHA-256 of the script 3156847d63a207d9, exit code 0
+gaps longer than 5 min: 569 servers with one 248
+NODE_FAIL jobs in the telemetry period 68 incidents 24 nodes per job {1: 57, 8: 6, 4: 2, 48: 1, 32: 1, 2: 1}
+     i  inc  silent   lag  lagmax    back  nodes   glob                   e     dur       typ
+0    0    0       1   5.8     5.8   195.0      1  False 2023-07-01 04:27:31     7.4      Eval
+1    1    0       1   5.8     5.8   195.0      1  False 2023-07-01 04:27:31     7.4      Eval
+2    2    0       1   5.8     5.8   195.0      1  False 2023-07-01 04:27:31     7.4      Eval
+3    3    0       1   5.8     5.8   195.0      1  False 2023-07-01 04:27:31     7.4      Eval
+4    4    0       1   5.8     5.8   195.0      1  False 2023-07-01 04:27:31     7.3      Eval
+5    5    0       1   5.8     5.8   195.0      1  False 2023-07-01 04:27:31     7.1      Eval
+6    6    0       1   5.8     5.8   195.0      1  False 2023-07-01 04:27:31     7.3      Eval
+7    7    1       1   6.5     6.5  2116.5      1  False 2023-07-04 20:59:44  6392.0       CPU
+8    8    1       1   6.5     6.5  2116.5      1  False 2023-07-04 20:59:44  1877.7       CPU
+9    9    1       1   6.5     6.5  2116.5      1  False 2023-07-04 20:59:44  1568.7       CPU
+10  10    1       1   6.5     6.5  2116.5      1  False 2023-07-04 20:59:44  1556.6       CPU
+11  11    1       1   6.5     6.5  2116.5      1  False 2023-07-04 20:59:44  1494.9       CPU
+12  12    1       1   6.5     6.5  2116.5      1  False 2023-07-04 20:59:44  1485.7       CPU
+13  13    1       1   6.5     6.5  2116.5      1  False 2023-07-04 20:59:44  1481.9       CPU
+14  14    1       1   6.5     6.5  2116.5      1  False 2023-07-04 20:59:44   438.2       CPU
+15  15    2       4   1.0     4.4     3.0      1   True 2023-07-11 23:48:42   575.6      Eval
+16  16    3       1   9.7     9.7  1290.6     48  False 2023-07-16 09:41:27  4228.0  Pretrain
+17  17    4       0   NaN     NaN     NaN      1  False 2023-07-19 13:08:31  8623.9      Eval
+18  18    4       0   NaN     NaN     NaN      1  False 2023-07-19 13:08:31   380.3       CPU
+19  19    4       0   NaN     NaN     NaN      1  False 2023-07-19 13:08:31    39.3       CPU
+20  20    4       0   NaN     NaN     NaN      1  False 2023-07-19 13:08:31    23.0      Eval
+21  21    5       1   7.0     7.0   146.0      4  False 2023-07-23 10:44:01  2493.4     Other
+22  22    6       0   NaN     NaN     NaN     32  False 2023-07-23 19:19:11   101.0  Pretrain
+23  23    7       0   NaN     NaN     NaN      1  False 2023-08-02 03:56:17     0.1      Eval
+24  24    7       0   NaN     NaN     NaN      1  False 2023-08-02 03:56:20     1.5      Eval
+25  25    7       0   NaN     NaN     NaN      1  False 2023-08-02 03:56:34     0.3      Eval
+26  26    8       0   NaN     NaN     NaN      1  False 2023-08-02 07:45:12    42.4      Eval
+27  27    9       0   NaN     NaN     NaN      1  False 2023-08-05 10:03:52     0.4      Eval
+28  28    9       0   NaN     NaN     NaN      1  False 2023-08-05 10:04:07     0.2      Eval
+29  29    9       0   NaN     NaN     NaN      1  False 2023-08-05 10:04:36     0.5      Eval
+30  30    9       0   NaN     NaN     NaN      1  False 2023-08-05 10:05:54     1.3      Eval
+31  31   10       1   7.1     7.1  1838.9      8  False 2023-08-10 00:41:38    12.5      MLLM
+32  32   11       1   3.5     3.5     2.0      1  False 2023-08-11 11:51:58     8.2     Other
+33  33   12       0   NaN     NaN     NaN      1  False 2023-08-11 12:25:18    12.6     Other
+34  34   13       0   NaN     NaN     NaN      2  False 2023-08-11 17:46:29   199.9       SFT
+35  35   14       0   NaN     NaN     NaN      8  False 2023-08-12 07:01:33     5.8       SFT
+36  36   14       0   NaN     NaN     NaN      8  False 2023-08-12 07:10:53     9.0       SFT
+37  37   15       1  26.8    26.8   153.2      4  False 2023-08-12 15:21:45    12.0     Other
+38  38   16       0   NaN     NaN     NaN      8  False 2023-08-12 16:40:05     9.2       SFT
+39  39   17       0   NaN     NaN     NaN      8  False 2023-08-13 04:06:48   140.7       SFT
+40  40   18       0   NaN     NaN     NaN      8  False 2023-08-13 08:31:12    10.3       SFT
+41  41   19       0   NaN     NaN     NaN      1  False 2023-08-16 08:11:24     2.0      Eval
+42  42   19       0   NaN     NaN     NaN      1  False 2023-08-16 08:13:32     5.1      Eval
+43  43   19       0   NaN     NaN     NaN      1  False 2023-08-16 08:13:45     5.3      Eval
+44  44   19       0   NaN     NaN     NaN      1  False 2023-08-16 08:13:46     5.3      Eval
+45  45   19       0   NaN     NaN     NaN      1  False 2023-08-16 08:13:49     5.4      Eval
+46  46   20       0   NaN     NaN     NaN      1  False 2023-08-16 12:11:28   495.8      Eval
+47  47   20       0   NaN     NaN     NaN      1  False 2023-08-16 12:11:30   495.8      Eval
+48  48   20       0   NaN     NaN     NaN      1  False 2023-08-16 12:23:39     0.1      Eval
+49  49   20       0   NaN     NaN     NaN      1  False 2023-08-16 12:23:51     0.2      Eval
+50  50   21       0   NaN     NaN     NaN      1  False 2023-08-16 13:21:24   153.9      Eval
+51  51   21       0   NaN     NaN     NaN      1  False 2023-08-16 13:21:24    57.6      Eval
+52  52   21       0   NaN     NaN     NaN      1  False 2023-08-16 13:43:10   587.5      Eval
+53  53   21       0   NaN     NaN     NaN      1  False 2023-08-16 13:43:11   587.5      Eval
+54  54   21       0   NaN     NaN     NaN      1  False 2023-08-16 13:43:11   587.5      Eval
+55  55   21       0   NaN     NaN     NaN      1  False 2023-08-16 13:43:11   587.5      Eval
+56  56   21       0   NaN     NaN     NaN      1  False 2023-08-16 13:43:11   587.5      Eval
+57  57   21       0   NaN     NaN     NaN      1  False 2023-08-16 13:43:39     0.0      Eval
+58  58   21       0   NaN     NaN     NaN      1  False 2023-08-16 13:43:54   588.2      Eval
+59  59   21       0   NaN     NaN     NaN      1  False 2023-08-16 13:44:03     0.2      Eval
+60  60   21       0   NaN     NaN     NaN      1  False 2023-08-16 13:44:03     0.1      Eval
+61  61   21       0   NaN     NaN     NaN      1  False 2023-08-16 13:44:04     0.2      Eval
+62  62   21       0   NaN     NaN     NaN      1  False 2023-08-16 13:47:15   591.6      Eval
+63  63   22       0   NaN     NaN     NaN      1  False 2023-08-16 14:44:14    60.2      Eval
+64  64   22       0   NaN     NaN     NaN      1  False 2023-08-16 14:44:15    60.6      Eval
+65  65   23       0   NaN     NaN     NaN      1  False 2023-08-16 19:02:27   318.2      Eval
+66  66   23       0   NaN     NaN     NaN      1  False 2023-08-16 19:02:27   255.9      Eval
+67  67   23       0   NaN     NaN     NaN      1  False 2023-08-16 19:02:29   256.4      Eval
+incidents used 23 dropped as global 1 | with a silent server 0.304 7
+S->E minutes per incident, quantiles 10/25/50/75/90 [4.85, 6.12, 7.02, 8.42, 16.52] per job [5.77, 5.77, 6.48, 6.48, 7.39]
+placebo, incidents with a silent server [  5 293] 0.017

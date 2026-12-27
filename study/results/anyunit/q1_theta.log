@@ -1,0 +1,59 @@
+system   run group  candidates test1 both  pass2  net_positive  free_pass2
+ theta rules   0.1         107  none none      0             1           0
+ theta rules  0.25         125  none none      0             1           0
+ theta rules   0.5         132  none none      0             1           0
+ theta rules     1         133  none none      0             1           0
+ theta rules     2         138  none none      0             1           0
+ theta rules     5         142  none none      0             1           0
+                               hits  expected      p  notifications     saved  saved_low     spent  free_saved  free_low       net
+name                                                                                                                              
+CORRECTABLE_MEMORY 18952 c=1      1     0.990  0.629              2  5922.042    303.761  1909.137    5922.042   303.761  4012.904
+ADDRESS_TRANSLATION 19738 c=1     0     0.000  1.000              3     0.000      0.000     0.000       0.000     0.000     0.000
+ADDRESS_TRANSLATION 19986 c=1     0     0.000  1.000              1     0.000      0.000     0.000       0.000     0.000     0.000
+ADDRESS_TRANSLATION 19730 c=3     0     0.000  1.000              2     0.000      0.000     0.000       0.000     0.000     0.000
+MCE 64776 c=3                     0     0.000  1.000             35     0.000      0.000     0.000       0.000     0.000     0.000
+MCE 64776 c=10                    0     0.000  1.000             13     0.000      0.000     0.000       0.000     0.000     0.000
+MCE 64773 c=1                     0     0.015  1.000            176     0.000      0.000     0.000       0.000     0.000     0.000
+MCE 64773 c=30                    0     0.007  1.000            176     0.000      0.000     0.000       0.000     0.000     0.000
+MCE 64773 c=3                     0     0.015  1.000            176     0.000      0.000     0.000       0.000     0.000     0.000
+MCE 64773 c=10                    0     0.009  1.000            176     0.000      0.000     0.000       0.000     0.000     0.000
+CRITICAL 26126 c=1                0     0.000  1.000              1     0.000      0.000     0.000       0.000     0.000     0.000
+CORRECTABLE_MEMORY 20484 c=30     0     0.000  1.000              3     0.000      0.000     0.000       0.000     0.000     0.000
+system    run     group  candidates test1 both  pass2  net_positive  free_pass2
+ theta models  (0, 0.1)         110  none none      0             1           0
+ theta models (0, 0.25)         128  none none      0             1           0
+ theta models  (0, 0.5)         135  none none      0             2           0
+ theta models    (0, 1)         136  none none      0             2           0
+ theta models    (0, 2)         141  none none      0             2           0
+ theta models    (0, 5)         145  none none      0             2           0
+ theta models  (1, 0.1)         110  none none      0             1           0
+ theta models (1, 0.25)         128  none none      0             1           0
+ theta models  (1, 0.5)         135  none none      0             2           0
+ theta models    (1, 1)         136  none none      0             2           0
+ theta models    (1, 2)         141  none none      0             2           0
+ theta models    (1, 5)         145  none none      0             2           0
+ theta models  (2, 0.1)         110  none none      0             1           0
+ theta models (2, 0.25)         128  none none      0             1           0
+ theta models  (2, 0.5)         135  none none      0             2           0
+ theta models    (2, 1)         136  none none      0             2           0
+ theta models    (2, 2)         141  none none      0             2           0
+ theta models    (2, 5)         145  none none      0             2           0
+                  hits  expected      p  notifications      saved  saved_low      spent  free_saved   free_low        net
+name                                                                                                                     
+model both|0|0.1     2     0.699  0.156             72  18214.116   2668.106  23194.243   42790.116   3838.225  -4980.128
+model hw|2|0.1       0     0.000  1.000             72      0.000      0.000   6674.599       0.000      0.000  -6674.599
+model job|0|0.1      0     0.000  1.000             70      0.000      0.000   8646.865   12728.320    652.877  -8646.865
+model hw|0|0.1       1     0.233  0.208             71   5529.600    283.631  14402.618    5529.600    283.631  -8873.018
+model job|2|0.1      1     0.933  0.606             72   4842.382    248.382  16955.896   66722.702   7362.921 -12113.513
+model job|1|0.1      0     0.000  1.000             71   1174.500     60.244  13756.810   13902.820   1047.572 -12582.310
+model hw|1|0.1       0     0.000  1.000             70      0.000      0.000  19532.382       0.000      0.000 -19532.382
+model hw|2|0.25      1     0.233  0.208            181   5529.600    283.631  26685.347    5529.600    283.631 -21155.747
+model both|1|0.1     0     0.000  1.000             72      0.000      0.000  27176.581       0.000      0.000 -27176.581
+model both|2|0.1     0     0.000  1.000             72      0.000      0.000  32686.774       0.000      0.000 -32686.774
+model job|0|0.25     0     0.919  1.000            181  13456.737   2325.180  46544.071   27280.737   6526.415 -33087.334
+model job|2|0.25     1     0.933  0.606            178  11575.202   2560.162  45661.435   79043.718  13664.983 -34086.232
+theta choices 24 | test 1 deploys 0 | both tests deploy 0 | choices with a candidate whose lower limit exceeds the cost 0 | the same if jobs write no checkpoints 0
+
+real	0m3.607s
+user	0m4.185s
+sys	0m0.136s

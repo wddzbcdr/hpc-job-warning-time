@@ -1,0 +1,39 @@
+choices per fold (node standard / job standard)
+fold                 153        154        155     156        157        158
+cost   budget                                                               
+alert  0.10    none/none  none/none  none/none  C/none  none/none  none/none
+       0.25    none/none  none/none     B/none  C/none  none/none  none/none
+       0.50    none/none  none/none     B/none  C/none     A/none  none/none
+       1.00    none/none  none/none     B/none  C/none     A/none  none/none
+       2.00    none/none  none/none     B/none  C/none     A/none  none/none
+       5.00    none/none  none/none  none/none  C/none     A/none  none/none
+       10.00   none/none  none/none  none/none  C/none     C/none     B/none
+       20.00   none/none  none/none  none/none  C/none     C/none     B/none
+       50.00   none/none  none/none  none/none  C/none     C/none     B/none
+merged 0.10    none/none  none/none  none/none  C/none     A/none  none/none
+       0.25    none/none  none/none     B/none  C/none     C/none  none/none
+       0.50    none/none  none/none     B/none  C/none     C/none  none/none
+       1.00    none/none  none/none     B/none  C/none     A/none  none/none
+       2.00    none/none     A/none  none/none  C/none     A/none     A/none
+       5.00    none/none     A/none  none/none  C/none     C/none     B/none
+       10.00   none/none  none/none  none/none  C/none     C/none     B/none
+       20.00   none/none  none/none  none/none  C/none     C/none     B/none
+               differ  node_ev  node_times  node_jobs  by_chance  node_notif  node_alerts  job_ev  job_jobs  job_notif  best_hindsight
+cost   budget                                                                                                                         
+alert  0.10         1        0           0          0       0.00        0.00         0.04       0         0        0.0               0
+       0.25         2        0           0          0       0.00        0.18         0.34       0         0        0.0               0
+       0.50         3        1           1          0       0.00        0.36         0.77       0         0        0.0               0
+       1.00         3        1           1          0       0.01        0.58         1.46       0         0        0.0               0
+       2.00         3        2           1          0       0.03        1.07         3.36       0         0        0.0               0
+       5.00         2       10           3          1       0.06        0.08         2.16       0         0        0.0               1
+       10.00        3       24           3          1       0.21        0.59         4.91       0         0        0.0               1
+       20.00        3       41           6          1       0.38        1.30         8.72       0         0        0.0               1
+       50.00        3       60          12          3       1.01        3.02        21.20       0         0        0.0               3
+merged 0.10         2        0           0          0       0.04        0.03         0.54       0         0        0.0               0
+       0.25         3        1           1          0       0.13        0.26         2.00       0         0        0.0               0
+       0.50         3        1           1          0       0.21        0.53         3.09       0         0        0.0               0
+       1.00         3       15           7          1       0.50        1.07         7.12       0         0        0.0               1
+       2.00         4       37           7          1       1.09        0.92        44.76       0         0        0.0               2
+       5.00         4       96          23          2       1.90        3.99       148.83       0         0        0.0               3
+       10.00        3      102          30          5       4.74        5.67        98.87       0         0        0.0               5
+       20.00        3      323          96         14      17.51       10.05       480.72       0         0        0.0              25

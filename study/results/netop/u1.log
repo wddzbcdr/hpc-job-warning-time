@@ -1,0 +1,33 @@
+                              choices  dep  later  expected     saved    spent  sel_saved  sel_spent
+system   standard       seed                                                                        
+mira     net            0           6    6      6       2.7  540483.5  24606.6   527988.8   176055.9
+         test 1 and net 0           6    0      0       0.0       0.0      0.0        0.0        0.0
+theta    net            0           6    6      0       0.0       0.0    634.0    35532.2    11454.8
+         test 1 and net 0           6    0      0       0.0       0.0      0.0        0.0        0.0
+m100     net            0          36    7      0       0.0     367.2    226.9     7426.5     3519.4
+         test 1 and net 0          36    0      0       0.0       0.0      0.0        0.0        0.0
+         net            1          36    9      0       0.0       0.0    450.0     8285.3     3932.2
+         test 1 and net 1          36    0      0       0.0       0.0      0.0        0.0        0.0
+         net            2          36    7      0       0.0       0.0    144.3     7734.7     3428.5
+         test 1 and net 2          36    0      0       0.0       0.0      0.0        0.0        0.0
+stampede net            0           6    2      0       0.0       0.0    189.8      278.2      130.9
+         test 1 and net 0           6    0      0       0.0       0.0      0.0        0.0        0.0
+         net            1           6    0      0       0.0       0.0      0.0        0.0        0.0
+         test 1 and net 1           6    0      0       0.0       0.0      0.0        0.0        0.0
+         net            2           6    0      0       0.0       0.0      0.0        0.0        0.0
+         test 1 and net 2           6    0      0       0.0       0.0      0.0        0.0        0.0
+  system  seed  fold  budget standard                         pick  sel_saved  sel_spent  sel_hits  later  expected   saved  spent
+    mira     0     0     0.1      net                 0004012E c=1    87998.1    29342.7         0      1       0.5 90080.6 4101.1
+    mira     0     0     0.2      net                 0004012E c=1    87998.1    29342.7         0      1       0.5 90080.6 4101.1
+    mira     0     0     0.5      net                 0004012E c=1    87998.1    29342.7         0      1       0.5 90080.6 4101.1
+    mira     0     0     1.0      net                 0004012E c=1    87998.1    29342.7         0      1       0.5 90080.6 4101.1
+    mira     0     0     2.0      net                 0004012E c=1    87998.1    29342.7         0      1       0.5 90080.6 4101.1
+    mira     0     0     5.0      net                 0004012E c=1    87998.1    29342.7         0      1       0.5 90080.6 4101.1
+   theta     0     0     0.1      net CORRECTABLE_MEMORY 18952 c=1     5922.0     1909.1         1      0       0.0     0.0  105.7
+   theta     0     0     0.2      net CORRECTABLE_MEMORY 18952 c=1     5922.0     1909.1         1      0       0.0     0.0  105.7
+   theta     0     0     0.5      net CORRECTABLE_MEMORY 18952 c=1     5922.0     1909.1         1      0       0.0     0.0  105.7
+   theta     0     0     1.0      net CORRECTABLE_MEMORY 18952 c=1     5922.0     1909.1         1      0       0.0     0.0  105.7
+   theta     0     0     2.0      net CORRECTABLE_MEMORY 18952 c=1     5922.0     1909.1         1      0       0.0     0.0  105.7
+   theta     0     0     5.0      net CORRECTABLE_MEMORY 18952 c=1     5922.0     1909.1         1      0       0.0     0.0  105.7
+stampede     0     0     0.1      net                          job      139.1       29.7         0      0       0.0     0.0   63.1
+stampede     0     0     0.2      net                          job      139.1      101.2         0      0       0.0     0.0  126.7

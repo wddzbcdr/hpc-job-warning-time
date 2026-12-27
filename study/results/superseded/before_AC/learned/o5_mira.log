@@ -1,0 +1,22 @@
+mira jobs 284711 lost 599 of 599 losses
+job hours with a score 605703 jobs 176705 10 s
+cells 1184432 longest job 120 lost jobs selection/later 207 282 nodes hit 2896384
+mean risk per hour (selection) 0.002990678982871566 later 0.00273010892203167 10 s
+single 12 11 s
+nodes 11 s
+elapsed 11 s
+job 11 s
+both 12 s
+system    period                        policy  factor  spent  lost  saving     lo     hi
+  mira selection               single interval    12.0  0.141 0.877   0.000  0.000  0.000
+  mira selection cost only (same risk for all)     1.4  0.282 0.812  -0.075 -0.159 -0.013
+  mira selection                         nodes     2.0  0.134 0.897  -0.012 -0.049  0.014
+  mira selection                       elapsed     1.0  0.383 0.698  -0.061 -0.132  0.003
+  mira selection                   nodes x job     2.0  0.134 0.899  -0.015 -0.051  0.017
+  mira selection                  nodes x both     2.0  0.134 0.891  -0.007 -0.034  0.016
+  mira     later               single interval    12.0  0.168 0.878   0.000  0.000  0.000
+  mira     later cost only (same risk for all)     1.4  0.284 0.960  -0.189 -0.313 -0.085
+  mira     later                         nodes     2.0  0.154 0.938  -0.044 -0.113  0.006
+  mira     later                       elapsed     1.0  0.391 0.799  -0.138 -0.218 -0.076
+  mira     later                   nodes x job     2.0  0.155 0.940  -0.047 -0.113  0.007
+  mira     later                  nodes x both     2.0  0.157 0.916  -0.025 -0.092  0.024

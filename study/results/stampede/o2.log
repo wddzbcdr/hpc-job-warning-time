@@ -1,0 +1,44 @@
+job half-hours with a score 13914212 jobs 1176440 of 1595683 33 s
+cells 16194339 longest job 330 lost jobs selection/later 398 854 nodes hit 37742
+mean risk per hour (selection) 0.0005513924834364021 later 0.0006992339449530662 36 s
+best single interval (h) 6 {0.5: 395672, 1: 199634, 1.5: 141150, 2: 113293, 3: 91751, 4: 81643, 6: 69975, 8: 75040, 12: 89183, 16: 91204, 24: 108235, 36: 109168, 48: 119385} 38 s
+nodes done 42 s
+elapsed done 47 s
+usage done 52 s
+job done 55 s
+both done 61 s
+best single, averaged 6 {2: 108691, 3: 82193, 4: 70683, 6: 62654, 8: 64004, 12: 65658}
+nodes 70 s
+elapsed 80 s
+usage 97 s
+job 113 s
+both 125 s
+   period        policy  spent  lost  saving     lo     hi
+selection    single 6 h  0.038 0.065   0.000  0.000  0.000
+selection         nodes  0.050 0.054  -0.010 -0.079  0.044
+selection       elapsed  0.038 0.067  -0.013 -0.076  0.046
+selection         usage  0.060 0.058  -0.142 -0.224 -0.075
+selection nodes x usage  0.050 0.054  -0.010 -0.076  0.044
+selection           job  0.059 0.058  -0.135 -0.215 -0.070
+selection   nodes x job  0.051 0.053  -0.013 -0.090  0.046
+selection          both  0.058 0.059  -0.138 -0.216 -0.073
+selection  nodes x both  0.052 0.054  -0.021 -0.098  0.038
+    later    single 6 h  0.039 0.128   0.000  0.000  0.000
+    later         nodes  0.054 0.112   0.005 -0.079  0.070
+    later       elapsed  0.038 0.142  -0.078 -0.249  0.049
+    later         usage  0.062 0.108  -0.013 -0.151  0.089
+    later nodes x usage  0.054 0.113  -0.000 -0.079  0.066
+    later           job  0.062 0.107  -0.008 -0.146  0.092
+    later   nodes x job  0.052 0.110   0.026 -0.042  0.090
+    later          both  0.061 0.109  -0.017 -0.153  0.084
+    later  nodes x both  0.052 0.111   0.024 -0.037  0.082
+       policy  selection_hellinger_nodehours  selection_hellinger_cost  later_hellinger_nodehours  later_hellinger_cost  selection_auc_nodehours  selection_auc_cost  later_auc_nodehours  later_auc_cost
+        nodes                          0.196                     0.086                      0.075                 0.026                    0.840               0.699                0.725           0.635
+      elapsed                          0.134                     0.102                      0.054                 0.044                    0.757               0.711                0.655           0.634
+        usage                          0.115                     0.091                      0.044                 0.043                    0.371               0.396                0.512           0.517
+nodes x usage                          0.196                     0.088                      0.082                 0.030                    0.842               0.707                0.727           0.637
+          job                          0.068                     0.031                      0.064                 0.057                    0.362               0.428                0.578           0.596
+  nodes x job                          0.211                     0.089                      0.103                 0.038                    0.842               0.703                0.738           0.650
+         both                          0.050                     0.024                      0.067                 0.065                    0.380               0.444                0.599           0.620
+ nodes x both                          0.202                     0.087                      0.105                 0.040                    0.837               0.697                0.742           0.655
+later incidents: share of lost work in the largest 1, 5, 10 [0.157, 0.459, 0.629] of 212

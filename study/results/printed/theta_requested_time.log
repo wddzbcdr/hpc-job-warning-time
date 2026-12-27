@@ -1,0 +1,22 @@
+# n6_theta_left.py, SHA-256 of the script b7e8e831b5dccc24, exit code 0
+losses 325 control pairs 5892
+hazard rows 302 losses with one 245
+selection losses 69 hours left at S, quantiles 5 25 50 75 95: losses [0.02, 2.68, 6.86, 11.82, 19.14] controls [0.96, 3.07, 7.08, 12.98, 19.29]
+   share within 0.5 h of the limit: losses 0.072 controls 0.029  ratio used/requested median 0.588 0.57
+later losses 101 hours left at S, quantiles 5 25 50 75 95: losses [0.05, 2.36, 7.74, 12.62, 18.37] controls [0.43, 2.56, 7.84, 13.21, 18.7]
+   share within 0.5 h of the limit: losses 0.099 controls 0.065  ratio used/requested median 0.597 0.597
+job later excess by hours left {Interval(-1.0, 0.5, closed='right'): {'size': 7, 'mean': 0.053}, Interval(0.5, 2.0, closed='right'): {'size': 12, 'mean': 0.234}, Interval(2.0, 6.0, closed='right'): {'size': 12, 'mean': 0.101}, Interval(6.0, 30.0, closed='right'): {'size': 56, 'mean': 0.061}}
+   by age {Interval(4, 6, closed='right'): {'size': 21, 'mean': 0.223}, Interval(6, 12, closed='right'): {'size': 27, 'mean': 0.047}, Interval(12, 30, closed='right'): {'size': 39, 'mean': 0.047}}
+   by nodes {Interval(0, 512, closed='right'): {'size': 9, 'mean': 0.263}, Interval(512, 1024, closed='right'): {'size': 35, 'mean': 0.074}, Interval(1024, 2048, closed='right'): {'size': 24, 'mean': 0.027}, Interval(2048, 5000, closed='right'): {'size': 19, 'mean': 0.115}}
+   by quarter of the later period {0: {'size': 22, 'mean': 0.092}, 1: {'size': 22, 'mean': 0.127}, 2: {'size': 21, 'mean': 0.085}, 3: {'size': 22, 'mean': 0.056}}
+   by requested hours {Interval(0.0, 6.1, closed='right'): {'size': 10, 'mean': 0.269}, Interval(6.1, 12.1, closed='right'): {'size': 9, 'mean': 0.269}, Interval(12.1, 23.0, closed='right'): {'size': 6, 'mean': 0.184}, Interval(23.0, 30.0, closed='right'): {'size': 62, 'mean': 0.026}}
+both later excess by hours left {Interval(-1.0, 0.5, closed='right'): {'size': 7, 'mean': 0.249}, Interval(0.5, 2.0, closed='right'): {'size': 12, 'mean': 0.066}, Interval(2.0, 6.0, closed='right'): {'size': 12, 'mean': 0.167}, Interval(6.0, 30.0, closed='right'): {'size': 56, 'mean': 0.069}}
+   by age {Interval(4, 6, closed='right'): {'size': 21, 'mean': 0.22}, Interval(6, 12, closed='right'): {'size': 27, 'mean': 0.0}, Interval(12, 30, closed='right'): {'size': 39, 'mean': 0.097}}
+   by nodes {Interval(0, 512, closed='right'): {'size': 9, 'mean': 0.149}, Interval(512, 1024, closed='right'): {'size': 35, 'mean': 0.04}, Interval(1024, 2048, closed='right'): {'size': 24, 'mean': 0.075}, Interval(2048, 5000, closed='right'): {'size': 19, 'mean': 0.203}}
+   by quarter of the later period {0: {'size': 22, 'mean': 0.16}, 1: {'size': 22, 'mean': 0.181}, 2: {'size': 21, 'mean': -0.014}, 3: {'size': 22, 'mean': 0.054}}
+   by requested hours {Interval(0.0, 6.1, closed='right'): {'size': 10, 'mean': 0.227}, Interval(6.1, 12.1, closed='right'): {'size': 9, 'mean': 0.161}, Interval(12.1, 23.0, closed='right'): {'size': 6, 'mean': 0.224}, Interval(23.0, 30.0, closed='right'): {'size': 62, 'mean': 0.054}}
+hw later excess by hours left {Interval(-1.0, 0.5, closed='right'): {'size': 7, 'mean': 0.144}, Interval(0.5, 2.0, closed='right'): {'size': 12, 'mean': 0.238}, Interval(2.0, 6.0, closed='right'): {'size': 12, 'mean': -0.009}, Interval(6.0, 30.0, closed='right'): {'size': 56, 'mean': 0.059}}
+   by age {Interval(4, 6, closed='right'): {'size': 21, 'mean': 0.162}, Interval(6, 12, closed='right'): {'size': 27, 'mean': -0.026}, Interval(12, 30, closed='right'): {'size': 39, 'mean': 0.112}}
+   by nodes {Interval(0, 512, closed='right'): {'size': 9, 'mean': 0.087}, Interval(512, 1024, closed='right'): {'size': 35, 'mean': 0.007}, Interval(1024, 2048, closed='right'): {'size': 24, 'mean': 0.14}, Interval(2048, 5000, closed='right'): {'size': 19, 'mean': 0.141}}
+   by quarter of the later period {0: {'size': 22, 'mean': 0.206}, 1: {'size': 22, 'mean': -0.009}, 2: {'size': 21, 'mean': 0.016}, 3: {'size': 22, 'mean': 0.109}}
+   by requested hours {Interval(0.0, 6.1, closed='right'): {'size': 10, 'mean': 0.193}, Interval(6.1, 12.1, closed='right'): {'size': 9, 'mean': -0.004}, Interval(12.1, 23.0, closed='right'): {'size': 6, 'mean': 0.002}, Interval(23.0, 30.0, closed='right'): {'size': 62, 'mean': 0.083}}

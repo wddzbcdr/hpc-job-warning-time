@@ -1,0 +1,19 @@
+system,budget,gate,candidates,pass_test1,pass_gate2,pick
+theta,0.1,gamma limit,107,0,0,none
+theta,0.1,weeks,107,0,0,none
+theta,0.1,blocks of four weeks,107,0,0,none
+theta,0.25,gamma limit,125,0,0,none
+theta,0.25,weeks,125,0,0,none
+theta,0.25,blocks of four weeks,125,0,0,none
+theta,0.5,gamma limit,132,0,0,none
+theta,0.5,weeks,132,0,0,none
+theta,0.5,blocks of four weeks,132,0,0,none
+theta,1.0,gamma limit,133,0,0,none
+theta,1.0,weeks,133,0,0,none
+theta,1.0,blocks of four weeks,133,0,0,none
+theta,2.0,gamma limit,138,0,0,none
+theta,2.0,weeks,138,0,0,none
+theta,2.0,blocks of four weeks,138,0,0,none
+theta,5.0,gamma limit,142,0,0,none
+theta,5.0,weeks,142,0,0,none
+theta,5.0,blocks of four weeks,142,0,0,none

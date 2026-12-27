@@ -1,0 +1,47 @@
+== losses: jobs 63, incidents 62, without a node card 0
+U1 job end minus loss, min: median (95%) [2.01 1.79 2.76] | >=5 min 0.145 >=15 0.113 | task end [0.04 0.04 0.04] task ended within 10 min 0.937 within 60 0.952
+   quantiles of the task lag [0.04 0.04 0.04 0.05 0.06] jobs with several tasks 0.079
+U2 share of incidents whose jobs had run for x min [{'lead': 5, 'incidents': 0.984, 'lo': 0.952, 'hi': 1.0}, {'lead': 15, 'incidents': 0.935, 'lo': 0.855, 'hi': 0.984}, {'lead': 30, 'incidents': 0.903, 'lo': 0.823, 'hi': 0.968}, {'lead': 60, 'incidents': 0.823, 'lo': 0.726, 'hi': 0.919}]
+U10 with one checkpoint [{'lead': 5, 'incidents': 0.984, 'lo': 0.952, 'hi': 1.0, 'work': 0.989}, {'lead': 15, 'incidents': 0.935, 'lo': 0.855, 'hi': 0.984, 'work': 0.967}, {'lead': 30, 'incidents': 0.903, 'lo': 0.823, 'hi': 0.968, 'work': 0.936}, {'lead': 60, 'incidents': 0.823, 'lo': 0.726, 'hi': 0.919, 'work': 0.876}]
+   nodes [  512.   4096.  14745.6] checkpoint min [0.51 0.51 1.76] ran h [ 0.58  4.18 12.  ]
+                                          n  task_lag  job_lag
+CTLACTION                                                     
+_bgp_err_collective_lcl_fifos_not_empty  20      0.04     1.54
+_bgp_err_ddr_mchk                        11      0.04     1.89
+_bgp_err_ppc450_plb                      11      0.05     2.97
+_bgp_err_snoop_cacheparity                4      0.04     2.75
+UnableReadSensorsNc                       3    314.78   315.44
+e10000_ras_link_error                     3      0.05   150.56
+_bgp_err_snoop_streamparity               2      0.04     2.31
+_bgp_err_dma_fatal_sum                    2      0.05     2.34
+_bgp_err_l3_mchk                          2      0.05     2.39
+_bgp_err_torus_fatal_sum                  2      0.04    96.02
+IR_READ                                   1    286.45   645.99
+_bgp_err_collective_LocalReception        1      0.06     1.01
+_bgp_err_snoop_dcrregparity               1      0.04     2.80
+== losses_nofifo: jobs 43, incidents 42, without a node card 0
+U1 job end minus loss, min: median (95%) [2.86 2.08 3.08] | >=5 min 0.214 >=15 0.167 | task end [0.04 0.04 0.05] task ended within 10 min 0.907 within 60 0.93
+   quantiles of the task lag [0.03 0.04 0.04 0.06 0.07] jobs with several tasks 0.093
+U2 share of incidents whose jobs had run for x min [{'lead': 5, 'incidents': 0.976, 'lo': 0.929, 'hi': 1.0}, {'lead': 15, 'incidents': 0.905, 'lo': 0.81, 'hi': 0.976}, {'lead': 30, 'incidents': 0.905, 'lo': 0.81, 'hi': 0.976}, {'lead': 60, 'incidents': 0.833, 'lo': 0.714, 'hi': 0.929}]
+U10 with one checkpoint [{'lead': 5, 'incidents': 0.976, 'lo': 0.929, 'hi': 1.0, 'work': 0.989}, {'lead': 15, 'incidents': 0.905, 'lo': 0.81, 'hi': 0.976, 'work': 0.968}, {'lead': 30, 'incidents': 0.905, 'lo': 0.81, 'hi': 0.976, 'work': 0.938}, {'lead': 60, 'incidents': 0.833, 'lo': 0.714, 'hi': 0.929, 'work': 0.879}]
+   nodes [  614.4  8192.  16384. ] checkpoint min [0.51 0.98 1.95] ran h [ 0.81  5.81 11.24]
+== losses_io: jobs 89, incidents 88, without a node card 0
+U1 job end minus loss, min: median (95%) [2.01 1.79 2.56] | >=5 min 0.114 >=15 0.08 | task end [0.04 0.04 0.04] task ended within 10 min 0.955 within 60 0.966
+   quantiles of the task lag [0.04 0.04 0.04 0.05 0.06] jobs with several tasks 0.079
+U2 share of incidents whose jobs had run for x min [{'lead': 5, 'incidents': 0.966, 'lo': 0.92, 'hi': 1.0}, {'lead': 15, 'incidents': 0.83, 'lo': 0.75, 'hi': 0.909}, {'lead': 30, 'incidents': 0.773, 'lo': 0.693, 'hi': 0.864}, {'lead': 60, 'incidents': 0.693, 'lo': 0.602, 'hi': 0.795}]
+U10 with one checkpoint [{'lead': 5, 'incidents': 0.966, 'lo': 0.92, 'hi': 1.0, 'work': 0.986}, {'lead': 15, 'incidents': 0.83, 'lo': 0.75, 'hi': 0.909, 'work': 0.96}, {'lead': 30, 'incidents': 0.773, 'lo': 0.693, 'hi': 0.864, 'work': 0.928}, {'lead': 60, 'incidents': 0.693, 'lo': 0.602, 'hi': 0.795, 'work': 0.869}]
+   nodes [  921.6  4096.  16384. ] checkpoint min [0.51 0.51 1.95] ran h [ 0.2  3.  12. ]
+U3 pi 0.0182 of 3357 ratio needed 54.0 first part 0.0233 last part 0.0138
+U4 failing card with an ERROR event 15-90 min before 0.0 of 59 | paired jobs 40 before 0.0 other times 0.0 difference 0.0 [0. 0.]
+best interval, hours 8.0
+  every 1 h: first part 1.682 % later 2.289 %
+  every 2 h: first part 0.813 % later 1.224 %
+  every 4 h: first part 0.47 % later 0.728 %
+  every 8 h: first part 0.356 % later 0.654 %
+  every 12 h: first part 0.519 % later 0.961 %
+  every 16 h: first part 0.491 % later 0.942 %
+  every 24 h: first part 0.488 % later 1.371 %
+  every 36 h: first part 0.486 % later 1.352 %
+  every 48 h: first part 0.485 % later 1.35 %
+  every inf h: first part 0.485 % later 1.349 %
+no checkpoint, lost share later 1.349 % interrupted incidents per year 53.1

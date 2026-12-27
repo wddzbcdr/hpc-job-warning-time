@@ -1,0 +1,5 @@
+standard,choices,per_choice,worst,any_choice
+events,36,0.5175,1.0,1.0
+jobs,36,0.013166666666666667,0.061,0.392
+test 1,36,0.0021944444444444446,0.022,0.079
+tests 1 and 2,36,0.0,0.0,0.0

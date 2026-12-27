@@ -1,0 +1,19 @@
+system,budget,gate,candidates,pass_test1,pass_gate2,pick
+intrepid,0.1,gamma limit,23,0,0,none
+intrepid,0.1,weeks,23,0,0,none
+intrepid,0.1,blocks of four weeks,23,0,0,none
+intrepid,0.25,gamma limit,27,0,0,none
+intrepid,0.25,weeks,27,0,0,none
+intrepid,0.25,blocks of four weeks,27,0,0,none
+intrepid,0.5,gamma limit,32,0,0,none
+intrepid,0.5,weeks,32,0,0,none
+intrepid,0.5,blocks of four weeks,32,0,0,none
+intrepid,1.0,gamma limit,34,0,0,none
+intrepid,1.0,weeks,34,0,0,none
+intrepid,1.0,blocks of four weeks,34,0,0,none
+intrepid,2.0,gamma limit,38,0,0,none
+intrepid,2.0,weeks,38,0,0,none
+intrepid,2.0,blocks of four weeks,38,0,0,none
+intrepid,5.0,gamma limit,44,0,0,none
+intrepid,5.0,weeks,44,0,0,none
+intrepid,5.0,blocks of four weeks,44,0,0,none

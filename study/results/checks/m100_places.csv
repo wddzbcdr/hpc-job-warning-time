@@ -1,0 +1,2 @@
+month,labelled_nodes,nodes_tested,own_jobs_fit_best,own_jobs_among_best_five,worst_rank,median_correlation_own,smallest_correlation_own,median_correlation_others,change_at_own_edges_pp,change_elsewhere_pp,smallest_ratio
+2021-10,846,838,809,832,10,0.171,0.069,0.008,8.73,1.47,2.26

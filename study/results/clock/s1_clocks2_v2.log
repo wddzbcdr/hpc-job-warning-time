@@ -1,0 +1,15 @@
+jobs with a failing node 819 | with heartbeat 780 incidents 164
+failing node silent at the recorded end: 0.946 of job-nodes; per incident any 0.957
+placebo, same nodes other days: 0.0509 of 5322 ; per incident 0.0751
+INCIDENTS 157 of 164 | S->E [7.0, 7.5, 8.5, 9.8, 19.3] | E->L [0.5, 5.8, 10.4, 14.0, 17.8] | S->L [11.2, 15.0, 19.2, 24.5, 31.2]
+JOBS      770 of 780 | S->E [7.5, 8.0, 9.9, 13.8, 36.2] | E->L [7.2, 15.8, 16.4, 17.4, 21.0] | S->L [17.0, 24.6, 26.1, 28.2, 57.3]
+incidents whose failing node stayed alive: E->L [7.0, 10.4, 11.5, 13.8, 18.3] 7
+S->E incidents: {Interval(-0.1, 4.0, closed='right'): 0, Interval(4.0, 6.0, closed='right'): 6, Interval(6.0, 8.0, closed='right'): 51, Interval(8.0, 10.0, closed='right'): 67, Interval(10.0, 12.0, closed='right'): 11, Interval(12.0, 15.0, closed='right'): 4, Interval(15.0, 20.0, closed='right'): 2, Interval(20.0, 30.0, closed='right'): 5, Interval(30.0, 45.0, closed='right'): 2, Interval(45.0, 60.0, closed='right'): 0, Interval(60.0, 121.0, closed='right'): 2}
+node already back (reboot) at the recorded end: 10 S->E [5.2, 5.8, 6.8, 9.7, 1668.4] | still silent: 147 S->E [7.0, 7.6, 8.6, 9.8, 17.1]
+nominal lead to the label 5 min: node still alive at the alert, share of incidents 0.01 >=5 min left 0.0 >=15 0.0 >=30 0.0 | recorded end instead of last sign of life, >=30: 0.0
+nominal lead to the label 15 min: node still alive at the alert, share of incidents 0.24 >=5 min left 0.1 >=15 0.0 >=30 0.0 | recorded end instead of last sign of life, >=30: 0.0
+nominal lead to the label 30 min: node still alive at the alert, share of incidents 0.88 >=5 min left 0.77 >=15 0.25 >=30 0.0 | recorded end instead of last sign of life, >=30: 0.08
+nominal lead to the label 45 min: node still alive at the alert, share of incidents 0.94 >=5 min left 0.93 >=15 0.88 >=30 0.25 | recorded end instead of last sign of life, >=30: 0.78
+nominal lead to the label 60 min: node still alive at the alert, share of incidents 0.94 >=5 min left 0.94 >=15 0.94 >=30 0.88 | recorded end instead of last sign of life, >=30: 1.0
+nominal lead to the label 75 min: node still alive at the alert, share of incidents 0.94 >=5 min left 0.94 >=15 0.94 >=30 0.94 | recorded end instead of last sign of life, >=30: 1.0
+nominal lead to the label 90 min: node still alive at the alert, share of incidents 0.94 >=5 min left 0.94 >=15 0.94 >=30 0.94 | recorded end instead of last sign of life, >=30: 1.0

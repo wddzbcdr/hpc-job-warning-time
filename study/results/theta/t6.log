@@ -1,0 +1,33 @@
+split at 2021-06-09 05:54:13.200000048 node failures train/test 307 235 jobs 275 195 incidents 272 195
+rules 152
+ budget chosen_by      rule  c  tr_rate  tr_node  tr_nodeL  tr_job  tr_jobL  te_rate  te_alerts  te_node  te_nodeL  te_job  te_jobL  te_inc
+   0.10      node MCE 64781  3 0.000690        1         0       0        0 0.000000          0        0         0       0        0       0
+   0.10       job MCE 64777  3 0.056547        1         0       1        0 0.009310          9        0         0       0        0       0
+   0.25      node MCE 64781  3 0.000690        1         0       0        0 0.000000          0        0         0       0        0       0
+   0.25       job MCE 64777  3 0.056547        1         0       1        0 0.009310          9        0         0       0        0       0
+   0.50      node MCE 64770  1 0.405481        2         0       1        0 0.087923         87        0         0       0        0       0
+   0.50       job MCE 64777  3 0.056547        1         0       1        0 0.009310          9        0         0       0        0       0
+   1.00      node MCE 64770  1 0.405481        2         0       1        0 0.087923         87        0         0       0        0       0
+   1.00       job MCE 64777  3 0.056547        1         0       1        0 0.009310          9        0         0       0        0       0
+   2.00      node MCE 64770  1 0.405481        2         0       1        0 0.087923         87        0         0       0        0       0
+   2.00       job MCE 64777  3 0.056547        1         0       1        0 0.009310          9        0         0       0        0       0
+   5.00      node MCE 64770  1 0.405481        2         0       1        0 0.087923         87        0         0       0        0       0
+   5.00       job MCE 64777  3 0.056547        1         0       1        0 0.009310          9        0         0       0        0       0
+best in hindsight, jobs in the test period, by budget {0.1: 1, 0.25: 1, 0.5: 1, 1: 1, 2: 1, 5: 1}
+                     key  c  tr_rate  tr_alerts  tr_node  tr_nodeL  tr_job  tr_jobL  tr_inc  te_rate  te_alerts  te_node  te_nodeL  te_job  te_jobL  te_inc
+               MCE 64784  1    21.54     568670        2         4       2        3       2    22.40     766718        3         5       2        4       2
+               MCE 64777  1     0.13        192        1         0       1        0       1     0.01         11        0         0       0        0       0
+               MCE 64784 10     7.09      22775        1         1       1        0       1     9.79      28164        1         1       1        1       1
+               MCE 64784  3    18.48     133704        1         2       1        1       1    20.76     219498        1         2       1        2       1
+               MCE 64770  3     0.19        276        1         0       1        0       1     0.02         15        0         0       0        0       0
+               MCE 64770 10     0.09        133        1         0       1        0       1     0.00          4        0         0       0        0       0
+               MCE 64770  1     0.41        622        2         0       1        0       1     0.09         87        0         0       0        0       0
+               MCE 64777  3     0.06         82        1         0       1        0       1     0.01          9        0         0       0        0       0
+CORRECTABLE_MEMORY 17159 10     0.02         22        0         0       0        0       0     0.00          0        0         0       0        0       0
+CORRECTABLE_MEMORY 17159 30     0.01         21        0         0       0        0       0     0.00          0        0         0       0        0       0
+CORRECTABLE_MEMORY 18446  1     0.00          1        0         0       0        0       0     0.00          0        0         0       0        0       0
+CORRECTABLE_MEMORY 18952  1     0.00          2        0         0       0        0       0     0.00          1        0         0       0        0       0
+
+real	0m6.139s
+user	0m5.044s
+sys	0m0.859s

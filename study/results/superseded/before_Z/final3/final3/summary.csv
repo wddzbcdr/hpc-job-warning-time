@@ -1,0 +1,88 @@
+run,standard,choices,dep,later,exp,saved,spent,ck
+intrepid,events,6,0,0,0.0,0.0,0.0,0
+intrepid,jobs,6,0,0,0.0,0.0,0.0,0
+intrepid,test 1,6,0,0,0.0,0.0,0.0,0
+intrepid,tests 1 and 2,6,0,0,0.0,0.0,0.0,0
+m100seed0_local_NODE_FAIL,events,36,29,5,4.3356426729773885,9180.406666666666,3566.866666666667,41823
+m100seed0_local_NODE_FAIL,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed0_local_NODE_FAIL,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed0_local_NODE_FAIL,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed0_local_lost_node,events,36,29,7,5.947330857901644,8978.291111111112,3566.866666666667,41823
+m100seed0_local_lost_node,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed0_local_lost_node,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed0_local_lost_node,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed0_partner_NODE_FAIL,events,36,29,5,4.3356426729773885,9180.406666666666,7133.733333333334,41823
+m100seed0_partner_NODE_FAIL,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed0_partner_NODE_FAIL,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed0_partner_NODE_FAIL,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed0_partner_lost_node,events,36,29,7,5.947330857901644,8978.291111111112,7133.733333333334,41823
+m100seed0_partner_lost_node,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed0_partner_lost_node,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed0_partner_lost_node,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed0_shared_NODE_FAIL,events,36,29,5,4.3356426729773885,9180.406666666666,9952.9488,41823
+m100seed0_shared_NODE_FAIL,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed0_shared_NODE_FAIL,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed0_shared_NODE_FAIL,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed0_shared_lost_node,events,36,29,7,5.947330857901644,8978.291111111112,9952.9488,41823
+m100seed0_shared_lost_node,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed0_shared_lost_node,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed0_shared_lost_node,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed1_local_NODE_FAIL,events,36,27,5,4.467174831591481,9959.076944444445,3564.813333333333,47177
+m100seed1_local_NODE_FAIL,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed1_local_NODE_FAIL,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed1_local_NODE_FAIL,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed1_local_lost_node,events,36,27,7,7.095100590355799,9863.878055555555,3564.813333333333,47177
+m100seed1_local_lost_node,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed1_local_lost_node,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed1_local_lost_node,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed1_partner_NODE_FAIL,events,36,27,5,4.467174831591481,9959.076944444445,7129.626666666666,47177
+m100seed1_partner_NODE_FAIL,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed1_partner_NODE_FAIL,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed1_partner_NODE_FAIL,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed1_partner_lost_node,events,36,27,7,7.095100590355799,9863.878055555555,7129.626666666666,47177
+m100seed1_partner_lost_node,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed1_partner_lost_node,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed1_partner_lost_node,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed1_shared_NODE_FAIL,events,36,27,5,4.467174831591481,9959.076944444445,9530.261866666668,47177
+m100seed1_shared_NODE_FAIL,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed1_shared_NODE_FAIL,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed1_shared_NODE_FAIL,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed1_shared_lost_node,events,36,27,7,7.095100590355799,9863.878055555555,9530.261866666668,47177
+m100seed1_shared_lost_node,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed1_shared_lost_node,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed1_shared_lost_node,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed2_local_NODE_FAIL,events,36,27,4,4.994980562321094,9593.004722222222,4110.599999999999,58062
+m100seed2_local_NODE_FAIL,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed2_local_NODE_FAIL,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed2_local_NODE_FAIL,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed2_local_lost_node,events,36,27,4,6.555313990290259,9590.940277777778,4110.599999999999,58062
+m100seed2_local_lost_node,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed2_local_lost_node,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed2_local_lost_node,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed2_partner_NODE_FAIL,events,36,27,4,4.994980562321094,9595.594722222222,8221.2,58062
+m100seed2_partner_NODE_FAIL,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed2_partner_NODE_FAIL,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed2_partner_NODE_FAIL,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed2_partner_lost_node,events,36,27,4,6.555313990290259,9593.530277777778,8221.2,58062
+m100seed2_partner_lost_node,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed2_partner_lost_node,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed2_partner_lost_node,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed2_shared_NODE_FAIL,events,36,27,4,4.994980562321094,9595.594722222222,10434.123200000002,58062
+m100seed2_shared_NODE_FAIL,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed2_shared_NODE_FAIL,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed2_shared_NODE_FAIL,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+m100seed2_shared_lost_node,events,36,27,4,6.555313990290259,9593.530277777778,10434.123200000002,58062
+m100seed2_shared_lost_node,jobs,36,0,0,0.0,0.0,0.0,0
+m100seed2_shared_lost_node,test 1,36,0,0,0.0,0.0,0.0,0
+m100seed2_shared_lost_node,tests 1 and 2,36,0,0,0.0,0.0,0.0,0
+mira,events,6,6,0,0.0,0.0,0.0,0
+mira,jobs,6,6,0,1.942295669840441,0.0,513489.1235555555,805
+mira,test 1,6,0,0,0.0,0.0,0.0,0
+mira,tests 1 and 2,6,0,0,0.0,0.0,0.0,0
+stampede,jobs,18,7,21,9.874426964096806,1817.378611111111,2985.9672,10667
+stampede,test 1,18,6,20,9.615554077099146,1752.08,2726.525048888889,10059
+stampede,tests 1 and 2,18,0,0,0.0,0.0,0.0,0
+theta,events,6,6,0,0.0,0.0,58150.00775193798,256
+theta,jobs,6,5,0,0.0,0.0,8152.443100775195,70
+theta,test 1,6,0,0,0.0,0.0,0.0,0
+theta,tests 1 and 2,6,0,0,0.0,0.0,0.0,0

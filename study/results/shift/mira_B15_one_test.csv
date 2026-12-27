@@ -1,0 +1,2 @@
+name,hits,jobs,expected,p,notifications,saved,saved_low,saved_high,spent,gate1,gate2,verdict,later_later,later_expected,later_saved,later_spent,later_checkpoints,later_alerts,later_notifications,later_days
+00061015 c=1,0,0,0.0,1.0,2,7699.034837616815,394.9088604258869,67996.29714668458,131.072,False,True,not proven,1.0,0.5962927819382225,1300.719684126112,503.89902222222213,6.0,15.0,3.0,1010.4

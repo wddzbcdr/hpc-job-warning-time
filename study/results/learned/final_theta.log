@@ -1,0 +1,16 @@
+                                choices  deployed  model  later  expected
+candidates       standard                                                
+models           jobs                18         0      0      0         0
+                 test 1              18         0      0      0         0
+                 tests 1 and 2       18         0      0      0         0
+models and rules jobs                18         0      0      0         0
+                 test 1              18         0      0      0         0
+                 tests 1 and 2       18         0      0      0         0
+                  hits  jobs  expected      p  notifications  alerts  checkpoints      saved  saved_low  saved_high       spent  later_hits  later_expected
+model both|0|0.1   2.0   2.0     0.699  0.156           72.0    72.0        111.0  10022.116   1756.926         inf   29197.923         0.0           0.000
+model both|2|1     3.0   3.0     1.471  0.184          725.0   795.0       1051.0  25140.311   7111.403         inf  293101.805         3.0           2.313
+model hw|0|0.1     1.0   1.0     0.233  0.208           71.0    71.0        129.0   5529.600    283.631         inf   20399.091         0.0           0.000
+model hw|0|0.25    1.0   1.0     0.233  0.208          181.0   181.0        306.0   5529.600    283.631         inf   56237.574         0.0           0.000
+model hw|2|0.25    1.0   1.0     0.233  0.208          181.0   181.0        313.0   5529.600    283.631         inf   51002.657         1.0           0.058
+model hw|2|0.5     1.0   1.0     0.233  0.208          362.0   362.0        648.0   5529.600    283.631         inf  100368.233         2.0           0.572
+largest share of later incidents that a model warns in time 0.1105 expected there 0.0883

@@ -1,0 +1,27 @@
+incidents: selection 115 (all lost jobs 297), later 108 (225); break-even precision 0.0137
+ seed  budget standard pick  later  expected   saved   spent     p
+    1    1.00     jobs both      3     0.536 195.805 262.767 0.017
+    1    1.00   test 1 both      3     0.536 195.805 262.767 0.017
+    1    2.00     jobs both      2     1.020 232.598 371.013 0.271
+    1    2.00   test 1 both      2     1.020 232.598 371.013 0.271
+    1    5.00     jobs both      6     2.317 468.402 726.132 0.031
+    1    5.00   test 1 both      6     2.317 468.402 726.132 0.031
+    2    0.25     jobs both      1     0.083   0.228 124.358 0.080
+    2    0.25   test 1 both      1     0.083   0.228 124.358 0.080
+    2    1.00     jobs both      1     0.259  49.412 259.442 0.228
+    2    2.00     jobs both      2     0.869 268.239 428.584 0.216
+    2    2.00   test 1 both      2     0.869 268.239 428.584 0.216
+    2    5.00     jobs both      6     4.789 499.098 813.672 0.347
+    2    5.00   test 1 both      6     4.789 499.098 813.672 0.347
+                    deployed  later  expected   saved    spent
+standard      seed                                            
+jobs          0            0      0      0.00    0.00     0.00
+test 1        0            0      0      0.00    0.00     0.00
+tests 1 and 2 0            0      0      0.00    0.00     0.00
+jobs          1            3     11      3.87  896.81  1359.91
+test 1        1            3     11      3.87  896.81  1359.91
+tests 1 and 2 1            0      0      0.00    0.00     0.00
+jobs          2            4     10      6.00  816.98  1626.06
+test 1        2            3      9      5.74  767.56  1366.61
+tests 1 and 2 2            0      0      0.00    0.00     0.00
+last part: checkpoints every 3 hours cost 0.095% of the node-hours used, failures still destroy 0.079%

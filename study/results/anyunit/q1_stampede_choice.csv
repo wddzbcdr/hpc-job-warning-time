@@ -1,0 +1,19 @@
+system,run,group,candidates,test1,both,pass2,net_positive,free_pass2
+stampede,models,"(0, 0.1)",3,none,none,0,1,0
+stampede,models,"(0, 0.25)",3,none,none,0,1,1
+stampede,models,"(0, 0.5)",3,none,none,0,0,0
+stampede,models,"(0, 1)",3,none,none,0,0,0
+stampede,models,"(0, 2)",3,none,none,0,0,0
+stampede,models,"(0, 5)",3,none,none,0,0,0
+stampede,models,"(1, 0.1)",3,none,none,0,0,0
+stampede,models,"(1, 0.25)",3,none,none,0,0,0
+stampede,models,"(1, 0.5)",3,none,none,0,0,1
+stampede,models,"(1, 1)",3,1|1|both,none,0,0,1
+stampede,models,"(1, 2)",3,1|2|both,none,0,0,1
+stampede,models,"(1, 5)",3,1|5|both,none,0,0,0
+stampede,models,"(2, 0.1)",3,none,none,0,0,0
+stampede,models,"(2, 0.25)",3,2|0.25|both,none,0,0,0
+stampede,models,"(2, 0.5)",3,none,none,0,0,1
+stampede,models,"(2, 1)",3,none,none,0,0,2
+stampede,models,"(2, 2)",3,2|2|both,none,0,0,0
+stampede,models,"(2, 5)",3,2|5|both,none,0,0,0

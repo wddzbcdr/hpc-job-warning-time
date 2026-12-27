@@ -1,0 +1,24 @@
+job runs 859 | duplicate job id + start 0 | no node list 3 | node ids >= 1000 only 0
+with a labelled node 782 | every node labelled around the end (the paper's 515) 516 | new label onset within -15..+135 min (the 600) 600
+labelled node but not in the 600: 182 | already anomalous 30 min before on every labelled node 14 | of them raw onset 45..360 min 9 | never within a day 6 | raw onset in -15..45 on an unlabelled node 150
+failing node found by the raw check 819 | and heartbeat lost before the end 754
+{'silent node': 754, 'bad check, node alive or no heartbeat': 65, 'no failing node found': 40}
+all NODE_FAIL job runs                                                                 jobs  859  incidents  216
+ended in the test period (January 2021 to September 2022)                              jobs  636  incidents  166
+  a failing node is identified by the raw check                                        jobs  606  incidents  145
+  that node has a public label                                                         jobs  540  incidents  125
+  the week is kept by the replay                                                       jobs  324  incidents  103
+  X= 5: the job had run for X min before the node was lost                             jobs  241  incidents   79
+  X= 5: an alert was possible X to 90 min before the loss                              jobs  149  incidents   69
+  X= 5: an alert was possible X min to 24 h before the loss                            jobs  151  incidents   71
+  X=15: the job had run for X min before the node was lost                             jobs  164  incidents   68
+  X=15: an alert was possible X to 90 min before the loss                              jobs  130  incidents   60
+  X=15: an alert was possible X min to 24 h before the loss                            jobs  132  incidents   62
+  X=30: the job had run for X min before the node was lost                             jobs  129  incidents   62
+  X=30: an alert was possible X to 90 min before the loss                              jobs  121  incidents   58
+  X=30: an alert was possible X min to 24 h before the loss                            jobs  123  incidents   60
+  X=60: the job had run for X min before the node was lost                             jobs  116  incidents   57
+  X=60: an alert was possible X to 90 min before the loss                              jobs  110  incidents   54
+  X=60: an alert was possible X min to 24 h before the loss                            jobs  112  incidents   56
+the earlier 138: any labelled node, 30 to 90 min before the RECORDED end               jobs  138  incidents   68
+overlap of the 138 with the X=30 set measured to the last sign of life: 121 of 121

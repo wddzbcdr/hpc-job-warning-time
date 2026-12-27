@@ -1,0 +1,57 @@
+mira: jobs 842, incidents 739, first part 438, last part 301
+share of events that hit a job 0.023, recall ratio needed 41.64, break-even precision 0.0332
+ lead  jobs  incidents    lo    hi  work
+    5 0.916      0.930 0.911 0.947 0.983
+   15 0.814      0.834 0.807 0.861 0.952
+   30 0.732      0.759 0.729 0.790 0.910
+   60 0.603      0.632 0.598 0.668 0.836
+system  budget  candidates             standard          pick  hits  later_incidents  later_net
+  mira    0.10         135               events  00061010 c=1     0                0          0
+  mira    0.10         135 jobs, limit per rule 00010010 c=30     1                0          0
+  mira    0.10         135         jobs, gate 1          none     0                0          0
+  mira    0.10         135  jobs, gates 1 and 2          none     0                0          0
+  mira    0.25         147               events  00061010 c=1     0                0          0
+  mira    0.25         147 jobs, limit per rule 00080013 c=30     3                0    -102698
+  mira    0.25         147         jobs, gate 1 00080013 c=30     3                0    -102698
+  mira    0.25         147  jobs, gates 1 and 2          none     0                0          0
+  mira    0.50         149               events  00061010 c=1     0                0          0
+  mira    0.50         149 jobs, limit per rule 00080013 c=30     3                0    -102698
+  mira    0.50         149         jobs, gate 1 00080013 c=30     3                0    -102698
+  mira    0.50         149  jobs, gates 1 and 2          none     0                0          0
+  mira    1.00         150               events  00061010 c=1     0                0          0
+  mira    1.00         150 jobs, limit per rule 00080013 c=30     3                0    -102698
+  mira    1.00         150         jobs, gate 1 00080013 c=30     3                0    -102698
+  mira    1.00         150  jobs, gates 1 and 2          none     0                0          0
+  mira    2.00         160               events  00061010 c=1     0                0          0
+  mira    2.00         160 jobs, limit per rule 00080013 c=30     3                0    -102698
+  mira    2.00         160         jobs, gate 1 00080013 c=30     3                0    -102698
+  mira    2.00         160  jobs, gates 1 and 2          none     0                0          0
+  mira    5.00         162               events  00061010 c=1     0                0          0
+  mira    5.00         162 jobs, limit per rule 00080013 c=30     3                0    -102698
+  mira    5.00         162         jobs, gate 1 00080013 c=30     3                0    -102698
+  mira    5.00         162  jobs, gates 1 and 2          none     0                0          0
+verdict
+not proven      142
+not worth it     20
+               hits  jobs  expected       p  notifications       saved  saved_low   saved_high         spent  gate1  gate2       verdict
+name                                                                                                                                    
+00080013 c=30     3     3    0.0072  0.0000            170  17362.0140  1591.3029  144712.2124  4.382465e+04   True  False    not proven
+00080013 c=10     3     3    0.0078  0.0000            340  16707.9811  1696.7372  143451.3420  1.936632e+05   True  False  not worth it
+00010010 c=10     1     1    0.0020  0.0020             36   1598.8933    82.0125  125393.1822  1.082072e+04  False  False    not proven
+00010010 c=3      1     1    0.0020  0.0020             41   1598.8933    82.0125  125393.1822  1.152123e+04  False  False    not proven
+00010010 c=1      1     1    0.0026  0.0026             82   1598.8933    82.0125  125393.1822  3.647151e+04  False  False    not proven
+00010010 c=30     1     1    0.0033  0.0032             28    718.5511    36.8569  124572.4779  3.123883e+03  False  False    not proven
+0008003B c=1      1     1    0.0098  0.0097           1644    568.2311    29.1464  124436.0114  2.177126e+06  False  False  not worth it
+00040108 c=10     2     2    0.1822  0.0147           1730   4406.1117   777.1254  128013.3150  1.510774e+06  False  False  not worth it
+00040108 c=3      2     2    0.1924  0.0163           2146   4255.2897   524.0432  127933.0214  1.954043e+06  False  False  not worth it
+00040108 c=30     1     1    0.0298  0.0294           1519   3176.2014   162.9178  126957.0065  1.288984e+06  False  False  not worth it
+00040127 c=1      1     1    0.1131  0.1069            612   3432.6578   176.0723  127222.7450  1.096927e+05  False  False    not proven
+false deployments, alerts without information
+        limit per rule  gate 1  gates 1 and 2
+budget                                       
+0.10              0.06     0.0            0.0
+0.25              0.09     0.0            0.0
+0.50              0.09     0.0            0.0
+1.00              0.09     0.0            0.0
+2.00              0.18     0.0            0.0
+5.00              0.21     0.0            0.0

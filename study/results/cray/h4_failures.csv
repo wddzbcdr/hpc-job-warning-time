@@ -1,0 +1,32 @@
+node,T,kinds,text,near,day,S,how,lag,inc
+c6-3c0s5n0,1451663943.006368,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c6-3c0s5n0 considered dead, last heartbeat deaddead, suicide",1,01-01,,no console,,0
+c4-2c1s10n3,1451680012.862374,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-2c1s10n3 considered dead, last heartbeat deaddead, suicide",1,01-01,,no console,,1
+c4-3c1s7n3,1451718488.892054,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-3c1s7n3 considered dead, last heartbeat deaddead, suicide",1,01-02,1451718484.892953,panic,3.999101161956787,2
+c6-2c1s7n2,1451736006.249384,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c6-2c1s7n2 considered dead, last heartbeat deaddead, suicide",1,01-02,1451736000.706485,panic,5.542898893356323,3
+c0-1c0s13n2,1451767098.105964,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c0-1c0s13n2 considered dead, last heartbeat deaddead, suicide",1,01-02,1451767095.741519,panic,2.3644449710845947,4
+c4-2c1s10n3,1451776918.932863,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-2c1s10n3 considered dead, last heartbeat deaddead, suicide",1,01-02,1451776913.251806,panic,5.681056976318359,5
+c7-2c1s6n2,1451978866.964341,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c7-2c1s6n2 considered dead, last heartbeat deaddead, suicide",1,01-05,1451978864.518048,panic,2.4462928771972656,6
+c6-3c0s5n0,1452117684.622341,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c6-3c0s5n0 considered dead, last heartbeat deaddead, suicide",1,01-06,1452117679.243414,no panic,5.378926992416382,7
+c5-1c0s15n1,1452223052.802412,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c5-1c0s15n1 considered dead, last CPU heartbeat 00000000",2,01-08,1452185716.209793,no panic,37336.59261894226,8
+c2-0c1s5n0,1452223056.733129,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c2-0c1s5n0 considered dead, last CPU heartbeat 00000000",2,01-08,1452185716.217141,no panic,37340.515988111496,8
+c1-2c1s4n0,1453267082.303247,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c1-2c1s4n0 considered dead, last heartbeat 0035313d, STONITH is on",1,01-20,1453267052.08292,no panic,30.220326900482178,9
+c5-1c1s13n3,1453463188.30978,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c5-1c1s13n3 considered dead, last heartbeat deaddead, suicide",1,01-22,1453463183.632645,panic,4.677134990692139,10
+c4-2c1s10n1,1453609287.859622,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-2c1s10n1 considered dead, last heartbeat deaddead, suicide",1,01-24,1453609282.079579,panic,5.780042886734009,11
+c7-3c1s15n2,1453619743.834931,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c7-3c1s15n2 considered dead, last heartbeat deaddead, suicide",1,01-24,1453619740.210622,no panic,3.6243088245391846,12
+c6-2c1s7n1,1453672987.849294,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c6-2c1s7n1 considered dead, last heartbeat deaddead, suicide",1,01-24,1453672985.708368,panic,2.140925884246826,13
+c4-1c0s12n0,1453935352.621056,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c0s12n0 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935346.258246,panic,6.362810134887695,14
+c4-1c1s3n2,1453935369.113803,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c1s3n2 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935363.488493,panic,5.625309944152832,14
+c4-1c0s15n3,1453935370.196512,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c0s15n3 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935368.70595,panic,1.4905619621276855,14
+c4-1c0s13n2,1453935371.51634,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c0s13n2 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935369.747806,panic,1.7685339450836182,14
+c4-1c0s14n0,1453935375.168893,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c0s14n0 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935369.427952,panic,5.740941047668457,14
+c4-1c0s11n2,1453935383.150623,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c0s11n2 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935381.734258,panic,1.416365146636963,14
+c4-1c0s15n1,1453935388.194822,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c0s15n1 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935385.199221,panic,2.995601177215576,14
+c4-1c1s0n3,1453935391.31882,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c1s0n3 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935386.909825,panic,4.408994913101196,14
+c4-1c0s12n2,1453935394.650151,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c0s12n2 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935391.191667,panic,3.458483934402466,14
+c4-1c0s11n1,1453935401.152147,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c0s11n1 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935394.374776,panic,6.777371168136597,14
+c4-1c1s2n1,1453935404.049593,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c1s2n1 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935401.94855,panic,2.1010429859161377,14
+c4-1c1s0n0,1453935409.413061,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c1s0n0 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935402.177556,panic,7.235504865646362,14
+c4-1c0s13n1,1453935413.529796,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c0s13n1 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935406.897383,panic,6.632412910461426,14
+c4-1c1s2n0,1453935416.119758,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c1s2n0 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935412.847254,panic,3.2725038528442383,14
+c4-1c1s0n2,1453935421.314549,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c4-1c1s0n2 considered dead, last heartbeat deaddead, suicide",15,01-27,1453935414.893743,panic,6.420805931091309,14
+c7-1c0s11n3,1453954439.109716,"ec_heartbeat_stop,ec_node_failed,ec_node_unavailable","node c7-1c0s11n3 considered dead, last heartbeat 0011fc0f, STONITH is on",1,01-28,1453954278.691654,no panic,160.41806197166443,15

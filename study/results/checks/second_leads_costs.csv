@@ -1,0 +1,504 @@
+topic,system,quantity,first,second,tolerance,equal
+delay,marconi100,incidents with a dated end,149.0,149.0,1e-09,True
+delay,marconi100,median delay of the end (minutes),8.466666666666667,8.466666666666667,0.02,True
+delay,marconi100,share of incidents with the end 5 minutes late or more,0.9932885906040269,0.9932885906040269,0.003355704697986577,True
+delay,marconi100,share of incidents with the end 15 minutes late or more,0.0604026845637583,0.06040268456375839,0.003355704697986577,True
+delay,marconi100,share of incidents with the end 60 minutes late or more,0.0,0.0,0.003355704697986577,True
+delay,marconi100,incidents with a dated label,149.0,149.0,1e-09,True
+delay,marconi100,median delay of the label (minutes),18.53333333333333,18.53,0.02,True
+delay,marconi100,share of incidents with the label 5 minutes late or more,0.9932885906040269,0.9932885906040269,0.003355704697986577,True
+delay,marconi100,share of incidents with the label 15 minutes late or more,0.7516778523489933,0.7516778523489933,0.003355704697986577,True
+delay,marconi100,share of incidents with the label 60 minutes late or more,0.0,0.0,0.003355704697986577,True
+reached,marconi100,share reached 5 minutes before the loss,0.7139024766964004,0.7139024766964004,0.0015,True
+reached,marconi100,share reached 15 minutes before the loss,0.6041202050402568,0.6041202050402568,0.0015,True
+reached,marconi100,share reached 30 minutes before the loss,0.5434567158788742,0.5434567158788742,0.0015,True
+reached,marconi100,share reached 60 minutes before the loss,0.479128738908922,0.479128738908922,0.0015,True
+reached,marconi100,share reached 5 minutes before the end,0.0,0.0,0.0015,True
+reached,marconi100,share reached 15 minutes before the end,0.6220378917888197,0.6211989656143231,0.0015,True
+reached,marconi100,share reached 30 minutes before the end,0.533949961563678,0.533949961563678,0.0015,True
+reached,marconi100,share reached 60 minutes before the end,0.5016800326198494,0.5016800326198494,0.0015,True
+reached,marconi100,share reached 5 minutes before the label,0.0067114093959731,0.006711409395973154,0.0015,True
+reached,marconi100,share reached 15 minutes before the label,0.1381819710077459,0.13818197100774593,0.0015,True
+reached,marconi100,share reached 30 minutes before the label,0.5809665723672969,0.5809665723672969,0.0015,True
+reached,marconi100,share reached 60 minutes before the label,0.510576636218816,0.510576636218816,0.0015,True
+delay,mira,incidents with a dated end,760.0,760.0,1e-09,True
+delay,mira,median delay of the end (minutes),1.5007208083135386,1.5166666666666666,0.02,True
+delay,mira,share of incidents with the end 5 minutes late or more,0.1342105263157894,0.13421052631578947,0.0006578947368421052,True
+delay,mira,share of incidents with the end 15 minutes late or more,0.1171052631578947,0.11710526315789474,0.0006578947368421052,True
+delay,mira,share of incidents with the end 60 minutes late or more,0.0828947368421052,0.08289473684210526,0.0006578947368421052,True
+reached,mira,share reached 5 minutes before the loss,0.6913261441444802,0.6913261441444802,0.0015,True
+reached,mira,share reached 15 minutes before the loss,0.8007101790399752,0.8007101790399752,0.0015,True
+reached,mira,share reached 30 minutes before the loss,0.7558275008805567,0.7558275008805567,0.0015,True
+reached,mira,share reached 60 minutes before the loss,0.6264421345490955,0.6264421345490955,0.0015,True
+reached,mira,share reached 5 minutes before the end,0.550669372365043,0.550669372365043,0.0015,True
+reached,mira,share reached 15 minutes before the end,0.7108018763918593,0.7108018763918593,0.0015,True
+reached,mira,share reached 30 minutes before the end,0.6701003241240931,0.6701003241240931,0.0015,True
+reached,mira,share reached 60 minutes before the end,0.577726026096145,0.577726026096145,0.0015,True
+delay,theta,incidents with a dated end,462.0,462.0,1e-09,True
+delay,theta,median delay of the end (minutes),3.675,3.675,0.02,True
+delay,theta,share of incidents with the end 5 minutes late or more,0.4891774891774891,0.48917748917748916,0.0010822510822510823,True
+delay,theta,share of incidents with the end 15 minutes late or more,0.4134199134199134,0.4134199134199134,0.0010822510822510823,True
+delay,theta,share of incidents with the end 60 minutes late or more,0.3441558441558441,0.34415584415584416,0.0010822510822510823,True
+reached,theta,share reached 5 minutes before the loss,0.4718614718614718,0.47186147186147187,0.0015,True
+reached,theta,share reached 15 minutes before the loss,0.7683982683982684,0.7683982683982684,0.0015,True
+reached,theta,share reached 30 minutes before the loss,0.8008658008658008,0.8008658008658008,0.0015,True
+reached,theta,share reached 60 minutes before the loss,0.7002164502164502,0.7002164502164502,0.0015,True
+reached,theta,share reached 5 minutes before the end,0.2186147186147186,0.21861471861471862,0.0015,True
+reached,theta,share reached 15 minutes before the end,0.4231601731601732,0.4231601731601732,0.0015,True
+reached,theta,share reached 30 minutes before the end,0.4632034632034632,0.46320346320346323,0.0015,True
+reached,theta,share reached 60 minutes before the end,0.435064935064935,0.43506493506493504,0.0015,True
+delay,intrepid,incidents with a dated end,62.0,62.0,1e-09,True
+delay,intrepid,median delay of the end (minutes),2.012945725023746,2.0166666666666666,0.02,True
+delay,intrepid,share of incidents with the end 5 minutes late or more,0.1451612903225806,0.14516129032258066,0.008064516129032258,True
+delay,intrepid,share of incidents with the end 15 minutes late or more,0.1129032258064516,0.11290322580645161,0.008064516129032258,True
+delay,intrepid,share of incidents with the end 60 minutes late or more,0.0967741935483871,0.0967741935483871,0.008064516129032258,True
+schedule,marconi100,"best interval, 0.1 of the memory, partner (hours; -1 = none)",16.0,16.0,1e-09,True
+schedule,marconi100,"no checkpoint, 0.1 of the memory, partner: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"no checkpoint, 0.1 of the memory, partner: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"every hour, 0.1 of the memory, partner: checkpoints (% of node-hours)",0.7805688310684885,0.7805688310684885,1e-09,True
+schedule,marconi100,"every hour, 0.1 of the memory, partner: lost work (% of node-hours)",0.0088670486962375,0.008867048696237565,1e-09,True
+schedule,marconi100,"best single interval, 0.1 of the memory, partner: checkpoints (% of node-hours)",0.0232571037317122,0.023257103731712258,1e-09,True
+schedule,marconi100,"best single interval, 0.1 of the memory, partner: lost work (% of node-hours)",0.0879933824215269,0.08799338242152699,1e-09,True
+schedule,marconi100,"perfect warnings, 0.1 of the memory, partner: checkpoints (% of node-hours)",0.0001385020681073,0.00013850206810737094,1e-09,True
+schedule,marconi100,"perfect warnings, 0.1 of the memory, partner: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 0.1 of the memory, partner: checkpoints (% of node-hours)",0.0003956518626374,0.0003956518626374291,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 0.1 of the memory, partner: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 0.1 of the memory, partner: checkpoints (% of node-hours)",0.006520170499738,0.006520170499738082,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 0.1 of the memory, partner: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 0.1 of the memory, partner: checkpoints (% of node-hours)",9.891296565935728e-05,9.891296565935728e-05,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 0.1 of the memory, partner: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 0.1 of the memory, partner: checkpoints (% of node-hours)",0.0233956057998196,0.023395605799819627,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 0.1 of the memory, partner: lost work (% of node-hours)",0.0048118608265291,0.004811860826529178,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 0.1 of the memory, partner: checkpoints (% of node-hours)",0.0236527555943496,0.023652755594349685,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 0.1 of the memory, partner: lost work (% of node-hours)",0.0547207737835278,0.05472077378352786,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 0.1 of the memory, partner: checkpoints (% of node-hours)",0.0297772742314503,0.02977727423145034,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 0.1 of the memory, partner: lost work (% of node-hours)",0.0547207737835278,0.05472077378352786,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 0.1 of the memory, partner: checkpoints (% of node-hours)",0.0233560166973716,0.023356016697371612,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 0.1 of the memory, partner: lost work (% of node-hours)",0.0796752302620271,0.0796752302620272,1e-09,True
+pays,marconi100,"precision that pays without, 0.1 of the memory, partner (%)",0.4054281786545834,0.4054281786545834,1e-09,True
+pays,marconi100,"precision that pays with a schedule, 0.1 of the memory, partner (%)",0.5914995122195222,0.5914995122195222,1e-09,True
+schedule,marconi100,"best interval, 0.1 of the memory, shared (hours; -1 = none)",16.0,16.0,1e-09,True
+schedule,marconi100,"no checkpoint, 0.1 of the memory, shared: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"no checkpoint, 0.1 of the memory, shared: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"every hour, 0.1 of the memory, shared: checkpoints (% of node-hours)",0.6814161470263999,0.6814161470264,1e-09,True
+schedule,marconi100,"every hour, 0.1 of the memory, shared: lost work (% of node-hours)",0.0088670486962375,0.008867048696237565,1e-09,True
+schedule,marconi100,"best single interval, 0.1 of the memory, shared: checkpoints (% of node-hours)",0.0212166238020925,0.02121662380209251,1e-09,True
+schedule,marconi100,"best single interval, 0.1 of the memory, shared: lost work (% of node-hours)",0.0879933824215269,0.08799338242152699,1e-09,True
+schedule,marconi100,"perfect warnings, 0.1 of the memory, shared: checkpoints (% of node-hours)",0.0001956794015818,0.00019567940158183667,1e-09,True
+schedule,marconi100,"perfect warnings, 0.1 of the memory, shared: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 0.1 of the memory, shared: checkpoints (% of node-hours)",0.0010330624902495,0.001033062490249574,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 0.1 of the memory, shared: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 0.1 of the memory, shared: checkpoints (% of node-hours)",0.0182192956233526,0.018219295623352682,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 0.1 of the memory, shared: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 0.1 of the memory, shared: checkpoints (% of node-hours)",0.0002582656225623,0.0002582656225623935,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 0.1 of the memory, shared: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 0.1 of the memory, shared: checkpoints (% of node-hours)",0.0214123032036743,0.021412303203674345,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 0.1 of the memory, shared: lost work (% of node-hours)",0.0048118608265291,0.004811860826529178,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 0.1 of the memory, shared: checkpoints (% of node-hours)",0.022249686292342,0.022249686292342082,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 0.1 of the memory, shared: lost work (% of node-hours)",0.0547207737835278,0.05472077378352786,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 0.1 of the memory, shared: checkpoints (% of node-hours)",0.0394359194254451,0.03943591942544519,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 0.1 of the memory, shared: lost work (% of node-hours)",0.0547207737835278,0.05472077378352786,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 0.1 of the memory, shared: checkpoints (% of node-hours)",0.0214748894246549,0.021474889424654905,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 0.1 of the memory, shared: lost work (% of node-hours)",0.0796752302620271,0.0796752302620272,1e-09,True
+pays,marconi100,"precision that pays without, 0.1 of the memory, shared (%)",1.040236212599867,1.0402362125998672,1e-09,True
+pays,marconi100,"precision that pays with a schedule, 0.1 of the memory, shared (%)",1.517652804469043,1.517652804469043,1e-09,True
+schedule,marconi100,"best interval, 0.1 of the memory, local (hours; -1 = none)",16.0,16.0,1e-09,True
+schedule,marconi100,"no checkpoint, 0.1 of the memory, local: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"no checkpoint, 0.1 of the memory, local: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"every hour, 0.1 of the memory, local: checkpoints (% of node-hours)",0.3902844155342442,0.39028441553424426,1e-09,True
+schedule,marconi100,"every hour, 0.1 of the memory, local: lost work (% of node-hours)",0.0088670486962375,0.008867048696237565,1e-09,True
+schedule,marconi100,"best single interval, 0.1 of the memory, local: checkpoints (% of node-hours)",0.0116285518658561,0.011628551865856129,1e-09,True
+schedule,marconi100,"best single interval, 0.1 of the memory, local: lost work (% of node-hours)",0.0879933824215269,0.08799338242152699,1e-09,True
+schedule,marconi100,"perfect warnings, 0.1 of the memory, local: checkpoints (% of node-hours)",6.925103405368547e-05,6.925103405368547e-05,1e-09,True
+schedule,marconi100,"perfect warnings, 0.1 of the memory, local: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 0.1 of the memory, local: checkpoints (% of node-hours)",0.0001978259313187,0.00019782593131871455,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 0.1 of the memory, local: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 0.1 of the memory, local: checkpoints (% of node-hours)",0.003260085249869,0.003260085249869041,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 0.1 of the memory, local: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 0.1 of the memory, local: checkpoints (% of node-hours)",4.945648282967864e-05,4.945648282967864e-05,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 0.1 of the memory, local: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 0.1 of the memory, local: checkpoints (% of node-hours)",0.0116978028999098,0.011697802899909814,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 0.1 of the memory, local: lost work (% of node-hours)",0.0048118608265291,0.004811860826529178,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 0.1 of the memory, local: checkpoints (% of node-hours)",0.0118263777971748,0.011826377797174843,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 0.1 of the memory, local: lost work (% of node-hours)",0.0547207737835278,0.05472077378352786,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 0.1 of the memory, local: checkpoints (% of node-hours)",0.0148886371157251,0.01488863711572517,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 0.1 of the memory, local: lost work (% of node-hours)",0.0547207737835278,0.05472077378352786,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 0.1 of the memory, local: checkpoints (% of node-hours)",0.0116780083486858,0.011678008348685806,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 0.1 of the memory, local: lost work (% of node-hours)",0.0796752302620271,0.0796752302620272,1e-09,True
+pays,marconi100,"precision that pays without, 0.1 of the memory, local (%)",0.2027140893272917,0.2027140893272917,1e-09,True
+pays,marconi100,"precision that pays with a schedule, 0.1 of the memory, local (%)",0.3834781426239387,0.3834781426239387,1e-09,True
+schedule,marconi100,"best interval, 0.3 of the memory, partner (hours; -1 = none)",-1.0,-1.0,1e-09,True
+schedule,marconi100,"no checkpoint, 0.3 of the memory, partner: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"no checkpoint, 0.3 of the memory, partner: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"every hour, 0.3 of the memory, partner: checkpoints (% of node-hours)",2.3417064932054656,2.3417064932054656,1e-09,True
+schedule,marconi100,"every hour, 0.3 of the memory, partner: lost work (% of node-hours)",0.0088900471946317,0.008890047194631778,1e-09,True
+schedule,marconi100,"best single interval, 0.3 of the memory, partner: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"best single interval, 0.3 of the memory, partner: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"perfect warnings, 0.3 of the memory, partner: checkpoints (% of node-hours)",0.0004155062043221,0.0004155062043221128,1e-09,True
+schedule,marconi100,"perfect warnings, 0.3 of the memory, partner: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 0.3 of the memory, partner: checkpoints (% of node-hours)",0.0011869555879122,0.0011869555879122876,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 0.3 of the memory, partner: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 0.3 of the memory, partner: checkpoints (% of node-hours)",0.0195605114992142,0.019560511499214252,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 0.3 of the memory, partner: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 0.3 of the memory, partner: checkpoints (% of node-hours)",0.000296738896978,0.0002967388969780719,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 0.3 of the memory, partner: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 0.3 of the memory, partner: checkpoints (% of node-hours)",0.0004155062043221,0.0004155062043221128,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 0.3 of the memory, partner: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 0.3 of the memory, partner: checkpoints (% of node-hours)",0.0011869555879122,0.0011869555879122876,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 0.3 of the memory, partner: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 0.3 of the memory, partner: checkpoints (% of node-hours)",0.0195605114992142,0.019560511499214252,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 0.3 of the memory, partner: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 0.3 of the memory, partner: checkpoints (% of node-hours)",0.000296738896978,0.0002967388969780719,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 0.3 of the memory, partner: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+pays,marconi100,"precision that pays without, 0.3 of the memory, partner (%)",1.2162845359637502,1.2162845359637502,1e-09,True
+pays,marconi100,"precision that pays with a schedule, 0.3 of the memory, partner (%)",1.2162845359637502,1.2162845359637502,1e-09,True
+schedule,marconi100,"best interval, 0.3 of the memory, shared (hours; -1 = none)",-1.0,-1.0,1e-09,True
+schedule,marconi100,"no checkpoint, 0.3 of the memory, shared: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"no checkpoint, 0.3 of the memory, shared: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"every hour, 0.3 of the memory, shared: checkpoints (% of node-hours)",2.0442484410792003,2.0442484410792003,1e-09,True
+schedule,marconi100,"every hour, 0.3 of the memory, shared: lost work (% of node-hours)",0.0088670486962375,0.008867048696237565,1e-09,True
+schedule,marconi100,"best single interval, 0.3 of the memory, shared: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"best single interval, 0.3 of the memory, shared: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"perfect warnings, 0.3 of the memory, shared: checkpoints (% of node-hours)",0.0005870382047455,0.0005870382047455103,1e-09,True
+schedule,marconi100,"perfect warnings, 0.3 of the memory, shared: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 0.3 of the memory, shared: checkpoints (% of node-hours)",0.0030991874707487,0.003099187470748721,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 0.3 of the memory, shared: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 0.3 of the memory, shared: checkpoints (% of node-hours)",0.054657886870058,0.05465788687005802,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 0.3 of the memory, shared: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 0.3 of the memory, shared: checkpoints (% of node-hours)",0.0007747968676871,0.0007747968676871803,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 0.3 of the memory, shared: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 0.3 of the memory, shared: checkpoints (% of node-hours)",0.0005870382047455,0.0005870382047455103,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 0.3 of the memory, shared: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 0.3 of the memory, shared: checkpoints (% of node-hours)",0.0030991874707487,0.003099187470748721,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 0.3 of the memory, shared: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 0.3 of the memory, shared: checkpoints (% of node-hours)",0.054657886870058,0.05465788687005802,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 0.3 of the memory, shared: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 0.3 of the memory, shared: checkpoints (% of node-hours)",0.0007747968676871,0.0007747968676871803,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 0.3 of the memory, shared: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+pays,marconi100,"precision that pays without, 0.3 of the memory, shared (%)",3.1207086377996003,3.1207086377996,1e-09,True
+pays,marconi100,"precision that pays with a schedule, 0.3 of the memory, shared (%)",3.1207086377996003,3.1207086377996,1e-09,True
+schedule,marconi100,"best interval, 0.3 of the memory, local (hours; -1 = none)",16.0,16.0,1e-09,True
+schedule,marconi100,"no checkpoint, 0.3 of the memory, local: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"no checkpoint, 0.3 of the memory, local: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"every hour, 0.3 of the memory, local: checkpoints (% of node-hours)",1.1708532466027328,1.1708532466027328,1e-09,True
+schedule,marconi100,"every hour, 0.3 of the memory, local: lost work (% of node-hours)",0.0088670486962375,0.008867048696237565,1e-09,True
+schedule,marconi100,"best single interval, 0.3 of the memory, local: checkpoints (% of node-hours)",0.0348856555975683,0.034885655597568385,1e-09,True
+schedule,marconi100,"best single interval, 0.3 of the memory, local: lost work (% of node-hours)",0.0879933824215269,0.08799338242152699,1e-09,True
+schedule,marconi100,"perfect warnings, 0.3 of the memory, local: checkpoints (% of node-hours)",0.000207753102161,0.0002077531021610564,1e-09,True
+schedule,marconi100,"perfect warnings, 0.3 of the memory, local: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 0.3 of the memory, local: checkpoints (% of node-hours)",0.0005934777939561,0.0005934777939561438,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 0.3 of the memory, local: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 0.3 of the memory, local: checkpoints (% of node-hours)",0.0097802557496071,0.009780255749607126,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 0.3 of the memory, local: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 0.3 of the memory, local: checkpoints (% of node-hours)",0.000148369448489,0.00014836944848903595,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 0.3 of the memory, local: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 0.3 of the memory, local: checkpoints (% of node-hours)",0.0350934086997294,0.03509340869972944,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 0.3 of the memory, local: lost work (% of node-hours)",0.0048118608265291,0.004811860826529178,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 0.3 of the memory, local: checkpoints (% of node-hours)",0.0354791333915245,0.035479133391524524,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 0.3 of the memory, local: lost work (% of node-hours)",0.0547207737835278,0.05472077378352786,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 0.3 of the memory, local: checkpoints (% of node-hours)",0.0446659113471755,0.04466591134717551,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 0.3 of the memory, local: lost work (% of node-hours)",0.0547207737835278,0.05472077378352786,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 0.3 of the memory, local: checkpoints (% of node-hours)",0.0350340250460574,0.035034025046057425,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 0.3 of the memory, local: lost work (% of node-hours)",0.0796752302620271,0.0796752302620272,1e-09,True
+pays,marconi100,"precision that pays without, 0.3 of the memory, local (%)",0.6081422679818751,0.6081422679818751,1e-09,True
+pays,marconi100,"precision that pays with a schedule, 0.3 of the memory, local (%)",0.8872492683292833,0.8872492683292833,1e-09,True
+schedule,marconi100,"best interval, 1 of the memory, partner (hours; -1 = none)",-1.0,-1.0,1e-09,True
+schedule,marconi100,"no checkpoint, 1 of the memory, partner: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"no checkpoint, 1 of the memory, partner: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"every hour, 1 of the memory, partner: checkpoints (% of node-hours)",7.805688310684883,7.805688310684885,1e-09,True
+schedule,marconi100,"every hour, 1 of the memory, partner: lost work (% of node-hours)",0.0089820411882086,0.008982041188208629,1e-09,True
+schedule,marconi100,"best single interval, 1 of the memory, partner: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"best single interval, 1 of the memory, partner: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"perfect warnings, 1 of the memory, partner: checkpoints (% of node-hours)",0.0013850206810737,0.0013850206810737092,1e-09,True
+schedule,marconi100,"perfect warnings, 1 of the memory, partner: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 1 of the memory, partner: checkpoints (% of node-hours)",0.0039565186263742,0.003956518626374292,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 1 of the memory, partner: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 1 of the memory, partner: checkpoints (% of node-hours)",0.0652017049973808,0.06520170499738083,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 1 of the memory, partner: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 1 of the memory, partner: checkpoints (% of node-hours)",0.0009891296565935,0.000989129656593573,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 1 of the memory, partner: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 1 of the memory, partner: checkpoints (% of node-hours)",0.0013850206810737,0.0013850206810737092,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 1 of the memory, partner: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 1 of the memory, partner: checkpoints (% of node-hours)",0.0039565186263742,0.003956518626374292,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 1 of the memory, partner: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 1 of the memory, partner: checkpoints (% of node-hours)",0.0652017049973808,0.06520170499738083,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 1 of the memory, partner: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 1 of the memory, partner: checkpoints (% of node-hours)",0.0009891296565935,0.000989129656593573,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 1 of the memory, partner: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+pays,marconi100,"precision that pays without, 1 of the memory, partner (%)",4.054281786545833,4.054281786545834,1e-09,True
+pays,marconi100,"precision that pays with a schedule, 1 of the memory, partner (%)",4.054281786545833,4.054281786545834,1e-09,True
+schedule,marconi100,"best interval, 1 of the memory, shared (hours; -1 = none)",-1.0,-1.0,1e-09,True
+schedule,marconi100,"no checkpoint, 1 of the memory, shared: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"no checkpoint, 1 of the memory, shared: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"every hour, 1 of the memory, shared: checkpoints (% of node-hours)",6.814161470264,6.8141614702640005,1e-09,True
+schedule,marconi100,"every hour, 1 of the memory, shared: lost work (% of node-hours)",0.0089015464438288,0.008901546443828885,1e-09,True
+schedule,marconi100,"best single interval, 1 of the memory, shared: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"best single interval, 1 of the memory, shared: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"perfect warnings, 1 of the memory, shared: checkpoints (% of node-hours)",0.0019567940158183,0.001956794015818367,1e-09,True
+schedule,marconi100,"perfect warnings, 1 of the memory, shared: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 1 of the memory, shared: checkpoints (% of node-hours)",0.0103306249024957,0.010330624902495736,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 1 of the memory, shared: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 1 of the memory, shared: checkpoints (% of node-hours)",0.1821929562335267,0.18219295623352674,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 1 of the memory, shared: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 1 of the memory, shared: checkpoints (% of node-hours)",0.0025826562256239,0.002582656225623934,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 1 of the memory, shared: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 1 of the memory, shared: checkpoints (% of node-hours)",0.0019567940158183,0.001956794015818367,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 1 of the memory, shared: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 1 of the memory, shared: checkpoints (% of node-hours)",0.0103306249024957,0.010330624902495736,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 1 of the memory, shared: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 1 of the memory, shared: checkpoints (% of node-hours)",0.1821929562335267,0.18219295623352674,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 1 of the memory, shared: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 1 of the memory, shared: checkpoints (% of node-hours)",0.0025826562256239,0.002582656225623934,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 1 of the memory, shared: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+pays,marconi100,"precision that pays without, 1 of the memory, shared (%)",10.402362125998668,10.402362125998668,1e-09,True
+pays,marconi100,"precision that pays with a schedule, 1 of the memory, shared (%)",10.402362125998668,10.402362125998668,1e-09,True
+schedule,marconi100,"best interval, 1 of the memory, local (hours; -1 = none)",-1.0,-1.0,1e-09,True
+schedule,marconi100,"no checkpoint, 1 of the memory, local: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"no checkpoint, 1 of the memory, local: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"every hour, 1 of the memory, local: checkpoints (% of node-hours)",3.9028441553424416,3.9028441553424424,1e-09,True
+schedule,marconi100,"every hour, 1 of the memory, local: lost work (% of node-hours)",0.0089015464438288,0.008901546443828885,1e-09,True
+schedule,marconi100,"best single interval, 1 of the memory, local: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,marconi100,"best single interval, 1 of the memory, local: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
+schedule,marconi100,"perfect warnings, 1 of the memory, local: checkpoints (% of node-hours)",0.0006925103405368,0.0006925103405368546,1e-09,True
+schedule,marconi100,"perfect warnings, 1 of the memory, local: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 1 of the memory, local: checkpoints (% of node-hours)",0.0019782593131871,0.001978259313187146,1e-09,True
+schedule,marconi100,"warnings 0.4 0.5, 1 of the memory, local: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 1 of the memory, local: checkpoints (% of node-hours)",0.0326008524986904,0.032600852498690415,1e-09,True
+schedule,marconi100,"warnings 0.4 0.05, 1 of the memory, local: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 1 of the memory, local: checkpoints (% of node-hours)",0.0004945648282967,0.0004945648282967865,1e-09,True
+schedule,marconi100,"warnings 0.1 0.5, 1 of the memory, local: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 1 of the memory, local: checkpoints (% of node-hours)",0.0006925103405368,0.0006925103405368546,1e-09,True
+schedule,marconi100,"best interval + perfect warnings, 1 of the memory, local: lost work (% of node-hours)",0.0048118608265291,0.00481186082652922,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 1 of the memory, local: checkpoints (% of node-hours)",0.0019782593131871,0.001978259313187146,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.5, 1 of the memory, local: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 1 of the memory, local: checkpoints (% of node-hours)",0.0326008524986904,0.032600852498690415,1e-09,True
+schedule,marconi100,"best interval + warnings 0.4 0.05, 1 of the memory, local: lost work (% of node-hours)",0.0819877934797066,0.08198779347970668,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 1 of the memory, local: checkpoints (% of node-hours)",0.0004945648282967,0.0004945648282967865,1e-09,True
+schedule,marconi100,"best interval + warnings 0.1 0.5, 1 of the memory, local: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
+pays,marconi100,"precision that pays without, 1 of the memory, local (%)",2.0271408932729167,2.027140893272917,1e-09,True
+pays,marconi100,"precision that pays with a schedule, 1 of the memory, local (%)",2.0271408932729167,2.027140893272917,1e-09,True
+schedule,stampede,"best interval, 0.1 of the memory (hours; -1 = none)",1.5,1.5,1e-09,True
+schedule,stampede,"no checkpoint, 0.1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,stampede,"no checkpoint, 0.1 of the memory: lost work (% of node-hours)",0.4735867897696985,0.47358678976969854,1e-09,True
+schedule,stampede,"every hour, 0.1 of the memory: checkpoints (% of node-hours)",0.1034422021561007,0.10344220215610074,1e-09,True
+schedule,stampede,"every hour, 0.1 of the memory: lost work (% of node-hours)",0.0314662346991351,0.031466234699135114,1e-09,True
+schedule,stampede,"best single interval, 0.1 of the memory: checkpoints (% of node-hours)",0.0670422002971364,0.06704220029713649,1e-09,True
+schedule,stampede,"best single interval, 0.1 of the memory: lost work (% of node-hours)",0.0478951943653117,0.04789519436531178,1e-09,True
+schedule,stampede,"perfect warnings, 0.1 of the memory: checkpoints (% of node-hours)",0.0001848921587745,0.00018489215877454953,1e-09,True
+schedule,stampede,"perfect warnings, 0.1 of the memory: lost work (% of node-hours)",0.0172397135769939,0.017239713576993956,1e-09,True
+schedule,stampede,"warnings 0.4 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.0002438765440459,0.0002438765440459029,1e-09,True
+schedule,stampede,"warnings 0.4 0.5, 0.1 of the memory: lost work (% of node-hours)",0.2910479592926167,0.2910479592926167,1e-09,True
+schedule,stampede,"warnings 0.4 0.05, 0.1 of the memory: checkpoints (% of node-hours)",0.0033024307936953,0.003302430793695398,1e-09,True
+schedule,stampede,"warnings 0.4 0.05, 0.1 of the memory: lost work (% of node-hours)",0.2910479592926167,0.2910479592926167,1e-09,True
+schedule,stampede,"warnings 0.1 0.5, 0.1 of the memory: checkpoints (% of node-hours)",6.096913601147573e-05,6.096913601147573e-05,1e-09,True
+schedule,stampede,"warnings 0.1 0.5, 0.1 of the memory: lost work (% of node-hours)",0.427952082150428,0.42795208215042807,1e-09,True
+schedule,stampede,"best interval + perfect warnings, 0.1 of the memory: checkpoints (% of node-hours)",0.067227092455911,0.06722709245591105,1e-09,True
+schedule,stampede,"best interval + perfect warnings, 0.1 of the memory: lost work (% of node-hours)",0.0164056542918929,0.016405654291892936,1e-09,True
+schedule,stampede,"best interval + warnings 0.4 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.0672860768411824,0.0672860768411824,1e-09,True
+schedule,stampede,"best interval + warnings 0.4 0.5, 0.1 of the memory: lost work (% of node-hours)",0.0352993783359442,0.035299378335944244,1e-09,True
+schedule,stampede,"best interval + warnings 0.4 0.05, 0.1 of the memory: checkpoints (% of node-hours)",0.0703446310908318,0.07034463109083189,1e-09,True
+schedule,stampede,"best interval + warnings 0.4 0.05, 0.1 of the memory: lost work (% of node-hours)",0.0352993783359442,0.035299378335944244,1e-09,True
+schedule,stampede,"best interval + warnings 0.1 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.0671031694331479,0.06710316943314797,1e-09,True
+schedule,stampede,"best interval + warnings 0.1 0.5, 0.1 of the memory: lost work (% of node-hours)",0.0447462403579699,0.044746240357969896,1e-09,True
+pays,stampede,"precision that pays without, 0.1 of the memory (%)",0.1431050284168972,0.1431050284168973,1e-09,True
+pays,stampede,"precision that pays with a schedule, 0.1 of the memory (%)",1.4562945405566177,1.4562945405566181,1e-09,True
+schedule,stampede,"best interval, 0.3 of the memory (hours; -1 = none)",3.0,3.0,1e-09,True
+schedule,stampede,"no checkpoint, 0.3 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,stampede,"no checkpoint, 0.3 of the memory: lost work (% of node-hours)",0.4735867897696985,0.47358678976969854,1e-09,True
+schedule,stampede,"every hour, 0.3 of the memory: checkpoints (% of node-hours)",0.3103266064683022,0.3103266064683022,1e-09,True
+schedule,stampede,"every hour, 0.3 of the memory: lost work (% of node-hours)",0.0315363060238238,0.0315363060238239,1e-09,True
+schedule,stampede,"best single interval, 0.3 of the memory: checkpoints (% of node-hours)",0.0947615342157028,0.09476153421570283,1e-09,True
+schedule,stampede,"best single interval, 0.3 of the memory: lost work (% of node-hours)",0.0790040965537885,0.07900409655378855,1e-09,True
+schedule,stampede,"perfect warnings, 0.3 of the memory: checkpoints (% of node-hours)",0.0005546764763236,0.0005546764763236484,1e-09,True
+schedule,stampede,"perfect warnings, 0.3 of the memory: lost work (% of node-hours)",0.0172397135769939,0.017239713576993956,1e-09,True
+schedule,stampede,"warnings 0.4 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.0007316296321377,0.0007316296321377086,1e-09,True
+schedule,stampede,"warnings 0.4 0.5, 0.3 of the memory: lost work (% of node-hours)",0.2910479592926167,0.2910479592926167,1e-09,True
+schedule,stampede,"warnings 0.4 0.05, 0.3 of the memory: checkpoints (% of node-hours)",0.0099072923810861,0.009907292381086192,1e-09,True
+schedule,stampede,"warnings 0.4 0.05, 0.3 of the memory: lost work (% of node-hours)",0.2910479592926167,0.2910479592926167,1e-09,True
+schedule,stampede,"warnings 0.1 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.0001829074080344,0.00018290740803442716,1e-09,True
+schedule,stampede,"warnings 0.1 0.5, 0.3 of the memory: lost work (% of node-hours)",0.427952082150428,0.42795208215042807,1e-09,True
+schedule,stampede,"best interval + perfect warnings, 0.3 of the memory: checkpoints (% of node-hours)",0.0953162106920264,0.09531621069202648,1e-09,True
+schedule,stampede,"best interval + perfect warnings, 0.3 of the memory: lost work (% of node-hours)",0.0167032392172565,0.016703239217256544,1e-09,True
+schedule,stampede,"best interval + warnings 0.4 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.0954931638478405,0.09549316384784054,1e-09,True
+schedule,stampede,"best interval + warnings 0.4 0.5, 0.3 of the memory: lost work (% of node-hours)",0.0540837536191757,0.054083753619175744,1e-09,True
+schedule,stampede,"best interval + warnings 0.4 0.05, 0.3 of the memory: checkpoints (% of node-hours)",0.104668826596789,0.10466882659678901,1e-09,True
+schedule,stampede,"best interval + warnings 0.4 0.05, 0.3 of the memory: lost work (% of node-hours)",0.0540837536191757,0.054083753619175744,1e-09,True
+schedule,stampede,"best interval + warnings 0.1 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.0949444416237372,0.09494444162373726,1e-09,True
+schedule,stampede,"best interval + warnings 0.1 0.5, 0.3 of the memory: lost work (% of node-hours)",0.0727740108201353,0.07277401082013535,1e-09,True
+pays,stampede,"precision that pays without, 0.3 of the memory (%)",0.4293150852506917,0.42931508525069173,1e-09,True
+pays,stampede,"precision that pays with a schedule, 0.3 of the memory (%)",1.513862184185889,1.5138621841858884,1e-09,True
+schedule,stampede,"best interval, 1 of the memory (hours; -1 = none)",6.0,6.0,1e-09,True
+schedule,stampede,"no checkpoint, 1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,stampede,"no checkpoint, 1 of the memory: lost work (% of node-hours)",0.4735867897696985,0.47358678976969854,1e-09,True
+schedule,stampede,"every hour, 1 of the memory: checkpoints (% of node-hours)",1.0344220215610074,1.0344220215610074,1e-09,True
+schedule,stampede,"every hour, 1 of the memory: lost work (% of node-hours)",0.0317096403533172,0.031709640353317206,1e-09,True
+schedule,stampede,"best single interval, 1 of the memory: checkpoints (% of node-hours)",0.1423362305305351,0.14233623053053512,1e-09,True
+schedule,stampede,"best single interval, 1 of the memory: lost work (% of node-hours)",0.1457968208400281,0.14579682084002815,1e-09,True
+schedule,stampede,"perfect warnings, 1 of the memory: checkpoints (% of node-hours)",0.0018489215877454,0.0018489215877454947,1e-09,True
+schedule,stampede,"perfect warnings, 1 of the memory: lost work (% of node-hours)",0.0172397135769939,0.017239713576993956,1e-09,True
+schedule,stampede,"warnings 0.4 0.5, 1 of the memory: checkpoints (% of node-hours)",0.002438765440459,0.0024387654404590285,1e-09,True
+schedule,stampede,"warnings 0.4 0.5, 1 of the memory: lost work (% of node-hours)",0.2910479592926167,0.2910479592926167,1e-09,True
+schedule,stampede,"warnings 0.4 0.05, 1 of the memory: checkpoints (% of node-hours)",0.0330243079369539,0.03302430793695397,1e-09,True
+schedule,stampede,"warnings 0.4 0.05, 1 of the memory: lost work (% of node-hours)",0.2910479592926167,0.2910479592926167,1e-09,True
+schedule,stampede,"warnings 0.1 0.5, 1 of the memory: checkpoints (% of node-hours)",0.0006096913601147,0.0006096913601147571,1e-09,True
+schedule,stampede,"warnings 0.1 0.5, 1 of the memory: lost work (% of node-hours)",0.427952082150428,0.42795208215042807,1e-09,True
+schedule,stampede,"best interval + perfect warnings, 1 of the memory: checkpoints (% of node-hours)",0.1441851521182806,0.14418515211828062,1e-09,True
+schedule,stampede,"best interval + perfect warnings, 1 of the memory: lost work (% of node-hours)",0.0170154668981674,0.017015466898167537,1e-09,True
+schedule,stampede,"best interval + warnings 0.4 0.5, 1 of the memory: checkpoints (% of node-hours)",0.1447749959709941,0.14477499597099416,1e-09,True
+schedule,stampede,"best interval + warnings 0.4 0.5, 1 of the memory: lost work (% of node-hours)",0.0942842792632838,0.09428427926328391,1e-09,True
+schedule,stampede,"best interval + warnings 0.4 0.05, 1 of the memory: checkpoints (% of node-hours)",0.175360538467489,0.17536053846748909,1e-09,True
+schedule,stampede,"best interval + warnings 0.4 0.05, 1 of the memory: lost work (% of node-hours)",0.0942842792632838,0.09428427926328391,1e-09,True
+schedule,stampede,"best interval + warnings 0.1 0.5, 1 of the memory: checkpoints (% of node-hours)",0.1429459218906498,0.14294592189064986,1e-09,True
+schedule,stampede,"best interval + warnings 0.1 0.5, 1 of the memory: lost work (% of node-hours)",0.132918685445842,0.13291868544584207,1e-09,True
+pays,stampede,"precision that pays without, 1 of the memory (%)",1.4310502841689725,1.4310502841689725,1e-09,True
+pays,stampede,"precision that pays with a schedule, 1 of the memory (%)",3.755953396830484,3.7559533968304852,1e-09,True
+schedule,mira,"best interval, 0.1 of the memory (hours; -1 = none)",6.0,6.0,1e-09,True
+schedule,mira,"no checkpoint, 0.1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,mira,"no checkpoint, 0.1 of the memory: lost work (% of node-hours)",1.6736653177632022,1.6736653177632013,1e-09,True
+schedule,mira,"every hour, 0.1 of the memory: checkpoints (% of node-hours)",2.243183211133617,2.2431832111336165,1e-09,True
+schedule,mira,"every hour, 0.1 of the memory: lost work (% of node-hours)",0.1582551285989463,0.15825512859894636,1e-09,True
+schedule,mira,"best single interval, 0.1 of the memory: checkpoints (% of node-hours)",0.2578777996669626,0.2578777996669626,1e-09,True
+schedule,mira,"best single interval, 0.1 of the memory: lost work (% of node-hours)",0.6059791436707093,0.6059791436707092,1e-09,True
+schedule,mira,"perfect warnings, 0.1 of the memory: checkpoints (% of node-hours)",0.0124138793695734,0.012413879369573413,1e-09,True
+schedule,mira,"perfect warnings, 0.1 of the memory: lost work (% of node-hours)",0.0729063141171113,0.072906314117111,1e-09,True
+schedule,mira,"warnings 0.4 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.0119276460615914,0.011927646061591428,1e-09,True
+schedule,mira,"warnings 0.4 0.5, 0.1 of the memory: lost work (% of node-hours)",1.0333617163047657,1.0333617163047653,1e-09,True
+schedule,mira,"warnings 0.4 0.05, 0.1 of the memory: checkpoints (% of node-hours)",0.1372453437093085,0.13724534370930855,1e-09,True
+schedule,mira,"warnings 0.4 0.05, 0.1 of the memory: lost work (% of node-hours)",1.0333617163047657,1.0333617163047653,1e-09,True
+schedule,mira,"warnings 0.1 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.0029819115153978,0.002981911515397857,1e-09,True
+schedule,mira,"warnings 0.1 0.5, 0.1 of the memory: lost work (% of node-hours)",1.513589417398593,1.5135894173985922,1e-09,True
+schedule,mira,"best interval + perfect warnings, 0.1 of the memory: checkpoints (% of node-hours)",0.270291679036536,0.270291679036536,1e-09,True
+schedule,mira,"best interval + perfect warnings, 0.1 of the memory: lost work (% of node-hours)",0.0726726139786586,0.07267261397865865,1e-09,True
+schedule,mira,"best interval + warnings 0.4 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.2698054457285541,0.269805445728554,1e-09,True
+schedule,mira,"best interval + warnings 0.4 0.5, 0.1 of the memory: lost work (% of node-hours)",0.3926565317938889,0.3926565317938889,1e-09,True
+schedule,mira,"best interval + warnings 0.4 0.05, 0.1 of the memory: checkpoints (% of node-hours)",0.3951231433762712,0.3951231433762711,1e-09,True
+schedule,mira,"best interval + warnings 0.4 0.05, 0.1 of the memory: lost work (% of node-hours)",0.3926565317938889,0.3926565317938889,1e-09,True
+schedule,mira,"best interval + warnings 0.1 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.2608597111823605,0.26085971118236045,1e-09,True
+schedule,mira,"best interval + warnings 0.1 0.5, 0.1 of the memory: lost work (% of node-hours)",0.5526484907015041,0.552648490701504,1e-09,True
+pays,mira,"precision that pays without, 0.1 of the memory (%)",1.0839926639723194,1.0839926639723194,1e-09,True
+pays,mira,"precision that pays with a schedule, 0.1 of the memory (%)",2.6547155211431788,2.6547155211431788,1e-09,True
+schedule,mira,"best interval, 0.3 of the memory (hours; -1 = none)",8.0,8.0,1e-09,True
+schedule,mira,"no checkpoint, 0.3 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,mira,"no checkpoint, 0.3 of the memory: lost work (% of node-hours)",1.6736653177632022,1.6736653177632013,1e-09,True
+schedule,mira,"every hour, 0.3 of the memory: checkpoints (% of node-hours)",6.72954963340085,6.729549633400849,1e-09,True
+schedule,mira,"every hour, 0.3 of the memory: lost work (% of node-hours)",0.1803320619669907,0.18033206196699075,1e-09,True
+schedule,mira,"best single interval, 0.3 of the memory: checkpoints (% of node-hours)",0.4727642819166502,0.4727642819166502,1e-09,True
+schedule,mira,"best single interval, 0.3 of the memory: lost work (% of node-hours)",0.8781344429491875,0.8781344429491874,1e-09,True
+schedule,mira,"perfect warnings, 0.3 of the memory: checkpoints (% of node-hours)",0.0185325789896492,0.018532578989649225,1e-09,True
+schedule,mira,"perfect warnings, 0.3 of the memory: lost work (% of node-hours)",0.6758012181787462,0.6758012181787455,1e-09,True
+schedule,mira,"warnings 0.4 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.0282993145371458,0.028299314537145875,1e-09,True
+schedule,mira,"warnings 0.4 0.5, 0.3 of the memory: lost work (% of node-hours)",1.2745196779294194,1.274519677929419,1e-09,True
+schedule,mira,"warnings 0.4 0.05, 0.3 of the memory: checkpoints (% of node-hours)",0.4042524074802972,0.4042524074802971,1e-09,True
+schedule,mira,"warnings 0.4 0.05, 0.3 of the memory: lost work (% of node-hours)",1.2745196779294194,1.274519677929419,1e-09,True
+schedule,mira,"warnings 0.1 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.0070748286342864,0.007074828634286469,1e-09,True
+schedule,mira,"warnings 0.1 0.5, 0.3 of the memory: lost work (% of node-hours)",1.5738789078047566,1.5738789078047561,1e-09,True
+schedule,mira,"best interval + perfect warnings, 0.3 of the memory: checkpoints (% of node-hours)",0.4912968609062995,0.49129686090629937,1e-09,True
+schedule,mira,"best interval + perfect warnings, 0.3 of the memory: lost work (% of node-hours)",0.3469310383513254,0.3469310383513254,1e-09,True
+schedule,mira,"best interval + warnings 0.4 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.5010635964537962,0.5010635964537961,1e-09,True
+schedule,mira,"best interval + warnings 0.4 0.5, 0.3 of the memory: lost work (% of node-hours)",0.6656530811100426,0.6656530811100425,1e-09,True
+schedule,mira,"best interval + warnings 0.4 0.05, 0.3 of the memory: checkpoints (% of node-hours)",0.8770166893969474,0.8770166893969472,1e-09,True
+schedule,mira,"best interval + warnings 0.4 0.05, 0.3 of the memory: lost work (% of node-hours)",0.6656530811100426,0.6656530811100425,1e-09,True
+schedule,mira,"best interval + warnings 0.1 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.4798391105509367,0.4798391105509366,1e-09,True
+schedule,mira,"best interval + warnings 0.1 0.5, 0.3 of the memory: lost work (% of node-hours)",0.8250141024894013,0.8250141024894011,1e-09,True
+pays,mira,"precision that pays without, 0.3 of the memory (%)",3.3967604942018386,3.396760494201839,1e-09,True
+pays,mira,"precision that pays with a schedule, 0.3 of the memory (%)",7.169660124986516,7.1696601249865175,1e-09,True
+schedule,mira,"best interval, 1 of the memory (hours; -1 = none)",16.0,16.0,1e-09,True
+schedule,mira,"no checkpoint, 1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,mira,"no checkpoint, 1 of the memory: lost work (% of node-hours)",1.6736653177632022,1.6736653177632013,1e-09,True
+schedule,mira,"every hour, 1 of the memory: checkpoints (% of node-hours)",22.43183211133617,22.431832111336167,1e-09,True
+schedule,mira,"every hour, 1 of the memory: lost work (% of node-hours)",0.2458015885067086,0.2458015885067087,1e-09,True
+schedule,mira,"best single interval, 1 of the memory: checkpoints (% of node-hours)",0.4568394765367546,0.45683947653675455,1e-09,True
+schedule,mira,"best single interval, 1 of the memory: lost work (% of node-hours)",1.369155891997072,1.3691558919970717,1e-09,True
+schedule,mira,"perfect warnings, 1 of the memory: checkpoints (% of node-hours)",0.0169659118284631,0.016965911828463125,1e-09,True
+schedule,mira,"perfect warnings, 1 of the memory: lost work (% of node-hours)",1.1749242086893474,1.174924208689347,1e-09,True
+schedule,mira,"warnings 0.4 0.5, 1 of the memory: checkpoints (% of node-hours)",0.0764073078690058,0.07640730786900586,1e-09,True
+schedule,mira,"warnings 0.4 0.5, 1 of the memory: lost work (% of node-hours)",1.4741688741336605,1.4741688741336596,1e-09,True
+schedule,mira,"warnings 0.4 0.05, 1 of the memory: checkpoints (% of node-hours)",1.3295842843461771,1.329584284346177,1e-09,True
+schedule,mira,"warnings 0.4 0.05, 1 of the memory: lost work (% of node-hours)",1.4741688741336605,1.4741688741336596,1e-09,True
+schedule,mira,"warnings 0.1 0.5, 1 of the memory: checkpoints (% of node-hours)",0.0191018269672514,0.019101826967251465,1e-09,True
+schedule,mira,"warnings 0.1 0.5, 1 of the memory: lost work (% of node-hours)",1.6237912068558165,1.6237912068558158,1e-09,True
+schedule,mira,"best interval + perfect warnings, 1 of the memory: checkpoints (% of node-hours)",0.4738053883652178,0.47380538836521774,1e-09,True
+schedule,mira,"best interval + perfect warnings, 1 of the memory: lost work (% of node-hours)",0.9313166680764436,0.9313166680764431,1e-09,True
+schedule,mira,"best interval + warnings 0.4 0.5, 1 of the memory: checkpoints (% of node-hours)",0.5332467844057606,0.5332467844057605,1e-09,True
+schedule,mira,"best interval + warnings 0.4 0.5, 1 of the memory: lost work (% of node-hours)",1.1940202024288205,1.1940202024288202,1e-09,True
+schedule,mira,"best interval + warnings 0.4 0.05, 1 of the memory: checkpoints (% of node-hours)",1.7864237608829316,1.7864237608829312,1e-09,True
+schedule,mira,"best interval + warnings 0.4 0.05, 1 of the memory: lost work (% of node-hours)",1.1940202024288205,1.1940202024288202,1e-09,True
+schedule,mira,"best interval + warnings 0.1 0.5, 1 of the memory: checkpoints (% of node-hours)",0.4759413035040062,0.47594130350400615,1e-09,True
+schedule,mira,"best interval + warnings 0.1 0.5, 1 of the memory: lost work (% of node-hours)",1.3253719696050092,1.3253719696050088,1e-09,True
+pays,mira,"precision that pays without, 1 of the memory (%)",28.75839086725605,28.758390867256047,1e-09,True
+pays,mira,"precision that pays with a schedule, 1 of the memory (%)",39.045925453856974,39.045925453856974,1e-09,True
+schedule,theta,"best interval, 0.1 of the memory (hours; -1 = none)",6.0,6.0,1e-09,True
+schedule,theta,"no checkpoint, 0.1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,theta,"no checkpoint, 0.1 of the memory: lost work (% of node-hours)",2.157779939089925,2.1577799390899255,1e-09,True
+schedule,theta,"every hour, 0.1 of the memory: checkpoints (% of node-hours)",4.255345381958778,4.255345381958777,1e-09,True
+schedule,theta,"every hour, 0.1 of the memory: lost work (% of node-hours)",0.1412690707277429,0.14126907072774292,1e-09,True
+schedule,theta,"best single interval, 0.1 of the memory: checkpoints (% of node-hours)",0.5546150538663848,0.5546150538663847,1e-09,True
+schedule,theta,"best single interval, 0.1 of the memory: lost work (% of node-hours)",0.6832461011384512,0.6832461011384513,1e-09,True
+schedule,theta,"perfect warnings, 0.1 of the memory: checkpoints (% of node-hours)",0.0184190362958188,0.018419036295818893,1e-09,True
+schedule,theta,"perfect warnings, 0.1 of the memory: lost work (% of node-hours)",0.0661193817159255,0.06611938171592577,1e-09,True
+schedule,theta,"warnings 0.4 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.0167206885135913,0.01672068851359137,1e-09,True
+schedule,theta,"warnings 0.4 0.5, 0.1 of the memory: lost work (% of node-hours)",1.3211157161403255,1.3211157161403255,1e-09,True
+schedule,theta,"warnings 0.4 0.05, 0.1 of the memory: checkpoints (% of node-hours)",0.18507602042834,0.18507602042833998,1e-09,True
+schedule,theta,"warnings 0.4 0.05, 0.1 of the memory: lost work (% of node-hours)",1.3211157161403255,1.3211157161403255,1e-09,True
+schedule,theta,"warnings 0.1 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.0041801721283978,0.004180172128397843,1e-09,True
+schedule,theta,"warnings 0.1 0.5, 0.1 of the memory: lost work (% of node-hours)",1.948613883352526,1.948613883352526,1e-09,True
+schedule,theta,"best interval + perfect warnings, 0.1 of the memory: checkpoints (% of node-hours)",0.5730340901622037,0.5730340901622036,1e-09,True
+schedule,theta,"best interval + perfect warnings, 0.1 of the memory: lost work (% of node-hours)",0.0656493106844826,0.0656493106844828,1e-09,True
+schedule,theta,"best interval + warnings 0.4 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.5713357423799762,0.5713357423799761,1e-09,True
+schedule,theta,"best interval + warnings 0.4 0.5, 0.1 of the memory: lost work (% of node-hours)",0.4362073849568639,0.4362073849568639,1e-09,True
+schedule,theta,"best interval + warnings 0.4 0.05, 0.1 of the memory: checkpoints (% of node-hours)",0.7396910742947248,0.7396910742947247,1e-09,True
+schedule,theta,"best interval + warnings 0.4 0.05, 0.1 of the memory: lost work (% of node-hours)",0.4362073849568639,0.4362073849568639,1e-09,True
+schedule,theta,"best interval + warnings 0.1 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.5587952259947826,0.5587952259947825,1e-09,True
+schedule,theta,"best interval + warnings 0.1 0.5, 0.1 of the memory: lost work (% of node-hours)",0.6214864220930544,0.6214864220930544,1e-09,True
+pays,theta,"precision that pays without, 0.1 of the memory (%)",1.461581060846141,1.4615810608461408,1e-09,True
+pays,theta,"precision that pays with a schedule, 0.1 of the memory (%)",4.222572969064911,4.22257296906491,1e-09,True
+schedule,theta,"best interval, 0.3 of the memory (hours; -1 = none)",16.0,16.0,1e-09,True
+schedule,theta,"no checkpoint, 0.3 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,theta,"no checkpoint, 0.3 of the memory: lost work (% of node-hours)",2.157779939089925,2.1577799390899255,1e-09,True
+schedule,theta,"every hour, 0.3 of the memory: checkpoints (% of node-hours)",12.766036145876331,12.766036145876331,1e-09,True
+schedule,theta,"every hour, 0.3 of the memory: lost work (% of node-hours)",0.1702019151391684,0.1702019151391684,1e-09,True
+schedule,theta,"best single interval, 0.3 of the memory: checkpoints (% of node-hours)",0.3598640566820444,0.35986405668204435,1e-09,True
+schedule,theta,"best single interval, 0.3 of the memory: lost work (% of node-hours)",1.486959651615294,1.4869596516152936,1e-09,True
+schedule,theta,"perfect warnings, 0.3 of the memory: checkpoints (% of node-hours)",0.021808730588593,0.02180873058859301,1e-09,True
+schedule,theta,"perfect warnings, 0.3 of the memory: lost work (% of node-hours)",0.935851100942216,0.9358511009422161,1e-09,True
+schedule,theta,"warnings 0.4 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.0367827142212286,0.03678271422122865,1e-09,True
+schedule,theta,"warnings 0.4 0.5, 0.3 of the memory: lost work (% of node-hours)",1.669008403830842,1.669008403830842,1e-09,True
+schedule,theta,"warnings 0.4 0.05, 0.3 of the memory: checkpoints (% of node-hours)",0.5418487099654746,0.5418487099654745,1e-09,True
+schedule,theta,"warnings 0.4 0.05, 0.3 of the memory: lost work (% of node-hours)",1.669008403830842,1.669008403830842,1e-09,True
+schedule,theta,"warnings 0.1 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.0091956785553071,0.009195678555307162,1e-09,True
+schedule,theta,"warnings 0.1 0.5, 0.3 of the memory: lost work (% of node-hours)",2.0355870552751547,2.035587055275155,1e-09,True
+schedule,theta,"best interval + perfect warnings, 0.3 of the memory: checkpoints (% of node-hours)",0.3816727872706374,0.38167278727063736,1e-09,True
+schedule,theta,"best interval + perfect warnings, 0.3 of the memory: lost work (% of node-hours)",0.6596241957074765,0.6596241957074764,1e-09,True
+schedule,theta,"best interval + warnings 0.4 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.3966467709032731,0.39664677090327305,1e-09,True
+schedule,theta,"best interval + warnings 0.4 0.5, 0.3 of the memory: lost work (% of node-hours)",1.156025469252167,1.1560254692521668,1e-09,True
+schedule,theta,"best interval + warnings 0.4 0.05, 0.3 of the memory: checkpoints (% of node-hours)",0.901712766647519,0.9017127666475189,1e-09,True
+schedule,theta,"best interval + warnings 0.4 0.05, 0.3 of the memory: lost work (% of node-hours)",1.156025469252167,1.1560254692521668,1e-09,True
+schedule,theta,"best interval + warnings 0.1 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.3690597352373516,0.3690597352373516,1e-09,True
+schedule,theta,"best interval + warnings 0.1 0.5, 0.3 of the memory: lost work (% of node-hours)",1.4042261060245125,1.404226106024512,1e-09,True
+pays,theta,"precision that pays without, 0.3 of the memory (%)",7.088318429908498,7.088318429908498,1e-09,True
+pays,theta,"precision that pays with a schedule, 0.3 of the memory (%)",9.722761889305357,9.722761889305357,1e-09,True
+schedule,theta,"best interval, 1 of the memory (hours; -1 = none)",48.0,48.0,1e-09,True
+schedule,theta,"no checkpoint, 1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,theta,"no checkpoint, 1 of the memory: lost work (% of node-hours)",2.157779939089925,2.1577799390899255,1e-09,True
+schedule,theta,"every hour, 1 of the memory: checkpoints (% of node-hours)",42.55345381958777,42.553453819587766,1e-09,True
+schedule,theta,"every hour, 1 of the memory: lost work (% of node-hours)",0.292453103455924,0.2924531034559239,1e-09,True
+schedule,theta,"best single interval, 1 of the memory: checkpoints (% of node-hours)",0.0008151207459641,0.0008151207459641868,1e-09,True
+schedule,theta,"best single interval, 1 of the memory: lost work (% of node-hours)",2.157779939089925,2.1577799390899255,1e-09,True
+schedule,theta,"perfect warnings, 1 of the memory: checkpoints (% of node-hours)",0.0030307200242788,0.003030720024278848,1e-09,True
+schedule,theta,"perfect warnings, 1 of the memory: lost work (% of node-hours)",2.1037751042389288,2.1037751042389288,1e-09,True
+schedule,theta,"warnings 0.4 0.5, 1 of the memory: checkpoints (% of node-hours)",0.0947430279623496,0.09474302796234965,1e-09,True
+schedule,theta,"warnings 0.4 0.5, 1 of the memory: lost work (% of node-hours)",2.136178005149527,2.136178005149527,1e-09,True
+schedule,theta,"warnings 0.4 0.05, 1 of the memory: checkpoints (% of node-hours)",1.7782963471098363,1.7782963471098359,1e-09,True
+schedule,theta,"warnings 0.4 0.05, 1 of the memory: lost work (% of node-hours)",2.136178005149527,2.136178005149527,1e-09,True
+schedule,theta,"warnings 0.1 0.5, 1 of the memory: checkpoints (% of node-hours)",0.0236857569905874,0.023685756990587413,1e-09,True
+schedule,theta,"warnings 0.1 0.5, 1 of the memory: lost work (% of node-hours)",2.152379455604826,2.152379455604826,1e-09,True
+schedule,theta,"best interval + perfect warnings, 1 of the memory: checkpoints (% of node-hours)",0.003845840770243,0.0038458407702430353,1e-09,True
+schedule,theta,"best interval + perfect warnings, 1 of the memory: lost work (% of node-hours)",2.1037751042389288,2.1037751042389288,1e-09,True
+schedule,theta,"best interval + warnings 0.4 0.5, 1 of the memory: checkpoints (% of node-hours)",0.0955581487083138,0.09555814870831385,1e-09,True
+schedule,theta,"best interval + warnings 0.4 0.5, 1 of the memory: lost work (% of node-hours)",2.136178005149527,2.136178005149527,1e-09,True
+schedule,theta,"best interval + warnings 0.4 0.05, 1 of the memory: checkpoints (% of node-hours)",1.7791114678558004,1.7791114678557998,1e-09,True
+schedule,theta,"best interval + warnings 0.4 0.05, 1 of the memory: lost work (% of node-hours)",2.136178005149527,2.136178005149527,1e-09,True
+schedule,theta,"best interval + warnings 0.1 0.5, 1 of the memory: checkpoints (% of node-hours)",0.0245008777365516,0.024500877736551598,1e-09,True
+schedule,theta,"best interval + warnings 0.1 0.5, 1 of the memory: lost work (% of node-hours)",2.152379455604826,2.152379455604826,1e-09,True
+pays,theta,"precision that pays without, 1 of the memory (%)",223.11466966691705,223.11466966691694,1e-09,True
+pays,theta,"precision that pays with a schedule, 1 of the memory (%)",252.54137912019817,252.5413791201981,1e-09,True

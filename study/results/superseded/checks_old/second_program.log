@@ -1,0 +1,10 @@
+mira interval 8 h
+mira: 1225 numbers equal, 0 different
+theta interval 16 h
+theta: 1079 numbers equal, 0 different
+intrepid interval 8 h
+intrepid: 327 numbers equal, 0 different
+stampede interval 3 h
+stampede: 510 numbers equal, 0 different
+m100 intervals by block {153: 8, 154: 16, 155: 16, 156: 12, 157: 12, 158: 16}
+m100: 3090 numbers equal, 0 different

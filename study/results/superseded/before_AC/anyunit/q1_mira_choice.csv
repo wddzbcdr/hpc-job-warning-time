@@ -1,0 +1,25 @@
+system,run,group,candidates,test1,both,pass2,net_positive,free_pass2
+mira,rules,0.1,135,none,none,1,5,1
+mira,rules,0.25,147,none,none,1,5,1
+mira,rules,0.5,149,none,none,1,5,1
+mira,rules,1,150,none,none,1,5,1
+mira,rules,2,160,none,none,1,5,1
+mira,rules,5,162,none,none,1,5,1
+mira,models,"(0, 0.1)",138,none,none,1,2,1
+mira,models,"(0, 0.25)",150,none,none,1,2,1
+mira,models,"(0, 0.5)",152,none,none,1,2,1
+mira,models,"(0, 1)",153,none,none,1,2,1
+mira,models,"(0, 2)",163,none,none,1,2,1
+mira,models,"(0, 5)",165,none,none,1,2,1
+mira,models,"(1, 0.1)",138,none,none,1,2,1
+mira,models,"(1, 0.25)",150,none,none,1,2,1
+mira,models,"(1, 0.5)",152,none,none,1,2,1
+mira,models,"(1, 1)",153,none,none,1,2,1
+mira,models,"(1, 2)",163,none,none,1,2,1
+mira,models,"(1, 5)",165,none,none,1,2,1
+mira,models,"(2, 0.1)",138,none,none,1,3,1
+mira,models,"(2, 0.25)",150,none,none,1,2,1
+mira,models,"(2, 0.5)",152,none,none,1,2,1
+mira,models,"(2, 1)",153,none,none,1,2,1
+mira,models,"(2, 2)",163,none,none,1,2,1
+mira,models,"(2, 5)",165,none,none,1,2,1

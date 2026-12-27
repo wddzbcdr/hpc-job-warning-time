@@ -1,0 +1,79 @@
+selection ['2014-09-04', '2016-03-27', '2018-04-26'] hosts per slot 982 646 incidents 115 108
+rows 49223545 selection 26689792 later 22533753 positive 1455 3572 6 s
+break-even precision 0.005
+scored 0 job 11 s
+scored 0 both 16 s
+scored 1 job 20 s
+scored 1 both 25 s
+scored 2 job 29 s
+scored 2 both 35 s
+model  seed    period   auc    lo    hi  incidents
+  job     0 selection 0.662 0.600 0.721         88
+  job     0     later 0.664 0.604 0.723         93
+ both     0 selection 0.714 0.651 0.778         88
+ both     0     later 0.698 0.638 0.754         93
+  job     1 selection 0.661 0.603 0.722         88
+  job     1     later 0.667 0.614 0.721         93
+ both     1 selection 0.704 0.645 0.761         88
+ both     1     later 0.696 0.636 0.750         93
+  job     2 selection 0.667 0.609 0.723         88
+  job     2     later 0.666 0.609 0.720         93
+ both     2 selection 0.708 0.647 0.764         88
+ both     2     later 0.687 0.624 0.746         93
+incidents: selection 115 (all lost jobs 297), later 108 (225); break-even precision 0.0137
+ seed  budget standard pick  later  expected   saved   spent  checkpoints  alerts  notifications    days     p
+    1    0.50     jobs both      1     0.206   8.829 334.442          361    4149            272 759.811 0.186
+    1    0.50   test 1 both      1     0.206   8.829 334.442          361    4149            272 759.811 0.186
+    1    1.00     jobs both      1     0.295  23.488 480.814          756    5618            471 759.811 0.255
+    1    1.00   test 1 both      1     0.295  23.488 480.814          756    5618            471 759.811 0.255
+    1    2.00     jobs both      6     0.717  74.820 602.895         1396    7708            835 759.811 0.000
+    1    2.00   test 1 both      6     0.717  74.820 602.895         1396    7708            835 759.811 0.000
+    1    5.00     jobs both      6     3.421 139.320 780.727         2596   10952           1454 759.811 0.132
+    1    5.00   test 1 both      6     3.421 139.320 780.727         2596   10952           1454 759.811 0.132
+    2    0.25     jobs both      0     0.000   0.000 186.581           69    1316             67 759.811 1.000
+    2    0.25   test 1 both      0     0.000   0.000 186.581           69    1316             67 759.811 1.000
+    2    0.50     jobs both      3     0.172  97.869 283.594          182    2192            169 759.811 0.001
+    2    2.00     jobs both      2     0.636 125.544 445.673          880    4485            621 759.811 0.134
+    2    2.00   test 1 both      2     0.636 125.544 445.673          880    4485            621 759.811 0.134
+    2    5.00     jobs both      7     2.406 212.033 616.796         2374    7510           1253 759.811 0.012
+    2    5.00   test 1 both      7     2.406 212.033 616.796         2374    7510           1253 759.811 0.012
+                    deployed  later  expected   saved    spent
+standard      seed                                            
+jobs          0            0      0      0.00    0.00     0.00
+test 1        0            0      0      0.00    0.00     0.00
+tests 1 and 2 0            0      0      0.00    0.00     0.00
+jobs          1            4     14      4.64  246.46  2198.88
+test 1        1            4     14      4.64  246.46  2198.88
+tests 1 and 2 1            0      0      0.00    0.00     0.00
+jobs          2            4     12      3.21  435.45  1532.64
+test 1        2            3      9      3.04  337.58  1249.05
+tests 1 and 2 2            0      0      0.00    0.00     0.00
+last part: checkpoints every 3 hours cost 0.095% of the node-hours used, failures still destroy 0.079%
+
+losses 1833 control pairs 36660
+hazard rows 4989 losses with one 1731
+job 0 done
+job 1 done
+job 2 done
+both 0 done
+both 1 done
+both 2 done
+model  seed    period   who  who_lo  who_hi  n_who  when  when_lo  when_hi  n_when   age  age_lo  age_hi  excess
+  job     0 selection 0.685   0.627   0.741     85 0.503    0.407    0.600      44 0.468   0.412   0.529   0.036
+  job     0     later 0.674   0.615   0.733     91 0.422    0.348    0.504      65 0.417   0.358   0.473   0.005
+  job     1 selection 0.688   0.630   0.740     85 0.507    0.408    0.602      44 0.483   0.423   0.543   0.024
+  job     1     later 0.683   0.623   0.737     91 0.415    0.340    0.492      65 0.416   0.358   0.471  -0.000
+  job     2 selection 0.694   0.640   0.747     85 0.460    0.368    0.554      44 0.455   0.395   0.519   0.005
+  job     2     later 0.689   0.628   0.748     91 0.386    0.311    0.461      65 0.402   0.348   0.458  -0.016
+ both     0 selection 0.737   0.679   0.793     85 0.467    0.370    0.562      44 0.509   0.456   0.564  -0.042
+ both     0     later 0.721   0.662   0.779     91 0.425    0.354    0.502      65 0.456   0.401   0.506  -0.031
+ both     1 selection 0.728   0.670   0.783     85 0.485    0.398    0.572      44 0.504   0.455   0.554  -0.020
+ both     1     later 0.720   0.660   0.784     91 0.437    0.364    0.515      65 0.440   0.385   0.497  -0.003
+ both     2 selection 0.735   0.678   0.792     85 0.466    0.377    0.556      44 0.517   0.458   0.573  -0.051
+ both     2     later 0.717   0.658   0.774     91 0.424    0.347    0.502      65 0.451   0.401   0.503  -0.026
+                   who   when    age  excess
+period    model                             
+later     both   0.719  0.429  0.449  -0.020
+          job    0.682  0.408  0.412  -0.004
+selection both   0.733  0.473  0.510  -0.037
+          job    0.689  0.490  0.469   0.021

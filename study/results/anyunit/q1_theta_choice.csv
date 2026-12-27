@@ -1,0 +1,25 @@
+system,run,group,candidates,test1,both,pass2,net_positive,free_pass2
+theta,rules,0.1,107,none,none,0,1,0
+theta,rules,0.25,125,none,none,0,1,0
+theta,rules,0.5,132,none,none,0,1,0
+theta,rules,1,133,none,none,0,1,0
+theta,rules,2,138,none,none,0,1,0
+theta,rules,5,142,none,none,0,1,0
+theta,models,"(0, 0.1)",110,none,none,0,1,0
+theta,models,"(0, 0.25)",128,none,none,0,1,0
+theta,models,"(0, 0.5)",135,none,none,0,2,0
+theta,models,"(0, 1)",136,none,none,0,2,0
+theta,models,"(0, 2)",141,none,none,0,2,0
+theta,models,"(0, 5)",145,none,none,0,2,0
+theta,models,"(1, 0.1)",110,none,none,0,1,0
+theta,models,"(1, 0.25)",128,none,none,0,1,0
+theta,models,"(1, 0.5)",135,none,none,0,2,0
+theta,models,"(1, 1)",136,none,none,0,2,0
+theta,models,"(1, 2)",141,none,none,0,2,0
+theta,models,"(1, 5)",145,none,none,0,2,0
+theta,models,"(2, 0.1)",110,none,none,0,1,0
+theta,models,"(2, 0.25)",128,none,none,0,1,0
+theta,models,"(2, 0.5)",135,none,none,0,2,0
+theta,models,"(2, 1)",136,none,none,0,2,0
+theta,models,"(2, 2)",141,none,none,0,2,0
+theta,models,"(2, 5)",145,none,none,0,2,0
