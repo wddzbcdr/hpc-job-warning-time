@@ -2,7 +2,14 @@
 
 How much of a reported warning can a running job actually use? This Python tool replays warnings on the units allocated to each job. It measures time left before a loss, counts incidents reached, and estimates the extra work a checkpoint could save.
 
-**Scope.** This is an independent implementation of selected evaluation methods, with a synthetic example. The original experiment code, machine traces, trained predictors and study results are outside this repository. This release cannot reproduce the empirical tables or figures.
+**What is here.** The repository has two parts.
+
+| Folder | Content |
+| --- | --- |
+| [`warningtime/`](warningtime), `docs/`, `examples/`, `tests/` | a small stand-alone tool with a synthetic example, described on this page. It is an independent implementation of selected evaluation methods and needs only the standard library |
+| [`study/`](study) | the code, dated plans, reduced tables and result files of the study *How Much Warning Time Do Running HPC Jobs Actually Get?* by Baicheng Zong, with a script that computes the results again. Start with [its README](study/README.md) |
+
+The raw logs of the machines and the trained predictors are not included. They come from public sources, which [the study lists](study/README.md#data-sources).
 
 ## Quick start
 
@@ -50,3 +57,7 @@ loss = Loss("j1", "incident1", 7200, 8700)
 report = evaluate([job], [loss], [Warning(6000, "n2")], Policy(unit_count=6))
 assert report["incidents"]["warned"] == 1
 ```
+
+## Licence
+
+Code: [MIT](LICENSE). Reduced tables, result files and plans in `study/`: CC BY 4.0, with credit to [the data sources](study/README.md#data-sources), whose own terms still apply.

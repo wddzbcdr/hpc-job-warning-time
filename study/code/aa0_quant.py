@@ -1,0 +1,6 @@
+"""How low does the available memory of busy Marconi100 nodes get? Quantiles over all busy node-minutes of June 2020; the 0.1% quantile is the lower of the two limits in addendum X."""
+import sys; sys.path.insert(0,'/mnt/project-files/paper2/code'); from aa_common import *
+t=time.time(); m='20-06'; P=ThreadPoolExecutor(12); F={k:submit(P,m,k) for k in ('mem_free','mem_cached')}; raw={k:b''.join(f.result() for f in v) for k,v in F.items()}; mb=sum(map(len,raw.values()))/1e6; print(round(mb),'MB',round(time.time()-t),'s')
+g0,w=edge(m),edge(m,1)-edge(m); A=(fill(grid(raw['mem_free'],g0,w))+fill(grid(raw['mem_cached'],g0,w)))/TOTAL
+J=pd.read_parquet('/tmp/work/x3_job_rows.parquet'); J=J[(J.e>g0*60)&(J.a<(g0+w)*60)]; B=np.zeros((N,w+1),'i2'); a=np.clip((J.a.values//60-g0).astype(int),0,w); e=np.clip((J.e.values//60-g0).astype(int),0,w); np.add.at(B,(J.unit.values,a),1); np.add.at(B,(J.unit.values,e),-1); busy=B.cumsum(1)[:,:w]>0
+x=A[busy&np.isfinite(A)]; print('busy node-minutes',x.size,'share busy',busy.mean().round(3)); print('quantiles',dict(zip([0,.0001,.001,.01,.1,.5,.9,1],np.quantile(x,[0,.0001,.001,.01,.1,.5,.9,1]).round(4)))); y=A[~busy&np.isfinite(A)]; print('idle',np.quantile(y,[.01,.5,.99]).round(3))

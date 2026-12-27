@@ -1,0 +1,6 @@
+"""Add to the exported Marconi100 tables the number of node slots inside each window that the released models could score (m), and the block."""
+import sys; src=open('/tmp/work/code/g5_control.py').read(); sys.argv=[sys.argv[0],'/tmp/work/b4_seed0.npz','seed0','1']; exec(src[:src.index('def real():')])
+E=pd.read_parquet('/tmp/work/x1_events.parquet'); I=TG['L'][1]; assert len(I)==len(E); E['m']=[i[2] for i in I]; E['block']=[i[0] for i in I]; E['job']=[busy(int(nodes[r]),(k+t0)*900.-1800) for r,k in EVL]; E.to_parquet('/tmp/work/x1_events.parquet')
+B=pd.read_parquet('/tmp/work/x1_busy_losses.parquet'); I=TG['S'][1]; assert len(I)==len(B); B['m']=[i[2] for i in I]; B['block']=[i[0] for i in I]; B.to_parquet('/tmp/work/x1_busy_losses.parquet')
+F=pd.read_parquet('/tmp/work/x1_job_losses.parquet'); I=TG['J'][1]; assert len(I)==len(F); F['m']=[i[2] for i in I]; F['block']=[i[0] for i in I]; F.to_parquet('/tmp/work/x1_job_losses.parquet')
+print('events scorable',(E.m>0).sum(),'of',len(E),'with a job 30 min before',round(E.job.mean(),3),'| busy',(B.m>0).sum(),B[B.m>0].inc.nunique(),'| jobs',(F.m>0).sum(),F[F.m>0].inc.nunique(),F[F.m>0].job.nunique()); print(F[F.m>0].groupby('block').inc.nunique().to_dict(),B[B.m>0].groupby('block').inc.nunique().to_dict())

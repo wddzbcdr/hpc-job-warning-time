@@ -1,0 +1,8 @@
+"""What do the models chosen by label AUROC or average precision do to the bill of the next block? (on top of the best interval before the block; choice and result count the same losses)"""
+import sys, numpy as np, pandas as pd; sys.path[:0]=[__import__('os').path.dirname(__import__('os').path.abspath(__file__))]; from settings import *; import jobclock as jc
+T=TABLES+'marconi100_'; W=jc.Window(); CK=cost('m100'); HB={f:60.*hours('m100',block=f) for f in range(153,159)}; C=pd.read_csv(RESULTS+'anyunit/q3_m100_choice.csv'); C=C[C.scope=='any node of the job']; lost=read('marconi100_losses'); lost=lost[lost.m>0]; blocks=pd.read_parquet(T+'blocks.parquet').set_index('block'); N=int(round(blocks.units.mean())); out=[]
+for s in (0,1,2):
+    A=pd.read_parquet(f'{T}alerts_seed{s}.parquet'); at=pd.read_parquet(f'{T}alert_jobs_seed{s}.parquet')
+    for r in C[C.seed==s].itertuples():
+        g=A[(A['set']==r.pick)&(A.budget==r.budget)&(A.fold==r.fold)&(A.part=='t')]; aj=at.merge(g[['unit','t']].drop_duplicates(),on=['unit','t'])[['t','job','nodes']]; e=jc.evidence(g,lost[lost.block==r.fold],N,W,aj) if len(g) else dict(hits=0,expected=0.); _,spent,v=jc.bill(aj,lost[lost.block==r.fold],CK,HB[r.fold],W); out.append(dict(standard=r.standard,seed=s,fold=r.fold,budget=r.budget,pick=r.pick,hits=e['hits'],expected=e['expected'],saved=v.sum(),spent=spent))
+O=pd.DataFrame(out); O.to_csv(OUT+'anyunit/q3b_m100_bill.csv',index=False); print(O.groupby(['standard','seed'])[['hits','expected','saved','spent']].sum().round(2).to_string()); print(O.groupby('standard')[['hits','expected','saved','spent']].sum().round(1).to_string())

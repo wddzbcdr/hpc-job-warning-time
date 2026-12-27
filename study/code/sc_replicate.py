@@ -1,0 +1,23 @@
+"""Replication of experiment 9h on MIT Supercloud (slurm-log.csv). Definitions fixed in plan_supercloud.md before the outcomes were read. usage: sc_replicate.py KEY(shape|user) NPLACEBO"""
+import sys, json, re, numpy as np, pandas as pd
+from scipy.stats import poisson
+KEY, NP = sys.argv[1], int(sys.argv[2]); W = 3600; B = 10 ** 11; ST = {3: "COMPLETED", 5: "FAILED", 7: "NODE_FAIL", 6: "TIMEOUT"}
+r = pd.read_csv("/tmp/dl/sc/slurm-log.csv", low_memory=False); print("jobs in file", len(r), "users", r.id_user.nunique(), "states", r.state.value_counts().to_dict(), "time", pd.to_datetime(r.time_start.replace(0, np.nan).min(), unit="s"), pd.to_datetime(r.time_end.max(), unit="s"))
+r = r[(r.time_start > 0) & (r.time_end >= r.time_start) & r.state.isin(ST) & (r.nodes_alloc <= 16)].reset_index(drop=True); nl = r.nodelist.astype(str).map(lambda s: re.findall(r"[A-Za-z]*\d+-n\d+", s)); print("kept", len(r), "node list length equals nodes_alloc", round((nl.str.len() == r.nodes_alloc).mean(), 4)); r = r[nl.str.len() > 0]; nl = nl[r.index]
+D = pd.DataFrame(dict(j=np.repeat(np.arange(len(r)), nl.str.len()), nodeid=np.concatenate(nl.values))); r = r.reset_index(drop=True)
+for c in ("id_user", "time_start", "time_end", "time_submit", "state", "nodes_alloc"): D[c] = r[c].values[D.j]
+D["node"] = pd.factorize(D.nodeid)[0]; D["bad"] = D.state.isin([5, 7]); keys = ["id_user"] if KEY == "user" else ["id_user", "cpus_req", "tres_req", "nodes_alloc", "timelimit", "partition"]; g = r.groupby(keys, sort=False, dropna=False).ngroup().values; D["g"] = g[D.j]; D["a"], D["e"] = D.time_start.astype("i8"), D.time_end.astype("i8"); T0 = int(D.a.min()) - 86400
+J = D.drop_duplicates("j").sort_values("j").reset_index(drop=True); G, A = J.g.values.astype("i8"), J.a.values - T0; ku = G * B + A; ou = np.argsort(ku, kind="stable"); kus = ku[ou]; NN = D.node.max() + 1; unc = np.unique(D.g.values.astype("i8") * NN + D.node.values, return_inverse=True)[1].astype("i8"); kn = unc * B + D.a.values - T0; on = np.argsort(kn, kind="stable"); kns = kn[on]; pos = np.searchsorted(J.j.values, D.j.values); ju = ku[pos]
+lu, hu = np.searchsorted(kus, ju - W, "left"), np.searchsorted(kus, ju + W, "right"); ln, hn = np.searchsorted(kns, kn - W, "left"), np.searchsorted(kns, kn + W, "right"); No = (hu - lu) - (hn - ln); m = No >= 3; day = (D.a.values // 86400).astype("i4"); U = D.id_user.values
+print("nodes", NN, "rows", len(D), "matched rows", int(m.sum()), "days", len(np.unique(day)), "failed share", round(D.bad.mean(), 3))
+def scan(bad):
+    cu = np.r_[0, np.cumsum(bad[ou])]; cn = np.r_[0, np.cumsum(bad[pos][on])]; Fo = (cu[hu] - cu[lu]) - (cn[hn] - cn[ln]); d = pd.DataFrame(dict(node=D.node.values[m], day=day[m], user=U[m], f=bad[pos][m], E=(Fo[m] + .5) / (No[m] + 1))); d["x"] = (d.f > 0) & (d.E < .2); q = d.groupby(["node", "day", "user"]).agg(n=("f", "size"), O=("f", "sum"), E=("E", "sum"), x=("x", "sum")).reset_index()
+    h = q.assign(u=q.x > 0).groupby(["node", "day"]).agg(n=("n", "sum"), O=("O", "sum"), E=("E", "sum"), users=("u", "sum")).reset_index(); h["pv"] = poisson.sf(h.O - 1, h.E); return h
+cnt = lambda h: {u: ((h.pv < 1e-4) & (h.O >= 3) & (h.users >= u)).sum() for u in (1, 2, 3)}
+bad = J.bad.values.astype("f8"); H = scan(bad); real = cnt(H); print(KEY, "observed node-days with >=1, 2, 3 users", real, "of", len(H)); pl = []
+blk = G * 10 ** 6 + J.a.values // 86400; s = np.lexsort((J.a.values, J.time_submit.values, blk)); bb = blk[s]; st = np.flatnonzero(np.r_[True, bb[1:] != bb[:-1]]); n = np.diff(np.r_[st, len(bb)])
+for k in range(NP):
+    rng = np.random.default_rng(k); off = (rng.random(len(n)) * n).astype(int); i = np.arange(len(bb)) - np.repeat(st, n); src = np.repeat(st, n) + (i + np.repeat(off, n)) % np.repeat(n, n); v = np.empty(len(J)); v[s] = bad[s][src]; pl.append(cnt(scan(v)))
+P = pd.DataFrame(pl); print("placebo mean", P.mean().round(2).to_dict(), "max", P.max().to_dict()); F = H[(H.pv < 1e-4) & (H.O >= 3) & (H.users >= 2)].sort_values("O", ascending=False); print("flagged: nodes", F.node.nunique(), "days", F.day.nunique(), "failed", F.O.sum(), "expected", round(F.E.sum(), 1)); print(F.head(25).round(2).to_string())
+X = D[D.bad].merge(F[["node", "day"]].assign(x=1), left_on=["node", D[D.bad].a // 86400], right_on=["node", "day"]).drop_duplicates("j"); print("failed jobs on flagged node-days", len(X), "NODE_FAIL", int((X.state == 7).sum()), "users", X.id_user.nunique(), "median run s", (X.e - X.a).median()); print("NODE_FAIL jobs in the log", int((r.state == 7).sum()))
+json.dump(dict(real=real, placebo=pl, flagged=F.to_dict("records")), open(f"/tmp/work/sc_{KEY}.json", "w"), default=int); F.to_parquet(f"/tmp/work/sc_{KEY}.parquet")

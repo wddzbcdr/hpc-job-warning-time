@@ -1,0 +1,12 @@
+"""Addendum N3: move the alerts of the later period to random times within the same job on the same unit (for a lost job: before the loss). Does the number of protected incidents fall?
+Stampede: alerts of m2_select.py. usage: n3_shuffle.py [repetitions]"""
+import sys, glob, numpy as np, pandas as pd
+sys.path.insert(0,'/mnt/project-files/paper2/toolkit'); import jobclock as jc
+REP=int(sys.argv[1]) if len(sys.argv)>1 else 20; P='/tmp/work/fresco/'; W=jc.Window(); rng=np.random.default_rng(0); slots=pd.concat([pd.read_parquet(f) for f in sorted(glob.glob(P+'S_*_slots.parquet'))]).groupby('slot').hosts.sum(); t0,t1=float(slots.index.min()*600),float(slots.index.max()*600+600); cut=t0+.6*(t1-t0); N=int(slots[slots.index*600>=cut].median())
+d=pd.read_parquet(P+'S_all.parquet',columns=['jid','host','a','last']); hosts=np.sort(d.host.unique()); d['unit']=np.searchsorted(hosts,d.host.values); L=pd.read_parquet(P+'k_losses.parquet'); last=L[L.S>=cut]; S=last.groupby('job').S.min(); A=pd.read_pickle(P+'m2_alerts.pkl')['later']; A={k:v for k,v in A.items() if len(v) and ('both' in k or len(sys.argv)>2)}; need=np.unique(np.concatenate([v.job.values for v in A.values()])); J=d[np.isin(d.jid.values,need)].rename(columns={'jid':'job','last':'z'}).drop_duplicates(['job','unit'])[['job','unit','a','z']]; R=[]
+for k,v in A.items():
+    if not len(v): continue
+    e=jc.evidence(v,last,N,W); x=v.merge(J,on=['job','unit'],how='left'); s=S.reindex(x.job.values).values; z=np.where(np.isfinite(s),np.minimum(x.z.values,s),x.z.values); g=np.maximum(z-x.a.values,0); before=np.where(np.isfinite(s),x.t.values<=s,True); h=[]; j=[]
+    for _ in range(REP): q=jc.evidence(pd.DataFrame(dict(t=np.where(before,x.a.values+rng.random(len(x))*g,x.t.values),unit=x.unit.values)),last,N,W); h.append(q['hits']); j.append(q['jobs'])
+    R.append(dict(key=k,alerts=len(v),hits=e['hits'],expected=e['expected'],moved=np.mean(h),moved_lo=np.quantile(h,.025),moved_hi=np.quantile(h,.975),jobs=e['jobs'],moved_jobs=np.mean(j)))
+R=pd.DataFrame(R); R.to_csv(P+'n3_shuffle.csv',index=False); print(R[R.hits>0].round(2).to_string(index=False)); q=R[R.key.str.contains('both')]; print('both, all seeds and budgets: hits',q.hits.sum(),'moved',round(q.moved.sum(),1),'chance',round(q.expected.sum(),1)); q=q[q.hits>=5]; print('with at least 5 hits: hits',q.hits.sum(),'moved',round(q.moved.sum(),1),'ratio',round(q.moved.sum()/q.hits.sum(),2))
