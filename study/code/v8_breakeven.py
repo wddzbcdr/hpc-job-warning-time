@@ -2,7 +2,7 @@
 import json, numpy as np, pandas as pd, sys; sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__))); from settings import *; import jobclock as jc
 T=TABLES; W=jc.Window(); out=[]
 CK=lambda s,f: cost(s.split()[0],f,(s.split()+[None])[1])
-H={f:{s:hours(s.split()[0],f,(s.split()+[None])[1],158 if s[0]=='m' and 'marconi' in s else None) for s in ('marconi100 partner','marconi100 shared','marconi100 local','stampede','mira','theta')} for f in (.3,.1,1.)}
+H={f:{s:hours(s.split()[0],f,(s.split()+[None])[1],158 if s[0]=='m' and 'marconi' in s else None) for s in ('marconi100 partner','marconi100 shared','marconi100 local','stampede','mira','theta','intrepid')} for f in (.3,.1,1.)}
 for f in (.3,.1,1.):
     for s,h in H[f].items():
         b0=s.split()[0]

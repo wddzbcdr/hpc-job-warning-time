@@ -4,6 +4,7 @@ results/anyunit/p2_m100_total_change.csv,code/ag4_total_change.py,"data/tables, 
 results/anyunit/p2_mira.csv,code/p2_ledger.py,raw records,no,0950259fcb7c3da4015e45e3f60b26d8b2ccde77b395343fb10a461cf88dd7c1
 results/anyunit/p2_stampede.csv,code/p2_ledger.py,raw records,no,617ce69fcaffaffafdd25a6f58591b255a9d0a3c745b63a31bdcef3b3dea3618
 results/anyunit/p2_theta.csv,code/p2_ledger.py,raw records,no,b21ca39c0fea51f081f7a6276f67dacbfb117b753db95415f4fa0c5e0f60d1d9
+results/anyunit/q2_m100_shift_bills.csv,code/ao2_shift_m100.py,data/tables,yes,a69751b4ae7fbec93394632bc651ff91b045292ef38a75beb0cf9a2f569e5cde
 results/anyunit/q2_m100_shifts.csv,code/ao2_shift_m100.py,data/tables,yes,55548ddc3b146df7ac79bc77f947299b06ea0b2b931062c6502cc04b77ebbfac
 results/anyunit/q2_mira.log,code/q2_controls.py,raw records,no,deeb7d38858c92c3d4b954222012320c4f6d3fd095c663b8af52ddbcc050134d
 results/anyunit/q2_mira_control.csv,code/q2_controls.py,raw records,no,af122f9690ec37d0dc9e0ef2a5783bd9a7224ff3bf569394eb938d38c6b96061
@@ -28,6 +29,7 @@ results/audit/intervals_all_node_fail.csv,code/ag2_intervals_all.py,data/tables,
 results/audit/m100_schemes.csv,code/ab2_intervals.py,data/tables,yes,2ba86a514c4d6988046b385b74db6167945f377af0330dd92b11e65dfd3c4287
 results/audit/power_error.csv,code/ab7_power_error.py,raw records,no,958677fec5072513df19c108d47d951f932a8e66ef15a55ef5fd2d5a18e6f3e0
 results/audit/second_program.log,verify/second_implementation.py,data/tables,yes,4e3a39dc4da99e8e82ada4509a1d87ec2d35b6c475c1f0682a0f23ca36bb6d24
+results/audit/second_program_graafe.log,verify/second_implementation.py,data/tables,yes,bfb51bbcb13fa3bb42865a342ad7f32598050a41ca3b5a714fecf5606b3aec9d
 results/audit/time_run.csv,code/ac5_checks.py,"results/ledger, results/views",yes,7cfefb74b20910b0626707b04a7a05f32929eb6c199052c9bcd7c97a9cab3aa0
 results/audit/views.csv,code/ac5_checks.py,"results/ledger, results/views",yes,30e8ce4115332c0dd56a96116452dfdd949b257325c732a45c7459ae9519ae07
 results/ceiling/e3_ceiling.parquet,code/e3_ceiling.py to e8_helios.py,raw records,no,cc232aa665baf7a0153d8b6682e757b6ae4c4d343417194efa62556b995fa8e7
@@ -38,6 +40,7 @@ results/ceiling/more_systems.csv,code/e3_ceiling.py to e8_helios.py,raw records,
 results/checks/event_window.csv,code/am1_event_window.py,data/tables,yes,b4e1b03c9a62d4de3a20759244296cd57871b4ba2dedaf42fe9e59a4027f0691
 results/checks/field_values.csv,code/ak3_field_values.py,raw records,no,7cfa2e50c362185887ba5da6b7950016c8430c507f04ba0cd43c63d45c54b28e
 results/checks/gaps.csv,code/an4_gaps.py,raw records,no,ce2f44901784524003d5131987d794fea71a92f3b5b11f8bb84a76b8a63fa00d
+results/checks/graafe_same_rules.csv,verify/graafe_same_rules.py,raw records,no,e68e5eaedd613f1c723bf128eab23609bafe07746eea00c06146f37caaaa2eaa
 results/checks/inputs_over_time.csv,code/an3_inputs_over_time.py,raw records,no,ec90c29567b01defff9b758fee173e224db519b5e4e5034922f365ed62d46fb9
 results/checks/jobs_of_warnings.csv,verify/second_warnings/jobs.py,raw records,no,547d4c8be2a0cf53f7026e123fb69df1251e53854858b26b13f698a7528fc0ec
 results/checks/loss_dates.csv,code/ah2_loss_dates.py,"data/tables, results/ledger",yes,22ee2dfdfd855f5b5b61b68518a55802b5e77552dfa0316a20011216daf79168
@@ -53,23 +56,25 @@ results/checks/no_future_stampede.log,code/ae1_no_future.py,raw records,no,0be14
 results/checks/no_future_theta.log,code/ae1_no_future.py,raw records,no,57052a32894b04fc033bed77b9e7df1a8af3887fab2be7f8af3b2650e9143db3
 results/checks/periods.csv,code/aj6_periods.py,raw records,no,383682194c0583e37cf883affa27bb33a47703e02ea1a1705d484517cb025cf6
 results/checks/places.csv,code/al2_places.py,raw records,no,ed3b895466c68f614eec083a6a6ad1155ac38e8bfd752a3287417d9e3900b824
-results/checks/plan_hashes.csv,code/aj1_plan_hashes.py,"PROTOCOL_v1*.md, RESEARCH_LOG.md",yes,5a13bfd70187a4c100040afba883014c09326718e35779e78bd29ee4898d355c
+results/checks/plan_hashes.csv,code/aj1_plan_hashes.py,"PROTOCOL_v1*.md, RESEARCH_LOG.md",yes,cfb6c9f3af39b57f9975e2b99d2dc1d7b782a330b64d069d49eba487ff929b6d
 results/checks/sample_minutes.csv,code/ae2_sample_minutes.py,raw records,no,9d2065009399c388a198fcbfcad6fc42acf0e3b6d8045c4b808563f60a071d31
 results/checks/second_clock_error.csv,verify/second_clock_error.py,"data/tables, results/shift",yes,ef751411b2859a85c8de92a52f44f850d84fa4dd20df16893e567fdab552aaa6
-results/checks/second_control.csv,verify/second_control.py,"data/tables, results/control",yes,1d5eaa1a96d127437c79d8390a761f9330ec16c806eec8a999e776b55162698b
+results/checks/second_control.csv,verify/second_control.py,"data/tables, results/control",yes,af1f5c2f31e8854c40bc87f6c29eb26cef595c1e6a697ad67fa1ddb0e9abed94
 results/checks/second_events.csv,verify/second_events.py,data/tables,yes,51a227b53d862359cdaf830c6ae934c7115fbec6492d8f71d4cf62eb65970d39
+results/checks/second_graafe.csv,verify/second_graafe.py,raw records,no,d837101e79955a01428f819f043322a0bdce08f43c1ea013abc5f14be71001eb
 results/checks/second_history.csv,verify/second_history.py,data/tables,yes,3467aa748fd8fe5ebf277514ab062cecce4e45dc34c58f68ca87fba8e0f72f51
 results/checks/second_inputs.csv,"code/an1_input_rows.py, verify/second_inputs.py, second_inputs_stampede.py, second_scores.py",raw records,no,82eefc83054811528dfc59d91b70552286875a8dbadeabbd894f61d1d468de64
 results/checks/second_intervals.csv,verify/second_intervals.py,raw records,no,93018b0700e730a3cf16f8e6f2d7e94cdc1f66da758aa1d6548cbf1924efde3a
 results/checks/second_intervals_mira.csv,verify/second_intervals.py,raw records,no,20d3920a6e1f21436ba5e1640ff285af2ea0aa951430fe69e833311c7c6d9525
 results/checks/second_intervals_theta.csv,verify/second_intervals.py,raw records,no,37e488078b5ef590e44a021b7cd822e46a418bea25726ae4333ac57ed23fe4da
-results/checks/second_leads_costs.csv,verify/second_leads_costs.py,"data/tables, results/ledger, results/{clock,effective,policies}",yes,82d2622aaddeb72467b014eedc563245cad6511c6a2e95c5906c61581dfffdd9
+results/checks/second_leads_costs.csv,verify/second_leads_costs.py,"data/tables, results/ledger, results/{clock,effective,policies}",yes,430c854bb6ac9164bc0bfc7a97320cc02272b0d7ca6eb4aab47abadef0a37c7d
 results/checks/second_lists/differences.csv,verify/second_lists/,raw records,no,2eaf8e2182028c7f88ec190a582802b363eccbad7c965ee84e62d8e6810d9427
 results/checks/second_lists/second_intrepid_counts.csv,verify/second_lists/,raw records,no,52e27dcd8afc99be3610c3ec6a70eb3844aef476f5486da0877b181c25da96d6
 results/checks/second_lists/second_lists.csv,verify/second_lists/,raw records,no,8540fe5d9768c6b7285798365987ed17a6c60563e5962de24ba0fd50eb9679f6
 results/checks/second_lists/second_mira_counts.csv,verify/second_lists/,raw records,no,3cc3790a70a0a8998387b064496ab89193194b0a23a615d65f39d22b890e6c17
 results/checks/second_lists/second_stampede_counts.csv,verify/second_lists/,raw records,no,4650d6b4cf666eda8e739534853620145569c9a68aba7a5adb5fa3dd0e1b2162
 results/checks/second_lists/second_theta_counts.csv,verify/second_lists/,raw records,no,6b804ec50291767841c6635be491467cfb22fab1134705a48f2bca5dcaadffec
+results/checks/second_mixed_control.csv,verify/second_mixed_control.py,"data/tables, results/control",yes,031d4074720d370c2decd70b77f44d95ae5059d996657054dc70d15d39d56f3b
 results/checks/second_model_replays.csv,"verify/second_model_replays.py, one run per family and rule",raw records,no,5c6bdce1407a923e12a0c30c4686484e41ebc1dea2e1bdb389de89248f78ad9d
 results/checks/second_months.csv,verify/second_months.py,data/tables,yes,394331e48713906ad851efc9e51952482db1772e77bcb2b0552620fc45122d5c
 results/checks/second_next.csv,verify/second_next.py,raw records,no,718e64716b94865a3bbc2f81a3cdfd9a71e8076d9e1bf2eb5f20fdaaa52410b5
@@ -97,6 +102,9 @@ results/clock/s3_base.parquet,code/s3_funnel.py,raw records,no,4c40395373a036399
 results/clock/s3_funnel.json,code/s3_funnel.py,raw records,no,efc453d74c5cba15c2a98247b6cde854c7780980f6d163595005ef85e3501ea2
 results/clock/s3_funnel_v2.log,code/s3_funnel.py,raw records,no,daa2bdea1c3579f45c1c2253343c7c53f0d51570e7e2175058be7aeb16d943cd
 results/clock/silences.csv,code/ai1_alive.py,raw records,no,9af0f46af314ef21bb89d93ba7e9713950b171ea90d56a58f7a9a4ed19b0a3b6
+results/clock/typical_failure.csv,code/ar1_typical_failure.py,raw records,no,08d92eb53b62194cf4cf3a11b73d7938b3820d0c95d6168a0224b04438bc50cf
+results/clock/typical_failure_power.csv,code/ar1_typical_failure.py,raw records,no,ada42b67846fbd257105d749deac4cdb463911f7dcd8fddd464f45cc05fdcf00
+results/clock/typical_failure_scores.csv,code/ar1_typical_failure.py,raw records,no,1f20e4c889de1a3b1a4252981c787b7fc72b14fd72ab6725eacdd7213a666699
 results/control/g10_seed0.parquet,"code/g10_state_matched.py, g11_control_alcf.py, g12_family.py",raw records,no,9a7a2eb23a402ca8fc1073b55288a8d340297fe169545b1014d4149e5e41f9ee
 results/control/g10_seed1.parquet,"code/g10_state_matched.py, g11_control_alcf.py, g12_family.py",raw records,no,a09f148de08fd71788f38215ff2231b4ff7e918c169dc3e39b8a63166002e126
 results/control/g10_seed2.parquet,"code/g10_state_matched.py, g11_control_alcf.py, g12_family.py",raw records,no,f8e128ddcb52e208cbbbe6b544f3921c0a72db11262415fbb01569425e92d604
@@ -107,6 +115,15 @@ results/control/g11_mira_0.8.log,"code/g10_state_matched.py, g11_control_alcf.py
 results/control/g11_theta.log,"code/g10_state_matched.py, g11_control_alcf.py, g12_family.py",raw records,no,6245b55b19cbb5d1f644271193dd6519079db34550984cd684922a6da518ac78
 results/control/g5_seed0_syn_summary.parquet,"code/g5_control.py, g6_power.py",raw records,no,c660cb8bf3c3ac24f1260dc621bb7a5a099458f7acc9967f27b1438eaab14cba
 results/control/g6_seed0.log,"code/g5_control.py, g6_power.py",raw records,no,ca14da2c6caf1c49d9ce5401b1e722dc5ac28a313ed6963ae84249043e691cc3
+results/control/m100_falseA_seed0.csv,"toolkit/examples/m100.py, setting false, 10 repetitions",data/tables,yes,2384673e031ad2012be527ba9c15a53d9817c7c5f94c8aca263116246abd5579
+results/control/m100_falseA_seed1.csv,"toolkit/examples/m100.py, setting false, 10 repetitions",data/tables,yes,a14381ef93c4948814ec0f382664ce9b587668949d5c65ff5afd9b52fee4ff6b
+results/control/m100_falseA_seed2.csv,"toolkit/examples/m100.py, setting false, 10 repetitions",data/tables,yes,80586be295a57c8c207174380a4992b972e5e1cd735d32b1a54dcda97bbca336
+results/control/m100_falseB_seed0.csv,"toolkit/examples/m100.py, setting false, 10 repetitions",data/tables,yes,80dc1e65d562792021145d3fbf96d7e4df1aef0bac66d2b735a2fbf263fc0517
+results/control/m100_falseB_seed1.csv,"toolkit/examples/m100.py, setting false, 10 repetitions",data/tables,yes,5fcad78a6758596bd95e7887879f260b6a62088596a306502dc6bf21df8f2b1b
+results/control/m100_falseB_seed2.csv,"toolkit/examples/m100.py, setting false, 10 repetitions",data/tables,yes,62333d94081f5622f95f0ca28b77be6ef2186d497d34612ef15d9427d4beb384
+results/control/m100_falseC_seed0.csv,"toolkit/examples/m100.py, setting false, 10 repetitions",data/tables,yes,3bd600650a0afeb49c5ece3a13f535765ed4296e25aa8e13b1dd6d335df2313d
+results/control/m100_falseC_seed1.csv,"toolkit/examples/m100.py, setting false, 10 repetitions",data/tables,yes,50a092974605b7d18a8f2f0a67d2d2f5888d8c248ac4bd0340fa90e67a3cc38b
+results/control/m100_falseC_seed2.csv,"toolkit/examples/m100.py, setting false, 10 repetitions",data/tables,yes,b805f0c3aa8ae816ed9fff22a0cad7f924591331d7989eb112e8a0f46ed477f5
 results/control/m100_partner_seed0.csv,"toolkit/examples/m100.py, 50 repetitions",data/tables,yes,e78d66adb1450edf30a95245d49d2f2fd921d89ae233375c7ef88b44cc1d1229
 results/control/m100_partner_seed1.csv,"toolkit/examples/m100.py, 50 repetitions",data/tables,yes,5ad0e82356ad75e4d9bd5b24aea274a533ec4f32bf7737f18ed4c41b17d94d79
 results/control/m100_partner_seed2.csv,"toolkit/examples/m100.py, 50 repetitions",data/tables,yes,36e1d01e47a5c6f0d28f2ad1683adde1c1ca1466456f384ca82e354531c2b8d3
@@ -145,6 +162,17 @@ results/final4/stampede_choice.csv,"toolkit/examples/{m100,alcf,stampede}.py (co
 results/final4/stampede_scores.csv,"toolkit/examples/{m100,alcf,stampede}.py (code/af2_final.sh)",data/tables,yes,c74d1fbed4ba7cc492ed58a35473a368c73d5c5c192c604904e5bc66aa8dcb47
 results/final4/theta_choice.csv,"toolkit/examples/{m100,alcf,stampede}.py (code/af2_final.sh)",data/tables,yes,0831b3c05350f042a6eda3703148f61347fa9cac97fcfe6c42dbd9b11c1a9581
 results/final4/theta_rules.csv,"toolkit/examples/{m100,alcf,stampede}.py (code/af2_final.sh)",data/tables,yes,621b11d77918cd4f1590d8dcf57be972f00667f866c408d07f2489eae387f445
+results/graafe/after.csv,"code/aq1_graafe.py, aq2_graafe_eval.py, aq5_graafe_views.py",raw records,no,7ae5d2ca0186e87b93584802865f02f81780716ec6787e5c7e2ef042fd39dd86
+results/graafe/auc.csv,"code/aq1_graafe.py, aq2_graafe_eval.py, aq5_graafe_views.py",raw records,no,16725cf40363aed97638cb10f6afb70a4ccca80f235cb1ad1b492f2ddf5b38c5
+results/graafe/choice/m100_choice_seed0_graafe_machine_alone.csv,"code/aq3_graafe_tests.py, toolkit/examples/m100.py (code/aq4_graafe.sh)",data/tables,yes,1275378fc23b8150ce544f6714d7fa45fa4659f46547317aacbb66ca0725dee5
+results/graafe/choice/m100_scores_seed0_graafe_machine_alone.csv,"code/aq3_graafe_tests.py, toolkit/examples/m100.py (code/aq4_graafe.sh)",data/tables,yes,b2ff868726dddc8931b8f27c4f207e2a538c77ace67c230adb4acb65f4a0f861
+results/graafe/choice_summary.csv,"code/aq3_graafe_tests.py, toolkit/examples/m100.py (code/aq4_graafe.sh)",data/tables,yes,eac4c2c2f5e8c6a7e38d30092666789c6d0921e12c31833f24b72d840a2dca4f
+results/graafe/curve.csv,"code/aq1_graafe.py, aq2_graafe_eval.py, aq5_graafe_views.py",raw records,no,24c4dc78e1a5a4883fa6ee4f030e488a4e82e66230fde8c2fd6a3d7a37f7a6df
+results/graafe/racks.csv,"code/aq1_graafe.py, aq2_graafe_eval.py, aq5_graafe_views.py",raw records,no,ba3250b8350b3d6b9f3e6095ca4f40c0049eac20ebe3ffa8659eaf235a0043b0
+results/graafe/random_nodes.csv,code/aq7_graafe_random.py,data/tables,yes,40cfc756eae47d662bd23892b91e3e2b70cbba71ae76206c642c3ee343e6ba75
+results/graafe/released_files.csv,code/aq6_released_files.py,the authors' repository,no,aef66fff33aa324e3258253090b700020e0fc00feee6d5e117734f44e27e8842
+results/graafe/released_tests.csv,"code/aq3_graafe_tests.py, toolkit/examples/m100.py (code/aq4_graafe.sh)",data/tables,yes,c3c3698acaae2cf351f705f59557c0d054d9aaa892ea8eb07871d59af4b32a43
+results/graafe/views.csv,"code/aq1_graafe.py, aq2_graafe_eval.py, aq5_graafe_views.py",raw records,no,ac5b7190cf20092af5b13f805f4c2a8e2eab3e11e73e88eb20c18ddae1db1e39
 results/intrepid/intrepid_choice.csv,code/y1_intrepid.py to y4_intrepid_tables.py,raw records,no,3e803505bf56a3bad9a58d3aa01a3cc9be8ebbc73bef2ffacf77123062192988
 results/intrepid/intrepid_control.csv,code/y1_intrepid.py to y4_intrepid_tables.py,raw records,no,cf8e932bf336220fe38e49222b14ce9ebe5e99801e23a48ba8f71c6f5416fc38
 results/intrepid/intrepid_rules.csv,code/y1_intrepid.py to y4_intrepid_tables.py,raw records,no,112e626941ec4977d8270dd8efc6e67c167ad081a23ad40cbb74da0b3a3100d7
@@ -202,13 +230,15 @@ results/netop/u4_mira_big.csv,code/u4_big_budget.py,raw records,no,297565f7f000c
 results/netop/u4_theta_big.csv,code/u4_big_budget.py,raw records,no,24211c3aa859a232ef8ef4d7f4de0016f61f30ee0789a19877a8ea233739857e
 results/netop/x5_history.csv,code/x5_history_rank.py,data/tables,yes,0bf3dcf1cb04bb355287113505098c34d23960ea9f9dc8a833bab25a380fe0b2
 results/placebo_shape.log,code/exp9h_shape.py,raw records,no,f04130a1103827f024b463b963cfc0ed1dced540956d3f17adfc9d5707916df9
-results/policies/v6_policies_0.1_partner.csv,code/v6_policies.py,data/tables,yes,c076e51a36487d14df605728bef07679670434d551a8d2773b1001a261fb7cd6
-results/policies/v6_policies_0.3_local.csv,code/v6_policies.py,data/tables,yes,f5d0636277824a5c9dddf4a88856c4f7ccb40522998ae7ea83c23fb2fc301e1e
-results/policies/v6_policies_0.3_partner.csv,code/v6_policies.py,data/tables,yes,ff9a8a35f1f16cf7f383c4ca2f75ea5df12f099d5c42608e98417dd28d6fffd0
-results/policies/v6_policies_0.3_shared.csv,code/v6_policies.py,data/tables,yes,fb4266bd327c05e21252092289736767c5d637ce5aab253a5b2618d468d29c5b
-results/policies/v6_policies_1_partner.csv,code/v6_policies.py,data/tables,yes,8c0d20666e8fb53522e003fb8407f2ce5a220693e5da44f9e7052908c5936167
+results/policies/breakeven_interval.csv,code/v10_breakeven_interval.py,data/tables,yes,9581bc64b5338f29c5fbbe5ab66b6260bf6299ca83300620536c75e0493acdf9
+results/policies/interval_saving.csv,code/v9_interval_saving.py,data/tables,yes,1ee5bccd78afffd6955aa3cd39d621f3750aa34d08e23cbe154db6ba93104067
+results/policies/v6_policies_0.1_partner.csv,code/v6_policies.py,data/tables,yes,ada993685f11cd35ae4a8d7240ad8ea92281b3eba12e906d51532c97828a0c6a
+results/policies/v6_policies_0.3_local.csv,code/v6_policies.py,data/tables,yes,6daf65c374ecd1106e3cc03fa8dbef24d0b2415090379e4da0381d1075c52b5f
+results/policies/v6_policies_0.3_partner.csv,code/v6_policies.py,data/tables,yes,8b32709dfe70376567940f82095371eefdd710a4a97642ba15493315665e14fd
+results/policies/v6_policies_0.3_shared.csv,code/v6_policies.py,data/tables,yes,57cdce8299cddfa040326a5ebf2304f3bb1786596474269b4c30042fb6c6b52c
+results/policies/v6_policies_1_partner.csv,code/v6_policies.py,data/tables,yes,e2005689a1d6f85b7fb08aafa47e5bd46efe1000c4a07b7cd5ac74cfa3bc4b5d
 results/policies/v7_months.csv,code/v7_months.py,data/tables,yes,a1badf24c3c82931997f6083822720e7a63a9502af9b3392eeaa3b486e92343e
-results/policies/v8_breakeven.csv,code/v8_breakeven.py,data/tables,yes,e990b46bfd2693258f3a160146af37baa32971e1940dbd0f3a06d8e4ed1cf3f6
+results/policies/v8_breakeven.csv,code/v8_breakeven.py,data/tables,yes,0b71284db524485ed4d7f13f0500266df4df00a29c697c201af55062cc6dd216
 results/power/p4_summary.csv,code/p4_power_precursor.py,raw records,no,e9cedbae3f8e4eab32b4adc934170e3b4c4eb899d3755c9db8641f63744a293d
 results/printed/lisa_clock.log,code/aj3_printed.py runs the script named in the first line of the file,raw records,no,888c8e95c9348ab4e22a49b6b749b41bd4f8013d5910765e357398fdac6b3642
 results/printed/marconi100_label.log,code/aj3_printed.py runs the script named in the first line of the file,raw records,no,c54a38a165e6327e069de07d5e72c131f909fd1f0d3781ad1e4cd8dc21f2550b

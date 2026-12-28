@@ -130,7 +130,9 @@ def saving(lost, every, inputs, share):
 
 
 pays = pd.read_csv(f"{RESULTS}/policies/v8_breakeven.csv").set_index(["share", "system"])
-for s in ("marconi100", "stampede", "mira", "theta"):
+sure = pd.read_csv(f"{RESULTS}/policies/interval_saving.csv").set_index(["system", "share"])
+sure_pays = pd.read_csv(f"{RESULTS}/policies/breakeven_interval.csv").set_index(["system", "share"])
+for s in ("marconi100", "stampede", "mira", "theta", "intrepid"):
     jobs = pd.read_parquet(f"{TABLES}/{s}_jobs.parquet")
     jobs = jobs[(jobs.nodes > 0) & (jobs.e > jobs.a)]
     lost = lost_jobs(s)
@@ -145,8 +147,9 @@ for s in ("marconi100", "stampede", "mira", "theta"):
             inputs = SCHEMES[scheme] if s == "marconi100" else INPUTS[s]
             stored = pd.read_csv(f"{RESULTS}/policies/v6_policies_{share:g}_{scheme}.csv").query("system == @NAMES[@s]").set_index("policy")
             real = lost[lost.S > lost.a]
-            before, after = jobs[jobs.a < cut], jobs[jobs.a >= cut]            # a job belongs to the part of the period in which it starts
-            early, late = real[real.S < cut], real[real.S >= cut]
+            first_day = -math.inf if s in ("marconi100", "stampede") else begin  # losses are recorded from here on; earlier jobs would cost checkpoints and lose nothing
+            before, after = jobs[(jobs.a >= first_day) & (jobs.a < cut)], jobs[jobs.a >= cut]   # a job belongs to the part of the period in which it starts
+            early, late = real[(real.S >= first_day) & (real.S < cut)], real[real.S >= cut]
             used = float((after.nodes.to_numpy(float) * (after.e - after.a).to_numpy() / 3600).sum())
             best = cheapest(before, early, inputs, share)
             label = f"{share:g} of the memory" + (f", {scheme}" if s == "marconi100" else "")
@@ -166,19 +169,35 @@ for s in ("marconi100", "stampede", "mira", "theta"):
                 note("schedule", s, f"{policy}, {label}: checkpoints (% of node-hours)", stored.spent[policy], 100 * a / used)
                 note("schedule", s, f"{policy}, {label}: lost work (% of node-hours)", stored.lost[policy], 100 * b / used)
 
+            # how sure the saving of the best interval is: incidents drawn again, checkpoints as they are
+            if scheme == "partner" and not math.isinf(best):
+                age = (late.S - late.a).to_numpy() / 3600
+                each = pd.DataFrame({"nothing": n * age, "interval": n * (age - safe(late, best, inputs, share))}).groupby(late.incident.to_numpy()).sum().to_numpy()
+                pick = np.random.default_rng(1227).integers(0, len(each), (10000, len(each)))
+                some = 1 - (written(after, best, inputs, share) + each[pick, 1].sum(1)) / each[pick, 0].sum(1)
+                note("saving", s, f"saving of the best interval, {label}", sure.saving[s, share], 1 - (written(after, best, inputs, share) + each[:, 1].sum()) / each[:, 0].sum())
+                note("saving", s, f"incidents, {label}", sure.incidents[s, share], len(each))
+                for side, q in (("low", 0.025), ("high", 0.975)):
+                    note("saving", s, f"saving of the best interval, {label}: {side} (95%, new draws)", sure[side][s, share], np.quantile(some, q), 0.015)
+
             # precision that pays, from the data before the later part (Marconi100: before the last test block)
             if s == "marconi100":
                 some, seen = lost[lost.S < block], jobs[jobs.a < block]
                 every = cheapest(seen, some[some.S > some.a], inputs, share)
                 first = pays.loc[(share, f"marconi100 {scheme}")]
             else:
-                # Stampede: the selection period; Mira and Theta: all jobs before the later part (Mira's job records begin 8 days before its event log)
+                # Stampede: the selection period; the others: all jobs before the later part (Mira's job records begin 8 days before its event log)
                 some, seen = lost[(lost.S >= begin) & (lost.S < cut)], jobs[(jobs.a >= (begin if s == "stampede" else -math.inf)) & (jobs.a < cut)]
                 every, first = best, pays.loc[(share, s)]
             price = false_warning(seen, inputs, share)
             for what, h in (("without", math.inf), ("with_schedule", every)):
-                gain = pd.Series(saving(some, h, inputs, share)[0]).groupby(some.incident.to_numpy()).mean().mean()
-                note("pays", s, f"precision that pays {what.replace('_', ' a ')}, {label} (%)", first[what], 100 * price / gain)
+                gain = pd.Series(saving(some, h, inputs, share)[0]).groupby(some.incident.to_numpy()).mean().to_numpy()
+                note("pays", s, f"precision that pays {what.replace('_', ' a ')}, {label} (%)", first[what], 100 * price / gain.mean())
+                if scheme == "partner":                                        # incidents drawn again, the price of a checkpoint as it is
+                    pick = np.random.default_rng(1228).integers(0, len(gain), (10000, len(gain)))
+                    for side, q in (("low", 0.025), ("high", 0.975)):
+                        note("pays, limits", s, f"precision that pays {what.replace('_', ' a ')}, {label} (%): {side} (95%, new draws)", sure_pays[f"{what}_{side}"][s, share],
+                             np.quantile(100 * price / gain[pick].mean(1), q), 0.03 * sure_pays[f"{what}_{side}"][s, share] / max(1, sure_pays[f"{what}_{side}"][s, share]))
 
 out = pd.DataFrame(rows)
 out.to_csv(OUT, index=False)

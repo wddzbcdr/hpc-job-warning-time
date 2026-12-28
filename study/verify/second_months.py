@@ -1,4 +1,4 @@
-"""Second program for the months of records that both tests need (Section 4.8), written from the rules in the paper. It uses neither the library nor the first program.
+"""Second program for the months of records that both tests need (Section 4.4), written from the rules in the paper. It uses neither the library nor the first program.
 
 A period of M months has a Poisson number of incidents at the rate of the system per month with data. Each is drawn from the incidents that enter the tests. The predictor warns a share r of them 30 minutes
 before the loss, once for every job of the incident that has run for longer, and raises (1 - p) / p false warnings per incident that it warns, at random times and each on one unit.

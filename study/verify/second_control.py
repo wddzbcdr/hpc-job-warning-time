@@ -9,6 +9,7 @@ The draws are new, so the shares agree only up to chance.
 usage: second_control.py TABLES RESULTS OUT.csv [repetitions, default 50]"""
 import bisect
 import sys
+from array import array
 from collections import defaultdict
 from pathlib import Path
 
@@ -18,34 +19,45 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 TABLES, RESULTS, OUT = sys.argv[1:4]
 REPS = int(sys.argv[4]) if len(sys.argv) > 4 else 50
+
+
+def functions_of(name, first_line_of_the_run):
+    """the text of another program up to the line at which it starts to compute"""
+    text = (HERE / name).read_text()
+    assert text.count(first_line_of_the_run) == 1, f"{name} has changed"
+    return text.split(first_line_of_the_run)[0]
+
+
 # functions of the two other second programs: accounts of the tests, and the count of the event standard
 tests, events_ = {"__name__": "second"}, {"__name__": "second"}
 sys.argv = ["", TABLES, f"{RESULTS}/final4"]
-exec((HERE / "second_implementation.py").read_text().split("\nfor s in sys.argv[3:]:")[0], tests)
+exec(functions_of("second_implementation.py", "\nfor s in SYSTEMS:"), tests)
 sys.argv = ["", TABLES, f"{RESULTS}/final4", "none"]
-exec((HERE / "second_events.py").read_text().split('\nfor s in ("mira", "theta", "intrepid"):')[0], events_)
+exec(functions_of("second_events.py", '\nfor s in ("mira", "theta", "intrepid"):'), events_)
 read, rng = tests["read"], np.random.default_rng(27)
 
 blocks, losses, labels = read("marconi100_blocks").set_index("block"), read("marconi100_losses"), read("marconi100_events")
 losses["incident"] = tests["number_incidents"](losses.E.tolist())
 units, start, stop = int(round(blocks.units.mean())), blocks.start[152], blocks.stop[158]
-running = defaultdict(list)                                                    # node -> jobs in the order of their start
-for u, a, e, job, nodes in read("marconi100_job_rows").sort_values(["unit", "a"])[["unit", "a", "e", "job", "nodes"]].itertuples(index=False):
-    running[u].append((a, e, job, nodes))
-begins = {u: [x[0] for x in v] for u, v in running.items()}
-longest = {u: max(e - a for a, e, _, _ in v) for u, v in running.items()}
+d = read("marconi100_job_rows").sort_values(["unit", "a"])                     # all jobs of a node stand together, in the order of their start
+compact = lambda x: array("q", x.to_numpy("i8").tobytes())                     # ten million rows: plain lists would need 2 GB
+begins, ends, names, sizes = (compact(d[c]) for c in ("a", "e", "job", "nodes"))
+nodes_, first = np.unique(d.unit.to_numpy(), return_index=True)
+rows_on = dict(zip(nodes_.tolist(), zip(first.tolist(), np.r_[first[1:], len(d)].tolist())))      # node -> its rows
+longest = d.e.sub(d.a).groupby(d.unit).max().to_dict()
+del d
 
 
 def on_jobs(warnings):
     out = []
     for t, u in warnings:
-        if u not in running:
+        if u not in rows_on:
             continue
-        i = bisect.bisect_right(begins[u], t) - 1
-        while i >= 0 and begins[u][i] >= t - longest[u]:
-            a, e, job, nodes = running[u][i]
-            if e > t:
-                out.append((t, job, nodes))
+        low, high = rows_on[u]
+        i = bisect.bisect_right(begins, t, low, high) - 1
+        while i >= low and begins[i] >= t - longest[u]:
+            if ends[i] > t:
+                out.append((t, names[i], sizes[i]))
             i -= 1
     return out
 

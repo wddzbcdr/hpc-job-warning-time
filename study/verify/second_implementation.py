@@ -4,7 +4,7 @@ It reads the reduced tables, walks through warnings and jobs one by one with pla
 results of the library: checkpoint intervals, incidents warned in time, numbers expected by chance, node-hours saved with
 their lower and upper limits, node-hours spent, notifications, verdicts, and the final choices. Nothing is imported from the library.
 
-usage: second_implementation.py TABLES RESULTS system [system ...] [--setting NAME JSON]     systems: mira theta intrepid stampede m100 m100_lost_node m100_any_node
+usage: second_implementation.py TABLES RESULTS system [system ...] [--setting NAME JSON]     systems: mira theta intrepid stampede m100 m100_lost_node m100_any_node m100_graafe
 With --setting it checks one row of the table with other settings (results/robust; second_variants.py runs all of them). The keys of JSON are those of the examples of the toolkit.
 """
 import bisect
@@ -291,8 +291,9 @@ def stampede():
                     compare(f"stampede later {seed} {b} {their.standard} {q}", float(r[p]), float(getattr(their, q)))
 
 
-def m100(endpoint="partner", losses="marconi100_losses", clock="E"):
-    """clock: the column whose gaps separate the incidents; recorded ends for jobs ended as NODE_FAIL, losses for lost nodes"""
+def m100(endpoint="partner", losses="marconi100_losses", clock="E", seeds=("seed0", "seed1", "seed2"), models="ABC", more=None):
+    """clock: the column whose gaps separate the incidents; recorded ends for jobs ended as NODE_FAIL, losses for lost nodes
+    more: a second table of warnings, for predictors that compete with ours"""
     blocks = read("marconi100_blocks").set_index("block")
     units, J, L = int(round(blocks.units.mean())), read("marconi100_jobs"), read(losses)
     if SET.get("endpoint") == "lost node, not completed":
@@ -305,8 +306,11 @@ def m100(endpoint="partner", losses="marconi100_losses", clock="E"):
         hours[f] = best_interval("m100", (j.a.values.astype(float), j.e.values.astype(float), j.nodes.values.astype(float)), rows_of(k, "S", "a", "nodes"))
         typical[f] = average_saving("m100", lost_jobs(k, k.inc.tolist()), hours[f])
     print("m100", endpoint, "intervals by block", hours)
-    for tag in ("seed0", "seed1", "seed2")[:1 if NAME else 3]:                      # the other settings use one training run
+    for tag in seeds[:1 if NAME else 3]:                                           # the other settings use one training run
         A, at = read(f"marconi100_alerts_{tag}"), read(f"marconi100_alert_jobs_{tag}")
+        if more:
+            A = pd.concat([A, read(f"marconi100_alerts_{more}")])
+            at = pd.concat([at, read(f"marconi100_alert_jobs_{more}")]).drop_duplicates(["unit", "t", "job"])
         S, C = (pd.read_csv(f"{RESULTS}/m100_{x}_{tag}_{NAME or endpoint}.csv") for x in ("scores", "choice"))
         on = defaultdict(list)
         for u, t, j, n in rows_of(at, "unit", "t", "job", "nodes"):
@@ -318,7 +322,7 @@ def m100(endpoint="partner", losses="marconi100_losses", clock="E"):
             loss_now, bill_now = rows_of(now, "S", "a", "job", "units", "inc"), lost_jobs(now, now.inc.tolist())
             for b in BUDGETS:
                 x, mine = A[A.budget == b], {}
-                for model in "ABC":
+                for model in models:
                     y = x[x["set"] == model]
                     # thresholds of the past: validation part of the first block, test parts of the blocks before the last one, validation part now
                     use_ = (y.part == "v") & (y.fold == f) | (y.part == "v") & (y.fold == 153) | (y.part == "t") & (y.fold < f - 1)
@@ -345,9 +349,16 @@ def m100_any_node():
     m100("any_node", "marconi100_any_node_jobs")
 
 
+def m100_graafe():
+    """GRAAFE alone and beside our three predictors, with one scale for the machine (G) or for each rack (H); RESULTS: results/graafe/choice"""
+    for scale, model in (("machine", "G"), ("rack", "H")):
+        m100(f"graafe_{scale}_alone", seeds=("seed0",), models=model, more="graafe")
+        m100(f"graafe_{scale}_with", models="ABC" + model, more="graafe")
+
+
 for s in SYSTEMS:
     n = checks["equal"], len(checks["different"])
-    {"stampede": stampede, "m100": m100, "m100_lost_node": m100_lost_node, "m100_any_node": m100_any_node}.get(s, lambda: alcf(s))()
+    {"stampede": stampede, "m100": m100, "m100_lost_node": m100_lost_node, "m100_any_node": m100_any_node, "m100_graafe": m100_graafe}.get(s, lambda: alcf(s))()
     print(f"{s}: {checks['equal'] - n[0]} numbers equal, {len(checks['different']) - n[1]} different", flush=True)
 for d in checks["different"][:20]:
     print("different:", *d)

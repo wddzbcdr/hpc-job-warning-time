@@ -25,7 +25,7 @@ pip install -r requirements.txt          # Python 3.13
 bash reproduce.sh /path/to/new/folder 3  # 3 processes, 45 to 60 minutes, 8 GB of memory, no download
 ```
 
-This runs the tests of the library, all selections on the five systems with every setting, the second programs that need no raw data, the positive control, the savings with resampled weeks, the shifts in time, the checkpoint policies, and the tables and figures. It ends with a comparison of every number with the stored `results/`.
+This runs the tests of the library, all selections on the five systems with every setting, the second programs that need no raw data, the two positive controls (false warnings at random, and those of real predictors), the savings with resampled weeks, the shifts in time, the checkpoint policies, and the tables and figures. It ends with a comparison of every number with the stored `results/`.
 
 What it does not compute again needs the raw records, which are public but large (tens of gigabytes) and partly behind a registration: the training of the learned models, the clocks of each system, the replays with random units (those of the single rules are computed again by a second program), and the raw readings. The scripts that made these results are in `code/`. They come from a research log, not from a package: they expect their inputs in `/tmp/work` and similar folders, and they do not run from a fresh download.
 
@@ -65,13 +65,15 @@ The choices of the four standards did not change with corrections 3 to 6 and 8. 
 | `ak1`–`ak4`, `al1`, `m1_ras`–`m12` | from the raw files of Mira to its tables |
 | `t1`–`t7`; `y1`–`y4` | Theta; Intrepid |
 | `j0`–`j2`, `k1`–`k4` | Stampede |
-| `b1`–`b13` | the published predictors on Marconi100 |
+| `b1`–`b13` | our three predictors on Marconi100, from the replay of the first paper |
+| `aq1`–`aq7` | GRAAFE, a graph network that others published for Marconi100, under the same tests (`results/graafe/`) |
+| `ar1` | the failure shown as an example in the paper, chosen by a rule |
 | `e1`–`e8` | how long interrupted jobs had run, on all systems |
 | `n1_who_when`–`n7`, `z_when`, `z1`–`z11` | does a score know which job is at risk, or when? |
 | `o1`–`o5` | what checkpoint intervals adapted to the risk are worth |
 | `r1_nextjob`, `n0`–`n3` | does a warning help the next job? |
 | `r3_robust`, `r4` | other settings, wrong loss times |
-| `u1`–`u4`, `v6`–`v8`, `x5` | an operator without tests; policies; months of records; ranking by failure history |
+| `u1`–`u4`, `v6`–`v10`, `x5` | an operator without tests; policies and their 95% intervals; months of records; ranking by failure history |
 | `g1`–`g14` | first controls with predictors of known value |
 | `h0`, `h1_cray`; `lisa_*`, `s_lisa`; `a0`–`a5`; `p0_philly`, `p1_philly` | Cray XC30; SURF Lisa; Seren and MIT Supercloud; Philly |
 | `d1`, `d2`, `r5`, `t1_robust`, `v1`–`v5`, `x1`–`x4`, `exp*`, `sc_*`, `summit_*`, `sys_*` | earlier versions and first exploration, kept for the record |
@@ -83,6 +85,7 @@ The reduced tables and result files are derived from the sources below. Please c
 | Data | Source |
 | --- | --- |
 | Marconi100 | M100 ExaData, doi:10.1038/s41597-023-02174-3, CC BY 4.0; 15-minute release doi:10.5281/zenodo.7541722 |
+| GRAAFE | code and trained weights, https://gitlab.com/ecs-lab/GRAAFE, Apache 2.0; Molan et al., Future Generation Computer Systems, 2024, doi:10.1016/j.future.2024.06.032. They are not copied here; `code/aq1_graafe.py` reads them |
 | Mira, Theta, Intrepid | Argonne Leadership Computing Facility, https://reports.alcf.anl.gov/data (free registration). This data was generated from resources of the Argonne Leadership Computing Facility, which is a DOE Office of Science User Facility supported under Contract DE-AC02-06CH11357. |
 | Stampede | FRESCO, https://www.frescodata.xyz |
 | Seren | AcmeTrace, https://huggingface.co/datasets/Qinghao/AcmeTrace, CC BY 4.0 |

@@ -1,4 +1,4 @@
-"""A second program for the comparison "which job, or when" (Section 3.8, Table "What the scores of learned models know").
+"""A second program for the comparison "which job, or when" (Section 3.6; supplement, table "What the scores of learned models know").
 
 Written from the text of the paper, without the library and without the first program. It starts from the stored scores of the
 learned models (one value for every unit, hour and training run) and the lists of lost jobs. "Which job" is computed here with

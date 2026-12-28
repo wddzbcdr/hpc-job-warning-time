@@ -8,7 +8,9 @@ TAG names the training run (seed0, seed1, seed2). Choices and results use the sa
 "NODE_FAIL" (default): jobs that the scheduler ended because of a node failure, if the failing node has a public label and
 was scored before; "any node": such jobs if any of their nodes was scored before; "lost node": every job on a node that
 fell silent and rebooted, whatever state the scheduler recorded, also COMPLETED; "lost node, not completed": of these,
-the jobs that did not complete. "scheme": how checkpoints are stored, see systems.py."""
+the jobs that did not complete. "scheme": how checkpoints are stored, see systems.py. "with": the tag of a second table
+of warnings whose sets are added; "models": the sets that compete (default "ABC"). "false": the set whose warnings
+serve as the false warnings of the positive control, instead of single ones at random times and places."""
 import json
 import sys
 from pathlib import Path
@@ -33,6 +35,9 @@ TESTS = ["saved", "saved_low", "saved_high", "spent"]
 
 read = lambda name: pd.read_parquet(DATA / f"marconi100_{name}.parquet")
 A, at = read(f"alerts_{TAG}"), read(f"alert_jobs_{TAG}")
+if "with" in SET:
+    A = pd.concat([A, read(f"alerts_{SET['with']}")], ignore_index=True)
+    at = pd.concat([at, read(f"alert_jobs_{SET['with']}")]).drop_duplicates(["unit", "t", "job"])
 blocks, jobs = read("blocks").set_index("block"), read("jobs")
 lost_all = read({"NODE_FAIL": "losses", "any node": "any_node_jobs"}.get(END, "lost_node_jobs"))
 if END == "lost node, not completed":
@@ -111,7 +116,7 @@ rows, cache = [], {}
 for f in FOLDS:
     seen = list(range(152, f))
     for b in BUDGETS:
-        c = {m: history(f, b, m) for m in "ABC"}
+        c = {m: history(f, b, m) for m in SET.get("models", "ABC")}
         c = {m: (g, on_jobs(g)) for m, g in c.items()}
         cache[f, b] = events_table({m: v[0] for m, v in c.items()}, seen), score(c, lost[lost.block.isin(seen)], f)
         for std, k in pick(*cache[f, b]).items():
@@ -125,7 +130,58 @@ R.to_csv(OUT / f"m100_choice_{NAME}.csv", index=False)
 pd.concat({k: v[1] for k, v in cache.items()}, names=["fold", "budget"]).to_csv(OUT / f"m100_scores_{NAME}.csv")
 print(R.assign(deployed=R.pick != "none").groupby("standard", sort=False)[["deployed", "later", "expected", "saved", "spent"]].sum().round(2).to_string())
 
-if REPS:
+
+def firsts(t):
+    """the times at which a new notification starts, as jc.notifications counts them"""
+    out, until = [], -np.inf
+    for x in np.unique(t):
+        if x >= until:
+            out.append(x)
+            until = x + W.merge * 60
+    return np.array(out)
+
+
+if REPS and "false" in SET:                                           # PROTOCOL_v1_addendum_AI.md
+    # Timely warnings replace a random part of the notifications of a real model: at most half, and the number of notifications stays the same.
+    rng, got = np.random.default_rng(3), []
+    index = jc.JobIndex(read("job_rows"))
+    empty = event_all[~event_all.job].drop(columns="job").assign(inc=lambda d: d.S)          # events of nodes without a job
+    for f in FOLDS:
+        seen, start = lost[lost.block.isin(range(152, f))], blocks.start[f]
+        for b in (0.5, 1, 2, 5):
+            now = {m: A[(A["set"] == m) & (A.budget == b) & (A.fold == f) & (A.part == "t")] for m in SET.get("models", "ABC")}
+            alone = {m: outcome((g, on_jobs(g)), f) for m, g in now.items()}
+            real = pd.concat([history(f, b, SET["false"]), now[SET["false"]]])[["unit", "t"]]
+            real_jobs, first = on_jobs(real), firsts(real.t.values)
+            k_real, k_jobs = (np.searchsorted(first, d.t.values, "right") for d in (real, real_jobs))
+            e, t = cache[f, b]
+            for r in (0.1, 0.2, 0.4, 0.8):
+                for _ in range(REPS):
+                    past, late = {}, {}
+                    for k, target in (("useful", lost_all), ("useless", empty)):
+                        right = jc.synthetic(target, r, 1.0, UNITS, blocks.start[152], blocks.stop[f], rng, w=W)
+                        own = firsts(right.t.values)
+                        n = min(len(own), len(first) // 2)
+                        right = right[np.isin(np.searchsorted(own, right.t.values, "right"), 1 + rng.choice(len(own), n, replace=False))]
+                        gone = 1 + rng.choice(len(first), n, replace=False)
+                        g = pd.concat([real[~np.isin(k_real, gone)], right[["unit", "t"]]])
+                        j = pd.concat([real_jobs[~np.isin(k_jobs, gone)], index.at(right)])
+                        past[k], late[k] = (g[g.t < start], j[j.t < start]), outcome((g[g.t >= start], j[j.t >= start]), f)
+                        late[k]["right"] = n / len(first)
+                    table = pd.concat([t, score(past, seen, f)])
+                    p = pick(pd.concat([e, events_table({k: v[0] for k, v in past.items()}, list(range(152, f)))]), table)
+                    verdict = jc.choose(table)[1].verdict                  # what both tests say about the useful and the useless one
+                    p["test 1 and point estimate"] = jc.choose(table.assign(saved_low=table.saved))[0]      # test 2 without its confidence limit
+                    for std, k in {**p, "always the useful one": "useful"}.items():
+                        o = late[k] if k in late else alone[k] if k else outcome(None, f)
+                        got.append((SET["false"], f, b, r, round(late["useful"]["right"], 4), verdict["useful"], verdict["useless"], std,
+                                    k if k in late else "none" if k is None else "real model", o["later"], round(o["expected"], 3), round(o["saved"], 1), round(o["spent"], 1)))
+    G = pd.DataFrame(got, columns=["false", "fold", "budget", "recall", "right", "verdict_useful", "verdict_useless", "standard", "pick", "later", "expected", "saved", "spent"])
+    print("control with the false warnings of set", SET["false"])
+    print(G.groupby(["recall", "standard"], sort=False).pick.value_counts(normalize=True).unstack(fill_value=0).round(3).to_string())
+    print(G.assign(net=G.saved - G.spent).groupby(["standard", "recall"], sort=False)[["later", "net"]].mean().unstack().round(2).to_string())
+    G.to_csv(OUT / f"m100_control_{NAME}.csv", index=False)
+elif REPS:
     rng, got = np.random.default_rng(2), []
     index = jc.JobIndex(read("job_rows"))
     empty = event_all[~event_all.job].drop(columns="job").assign(inc=lambda d: d.S)          # events of nodes without a job

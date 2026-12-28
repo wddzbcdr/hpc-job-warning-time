@@ -1,4 +1,4 @@
-"""Second program for the checkpoint intervals that are adapted to the risk of a job (Section 4.8), written from the frozen plan (addendum O). It uses neither the library nor the first programs.
+"""Second program for the checkpoint intervals that are adapted to the risk of a job (Section 4.4), written from the frozen plan (addendum O). It uses neither the library nor the first programs.
 
 A job may write a checkpoint at every full half hour. It writes one when the time since the last one, or since its start, has reached its interval sqrt(2 C / risk), but at least half an hour. The risk
 per hour is that of its group: ten groups with the same number of node-hours, ordered by the score, with the interrupted nodes per node-hour of the selection period, made monotone. Before its first score a job has

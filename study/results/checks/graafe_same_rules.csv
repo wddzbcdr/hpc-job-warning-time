@@ -1,0 +1,10 @@
+predictor,quantity,here,before,equal
+A,AUROC 15 to 90 minutes before the loss,0.5997553828042327,0.5997553828042327,True
+A,"score by time to the loss, largest difference of 12 values",4.9555973852477564e-05,0.0,True
+A,warnings of four folds at six budgets,173964.0,173964.0,True
+B,AUROC 15 to 90 minutes before the loss,0.5492924834656085,0.5492924834656085,True
+B,"score by time to the loss, largest difference of 12 values",4.841651765585819e-05,0.0,True
+B,warnings of four folds at six budgets,9928.0,9928.0,True
+C,AUROC 15 to 90 minutes before the loss,0.5894601197089947,0.5894601197089947,True
+C,"score by time to the loss, largest difference of 12 values",4.9862713523363134e-05,0.0,True
+C,warnings of four folds at six budgets,124478.0,124478.0,True

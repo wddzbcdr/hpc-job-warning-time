@@ -1,4 +1,4 @@
-"""Second program for the experiment with late loss times (Section 4.2), written from the text of the paper. It uses neither the library nor the first program.
+"""Second program for the experiment with late loss times (Section 4.1), written from the text of the paper. It uses neither the library nor the first program.
 
 The loss times of Mira and Theta move later by up to 30 minutes, everything else stays. For every size of the guard the rules are chosen again on the first 60% of the period with the 95% limit per candidate, with test 1 and
 with both tests, and the chosen rule is scored on the last 40%. The best checkpoint interval is chosen again as well. The guard concerns the extra checkpoints: one that was finished less than g before the recorded loss does not count.

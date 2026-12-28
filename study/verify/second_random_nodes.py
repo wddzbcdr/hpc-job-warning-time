@@ -1,4 +1,4 @@
-"""Second program for one control on Marconi100 (Section 4.6): would the predictors that the event standard deploys have saved as much on random nodes? Written from the text of the paper, without the
+"""Second program for one control on Marconi100 (Section 4.3): would the predictors that the event standard deploys have saved as much on random nodes? Written from the text of the paper, without the
 library, the replay engine (code/replay_engine.py) or the first program (code/ab5_replay.py).
 
 Every warning keeps its time. Its node is drawn at random from the nodes that were scored at that moment, without those that got a warning in the last 60 minutes of the same draw. The jobs on the drawn nodes

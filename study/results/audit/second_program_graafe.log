@@ -1,0 +1,5 @@
+m100 graafe_machine_alone intervals by block {153: 16, 154: 16, 155: inf, 156: inf, 157: inf, 158: inf}
+m100 graafe_machine_with intervals by block {153: 16, 154: 16, 155: inf, 156: inf, 157: inf, 158: inf}
+m100 graafe_rack_alone intervals by block {153: 16, 154: 16, 155: inf, 156: inf, 157: inf, 158: inf}
+m100 graafe_rack_with intervals by block {153: 16, 154: 16, 155: inf, 156: inf, 157: inf, 158: inf}
+m100_graafe: 9672 numbers equal, 0 different

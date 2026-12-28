@@ -2,7 +2,7 @@
 
 These plans were written before the results that they concern were computed. They are in Chinese, except S, T and U, which are in English. There is no plan K.
 
-For 27 of the 33 plans a SHA-256 hash was written into the working log at the time (`../results/checks/plan_hashes.csv`). The other six have only a date. The log itself is not part of this repository, so the order of plan and result rests on the author's records. Notes on deviations were added later, under the last heading of some plans.
+For 29 of the 35 plans a SHA-256 hash was written into the working log at the time (`../results/checks/plan_hashes.csv`). The other six have only a date. The log itself is not part of this repository, so the order of plan and result rests on the author's records. Notes on deviations were added later, under the last heading of some plans.
 
 | Plan | Written (Pacific time) | Subject |
 | --- | --- | --- |
@@ -39,3 +39,5 @@ For 27 of the 33 plans a SHA-256 hash was written into the working log at the ti
 | `AE` | 27 December, 02:04 | rates per day with data |
 | `AF` | 27 December, 02:22 | a wider list of lost jobs on Marconi100 |
 | `AG` | 27 December, 02:36 | correction of the simulation of the months of records |
+| `AH` | 27 December, 11:02 | GRAAFE, a predictor that others published for Marconi100, under the same tests |
+| `AI` | 27 December, 12:53 | positive control with the false warnings of real predictors |

@@ -1,4 +1,4 @@
-"""Second program for the ranking of units by their failure history (Section 4.9, last paragraph; addendum T), written from the text of the plan. It does not use the first program or the library.
+"""Second program for the ranking of units by their failure history (supplement, "Help for the next job"; addendum T), written from the text of the plan. It does not use the first program or the library.
 
 Once a week every unit gets a score: the number of its earlier losses, each weighted by exp(-age / tau). A loss counts if the unit had none in the 24 hours before it. The first program recomputes the
 score each week and ranks all units; this one carries the score along from week to week and compares each failing unit with all others. Equal scores count one half, and the places of the top 5% are

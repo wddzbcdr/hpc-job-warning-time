@@ -75,8 +75,16 @@ schedule,marconi100,"best interval + warnings 0.4 0.05, 0.1 of the memory, partn
 schedule,marconi100,"best interval + warnings 0.4 0.05, 0.1 of the memory, partner: lost work (% of node-hours)",0.0547207737835278,0.05472077378352786,1e-09,True
 schedule,marconi100,"best interval + warnings 0.1 0.5, 0.1 of the memory, partner: checkpoints (% of node-hours)",0.0233560166973716,0.023356016697371612,1e-09,True
 schedule,marconi100,"best interval + warnings 0.1 0.5, 0.1 of the memory, partner: lost work (% of node-hours)",0.0796752302620271,0.0796752302620272,1e-09,True
+saving,marconi100,"saving of the best interval, 0.1 of the memory, partner",0.1662784218017998,0.16627842180179964,1e-09,True
+saving,marconi100,"incidents, 0.1 of the memory, partner",93.0,93.0,1e-09,True
+saving,marconi100,"saving of the best interval, 0.1 of the memory, partner: low (95%, new draws)",-0.4004760671587885,-0.40508108097075735,0.015,True
+saving,marconi100,"saving of the best interval, 0.1 of the memory, partner: high (95%, new draws)",0.4363217530628167,0.4387324604238172,0.015,True
 pays,marconi100,"precision that pays without, 0.1 of the memory, partner (%)",0.4054281786545834,0.4054281786545834,1e-09,True
+"pays, limits",marconi100,"precision that pays without, 0.1 of the memory, partner (%): low (95%, new draws)",0.2327102282891994,0.23304696379596457,0.0069813068486759815,True
+"pays, limits",marconi100,"precision that pays without, 0.1 of the memory, partner (%): high (95%, new draws)",0.8628705717114463,0.8539651622160812,0.02588611715134339,True
 pays,marconi100,"precision that pays with a schedule, 0.1 of the memory, partner (%)",0.5914995122195222,0.5914995122195222,1e-09,True
+"pays, limits",marconi100,"precision that pays with a schedule, 0.1 of the memory, partner (%): low (95%, new draws)",0.373841318145493,0.3764206808040859,0.01121523954436479,True
+"pays, limits",marconi100,"precision that pays with a schedule, 0.1 of the memory, partner (%): high (95%, new draws)",1.094869418033919,1.0869078238757046,0.029999999999999995,True
 schedule,marconi100,"best interval, 0.1 of the memory, shared (hours; -1 = none)",16.0,16.0,1e-09,True
 schedule,marconi100,"no checkpoint, 0.1 of the memory, shared: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
 schedule,marconi100,"no checkpoint, 0.1 of the memory, shared: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
@@ -151,7 +159,11 @@ schedule,marconi100,"best interval + warnings 0.4 0.05, 0.3 of the memory, partn
 schedule,marconi100,"best interval + warnings 0.1 0.5, 0.3 of the memory, partner: checkpoints (% of node-hours)",0.000296738896978,0.0002967388969780719,1e-09,True
 schedule,marconi100,"best interval + warnings 0.1 0.5, 0.3 of the memory, partner: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
 pays,marconi100,"precision that pays without, 0.3 of the memory, partner (%)",1.2162845359637502,1.2162845359637502,1e-09,True
+"pays, limits",marconi100,"precision that pays without, 0.3 of the memory, partner (%): low (95%, new draws)",0.6969252396940655,0.6991408913878937,0.020907757190821965,True
+"pays, limits",marconi100,"precision that pays without, 0.3 of the memory, partner (%): high (95%, new draws)",2.612430019329671,2.5618954866482437,0.03,True
 pays,marconi100,"precision that pays with a schedule, 0.3 of the memory, partner (%)",1.2162845359637502,1.2162845359637502,1e-09,True
+"pays, limits",marconi100,"precision that pays with a schedule, 0.3 of the memory, partner (%): low (95%, new draws)",0.6944151421630212,0.6991408913878937,0.020832454264890637,True
+"pays, limits",marconi100,"precision that pays with a schedule, 0.3 of the memory, partner (%): high (95%, new draws)",2.6234629090069617,2.5618954866482437,0.029999999999999995,True
 schedule,marconi100,"best interval, 0.3 of the memory, shared (hours; -1 = none)",-1.0,-1.0,1e-09,True
 schedule,marconi100,"no checkpoint, 0.3 of the memory, shared: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
 schedule,marconi100,"no checkpoint, 0.3 of the memory, shared: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
@@ -226,7 +238,11 @@ schedule,marconi100,"best interval + warnings 0.4 0.05, 1 of the memory, partner
 schedule,marconi100,"best interval + warnings 0.1 0.5, 1 of the memory, partner: checkpoints (% of node-hours)",0.0009891296565935,0.000989129656593573,1e-09,True
 schedule,marconi100,"best interval + warnings 0.1 0.5, 1 of the memory, partner: lost work (% of node-hours)",0.1205757598062953,0.12057575980629541,1e-09,True
 pays,marconi100,"precision that pays without, 1 of the memory, partner (%)",4.054281786545833,4.054281786545834,1e-09,True
+"pays, limits",marconi100,"precision that pays without, 1 of the memory, partner (%): low (95%, new draws)",2.325730027683772,2.330469637959646,0.030000000000000002,True
+"pays, limits",marconi100,"precision that pays without, 1 of the memory, partner (%): high (95%, new draws)",8.678434781100847,8.539651622160813,0.03,True
 pays,marconi100,"precision that pays with a schedule, 1 of the memory, partner (%)",4.054281786545833,4.054281786545834,1e-09,True
+"pays, limits",marconi100,"precision that pays with a schedule, 1 of the memory, partner (%): low (95%, new draws)",2.352065004241749,2.330469637959646,0.029999999999999995,True
+"pays, limits",marconi100,"precision that pays with a schedule, 1 of the memory, partner (%): high (95%, new draws)",8.697425589419806,8.539651622160813,0.030000000000000002,True
 schedule,marconi100,"best interval, 1 of the memory, shared (hours; -1 = none)",-1.0,-1.0,1e-09,True
 schedule,marconi100,"no checkpoint, 1 of the memory, shared: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
 schedule,marconi100,"no checkpoint, 1 of the memory, shared: lost work (% of node-hours)",0.1334384152484916,0.13343841524849165,1e-09,True
@@ -300,8 +316,16 @@ schedule,stampede,"best interval + warnings 0.4 0.05, 0.1 of the memory: checkpo
 schedule,stampede,"best interval + warnings 0.4 0.05, 0.1 of the memory: lost work (% of node-hours)",0.0352993783359442,0.035299378335944244,1e-09,True
 schedule,stampede,"best interval + warnings 0.1 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.0671031694331479,0.06710316943314797,1e-09,True
 schedule,stampede,"best interval + warnings 0.1 0.5, 0.1 of the memory: lost work (% of node-hours)",0.0447462403579699,0.044746240357969896,1e-09,True
+saving,stampede,"saving of the best interval, 0.1 of the memory",0.7573044748179285,0.7573044748179285,1e-09,True
+saving,stampede,"incidents, 0.1 of the memory",225.0,225.0,1e-09,True
+saving,stampede,"saving of the best interval, 0.1 of the memory: low (95%, new draws)",0.6072030994502463,0.6054674377905673,0.015,True
+saving,stampede,"saving of the best interval, 0.1 of the memory: high (95%, new draws)",0.8272693936433121,0.8288009733453141,0.015,True
 pays,stampede,"precision that pays without, 0.1 of the memory (%)",0.1431050284168972,0.1431050284168973,1e-09,True
+"pays, limits",stampede,"precision that pays without, 0.1 of the memory (%): low (95%, new draws)",0.1072284747916989,0.10762742668022539,0.0032168542437509672,True
+"pays, limits",stampede,"precision that pays without, 0.1 of the memory (%): high (95%, new draws)",0.2028657796430767,0.20038046736511886,0.0060859733892923,True
 pays,stampede,"precision that pays with a schedule, 0.1 of the memory (%)",1.4562945405566177,1.4562945405566181,1e-09,True
+"pays, limits",stampede,"precision that pays with a schedule, 0.1 of the memory (%): low (95%, new draws)",1.0168083859083292,1.0136498701081678,0.03,True
+"pays, limits",stampede,"precision that pays with a schedule, 0.1 of the memory (%): high (95%, new draws)",2.241663652676307,2.2331607236834863,0.03,True
 schedule,stampede,"best interval, 0.3 of the memory (hours; -1 = none)",3.0,3.0,1e-09,True
 schedule,stampede,"no checkpoint, 0.3 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
 schedule,stampede,"no checkpoint, 0.3 of the memory: lost work (% of node-hours)",0.4735867897696985,0.47358678976969854,1e-09,True
@@ -325,8 +349,16 @@ schedule,stampede,"best interval + warnings 0.4 0.05, 0.3 of the memory: checkpo
 schedule,stampede,"best interval + warnings 0.4 0.05, 0.3 of the memory: lost work (% of node-hours)",0.0540837536191757,0.054083753619175744,1e-09,True
 schedule,stampede,"best interval + warnings 0.1 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.0949444416237372,0.09494444162373726,1e-09,True
 schedule,stampede,"best interval + warnings 0.1 0.5, 0.3 of the memory: lost work (% of node-hours)",0.0727740108201353,0.07277401082013535,1e-09,True
+saving,stampede,"saving of the best interval, 0.3 of the memory",0.6330859844000458,0.6330859844000458,1e-09,True
+saving,stampede,"incidents, 0.3 of the memory",225.0,225.0,1e-09,True
+saving,stampede,"saving of the best interval, 0.3 of the memory: low (95%, new draws)",0.4172903261108034,0.41541311680082366,0.015,True
+saving,stampede,"saving of the best interval, 0.3 of the memory: high (95%, new draws)",0.7353380977520256,0.7372657467666728,0.015,True
 pays,stampede,"precision that pays without, 0.3 of the memory (%)",0.4293150852506917,0.42931508525069173,1e-09,True
+"pays, limits",stampede,"precision that pays without, 0.3 of the memory (%): low (95%, new draws)",0.3215766284560562,0.32288228004067604,0.009647298853681686,True
+"pays, limits",stampede,"precision that pays without, 0.3 of the memory (%): high (95%, new draws)",0.6007907131720462,0.6011414020953563,0.018023721395161386,True
 pays,stampede,"precision that pays with a schedule, 0.3 of the memory (%)",1.513862184185889,1.5138621841858884,1e-09,True
+"pays, limits",stampede,"precision that pays with a schedule, 0.3 of the memory (%): low (95%, new draws)",1.039703368051159,1.0432256700079134,0.03,True
+"pays, limits",stampede,"precision that pays with a schedule, 0.3 of the memory (%): high (95%, new draws)",2.371929219209934,2.3885824642086773,0.03,True
 schedule,stampede,"best interval, 1 of the memory (hours; -1 = none)",6.0,6.0,1e-09,True
 schedule,stampede,"no checkpoint, 1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
 schedule,stampede,"no checkpoint, 1 of the memory: lost work (% of node-hours)",0.4735867897696985,0.47358678976969854,1e-09,True
@@ -350,8 +382,16 @@ schedule,stampede,"best interval + warnings 0.4 0.05, 1 of the memory: checkpoin
 schedule,stampede,"best interval + warnings 0.4 0.05, 1 of the memory: lost work (% of node-hours)",0.0942842792632838,0.09428427926328391,1e-09,True
 schedule,stampede,"best interval + warnings 0.1 0.5, 1 of the memory: checkpoints (% of node-hours)",0.1429459218906498,0.14294592189064986,1e-09,True
 schedule,stampede,"best interval + warnings 0.1 0.5, 1 of the memory: lost work (% of node-hours)",0.132918685445842,0.13291868544584207,1e-09,True
+saving,stampede,"saving of the best interval, 1 of the memory",0.3915939853164399,0.39159398531643985,1e-09,True
+saving,stampede,"incidents, 1 of the memory",225.0,225.0,1e-09,True
+saving,stampede,"saving of the best interval, 1 of the memory: low (95%, new draws)",0.0720652242615154,0.06648557482830333,0.015,True
+saving,stampede,"saving of the best interval, 1 of the memory: high (95%, new draws)",0.5542770878226299,0.5551522100169247,0.015,True
 pays,stampede,"precision that pays without, 1 of the memory (%)",1.4310502841689725,1.4310502841689725,1e-09,True
+"pays, limits",stampede,"precision that pays without, 1 of the memory (%): low (95%, new draws)",1.0768149584965994,1.0762742668022536,0.029999999999999995,True
+"pays, limits",stampede,"precision that pays without, 1 of the memory (%): high (95%, new draws)",1.9957570788416028,2.003804673651188,0.03,True
 pays,stampede,"precision that pays with a schedule, 1 of the memory (%)",3.755953396830484,3.7559533968304852,1e-09,True
+"pays, limits",stampede,"precision that pays with a schedule, 1 of the memory (%): low (95%, new draws)",2.778759489917942,2.7642828789271334,0.03,True
+"pays, limits",stampede,"precision that pays with a schedule, 1 of the memory (%): high (95%, new draws)",5.414090413229549,5.417302953360213,0.03,True
 schedule,mira,"best interval, 0.1 of the memory (hours; -1 = none)",6.0,6.0,1e-09,True
 schedule,mira,"no checkpoint, 0.1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
 schedule,mira,"no checkpoint, 0.1 of the memory: lost work (% of node-hours)",1.6736653177632022,1.6736653177632013,1e-09,True
@@ -375,8 +415,16 @@ schedule,mira,"best interval + warnings 0.4 0.05, 0.1 of the memory: checkpoints
 schedule,mira,"best interval + warnings 0.4 0.05, 0.1 of the memory: lost work (% of node-hours)",0.3926565317938889,0.3926565317938889,1e-09,True
 schedule,mira,"best interval + warnings 0.1 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.2608597111823605,0.26085971118236045,1e-09,True
 schedule,mira,"best interval + warnings 0.1 0.5, 0.1 of the memory: lost work (% of node-hours)",0.5526484907015041,0.552648490701504,1e-09,True
+saving,mira,"saving of the best interval, 0.1 of the memory",0.4838532326808396,0.4838532326808396,1e-09,True
+saving,mira,"incidents, 0.1 of the memory",301.0,301.0,1e-09,True
+saving,mira,"saving of the best interval, 0.1 of the memory: low (95%, new draws)",0.3522858822073269,0.3590324153147855,0.015,True
+saving,mira,"saving of the best interval, 0.1 of the memory: high (95%, new draws)",0.5754310874898158,0.5743247291997483,0.015,True
 pays,mira,"precision that pays without, 0.1 of the memory (%)",1.0839926639723194,1.0839926639723194,1e-09,True
+"pays, limits",mira,"precision that pays without, 0.1 of the memory (%): low (95%, new draws)",0.9096211002765664,0.9124087795275884,0.02728863300829699,True
+"pays, limits",mira,"precision that pays without, 0.1 of the memory (%): high (95%, new draws)",1.3133557088949468,1.3208309470217947,0.03,True
 pays,mira,"precision that pays with a schedule, 0.1 of the memory (%)",2.6547155211431788,2.6547155211431788,1e-09,True
+"pays, limits",mira,"precision that pays with a schedule, 0.1 of the memory (%): low (95%, new draws)",2.314120452997217,2.306455497612475,0.030000000000000002,True
+"pays, limits",mira,"precision that pays with a schedule, 0.1 of the memory (%): high (95%, new draws)",3.0845169712543563,3.090626678328375,0.03,True
 schedule,mira,"best interval, 0.3 of the memory (hours; -1 = none)",8.0,8.0,1e-09,True
 schedule,mira,"no checkpoint, 0.3 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
 schedule,mira,"no checkpoint, 0.3 of the memory: lost work (% of node-hours)",1.6736653177632022,1.6736653177632013,1e-09,True
@@ -400,8 +448,16 @@ schedule,mira,"best interval + warnings 0.4 0.05, 0.3 of the memory: checkpoints
 schedule,mira,"best interval + warnings 0.4 0.05, 0.3 of the memory: lost work (% of node-hours)",0.6656530811100426,0.6656530811100425,1e-09,True
 schedule,mira,"best interval + warnings 0.1 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.4798391105509367,0.4798391105509366,1e-09,True
 schedule,mira,"best interval + warnings 0.1 0.5, 0.3 of the memory: lost work (% of node-hours)",0.8250141024894013,0.8250141024894011,1e-09,True
+saving,mira,"saving of the best interval, 0.3 of the memory",0.1928501412269991,0.19285014122699895,1e-09,True
+saving,mira,"incidents, 0.3 of the memory",301.0,301.0,1e-09,True
+saving,mira,"saving of the best interval, 0.3 of the memory: low (95%, new draws)",0.0323176069913822,0.03413054340308818,0.015,True
+saving,mira,"saving of the best interval, 0.3 of the memory: high (95%, new draws)",0.3060257166332708,0.3096461171329558,0.015,True
 pays,mira,"precision that pays without, 0.3 of the memory (%)",3.3967604942018386,3.396760494201839,1e-09,True
+"pays, limits",mira,"precision that pays without, 0.3 of the memory (%): low (95%, new draws)",2.848924522527447,2.8445226618309882,0.03,True
+"pays, limits",mira,"precision that pays without, 0.3 of the memory (%): high (95%, new draws)",4.122345230688405,4.145502935942109,0.03,True
 pays,mira,"precision that pays with a schedule, 0.3 of the memory (%)",7.169660124986516,7.1696601249865175,1e-09,True
+"pays, limits",mira,"precision that pays with a schedule, 0.3 of the memory (%): low (95%, new draws)",6.186581930614464,6.20107111306365,0.03,True
+"pays, limits",mira,"precision that pays with a schedule, 0.3 of the memory (%): high (95%, new draws)",8.405479069712394,8.419415174704675,0.030000000000000002,True
 schedule,mira,"best interval, 1 of the memory (hours; -1 = none)",16.0,16.0,1e-09,True
 schedule,mira,"no checkpoint, 1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
 schedule,mira,"no checkpoint, 1 of the memory: lost work (% of node-hours)",1.6736653177632022,1.6736653177632013,1e-09,True
@@ -425,8 +481,16 @@ schedule,mira,"best interval + warnings 0.4 0.05, 1 of the memory: checkpoints (
 schedule,mira,"best interval + warnings 0.4 0.05, 1 of the memory: lost work (% of node-hours)",1.1940202024288205,1.1940202024288202,1e-09,True
 schedule,mira,"best interval + warnings 0.1 0.5, 1 of the memory: checkpoints (% of node-hours)",0.4759413035040062,0.47594130350400615,1e-09,True
 schedule,mira,"best interval + warnings 0.1 0.5, 1 of the memory: lost work (% of node-hours)",1.3253719696050092,1.3253719696050088,1e-09,True
+saving,mira,"saving of the best interval, 1 of the memory",-0.091015837607371,-0.09101583760737109,1e-09,True
+saving,mira,"incidents, 1 of the memory",301.0,301.0,1e-09,True
+saving,mira,"saving of the best interval, 1 of the memory: low (95%, new draws)",-0.2546426187381218,-0.2565052804247763,0.015,True
+saving,mira,"saving of the best interval, 1 of the memory: high (95%, new draws)",0.0553278604065983,0.05700504719165172,0.015,True
 pays,mira,"precision that pays without, 1 of the memory (%)",28.75839086725605,28.758390867256047,1e-09,True
+"pays, limits",mira,"precision that pays without, 1 of the memory (%): low (95%, new draws)",23.77123518415938,23.77638395558681,0.03,True
+"pays, limits",mira,"precision that pays without, 1 of the memory (%): high (95%, new draws)",35.643317701279884,35.86985375392442,0.029999999999999995,True
 pays,mira,"precision that pays with a schedule, 1 of the memory (%)",39.045925453856974,39.045925453856974,1e-09,True
+"pays, limits",mira,"precision that pays with a schedule, 1 of the memory (%): low (95%, new draws)",32.9851719663904,32.91370141435703,0.03,True
+"pays, limits",mira,"precision that pays with a schedule, 1 of the memory (%): high (95%, new draws)",47.15646053419842,47.49000596790921,0.03,True
 schedule,theta,"best interval, 0.1 of the memory (hours; -1 = none)",6.0,6.0,1e-09,True
 schedule,theta,"no checkpoint, 0.1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
 schedule,theta,"no checkpoint, 0.1 of the memory: lost work (% of node-hours)",2.157779939089925,2.1577799390899255,1e-09,True
@@ -450,8 +514,16 @@ schedule,theta,"best interval + warnings 0.4 0.05, 0.1 of the memory: checkpoint
 schedule,theta,"best interval + warnings 0.4 0.05, 0.1 of the memory: lost work (% of node-hours)",0.4362073849568639,0.4362073849568639,1e-09,True
 schedule,theta,"best interval + warnings 0.1 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.5587952259947826,0.5587952259947825,1e-09,True
 schedule,theta,"best interval + warnings 0.1 0.5, 0.1 of the memory: lost work (% of node-hours)",0.6214864220930544,0.6214864220930544,1e-09,True
+saving,theta,"saving of the best interval, 0.1 of the memory",0.4263265068972133,0.4263265068972133,1e-09,True
+saving,theta,"incidents, 0.1 of the memory",190.0,190.0,1e-09,True
+saving,theta,"saving of the best interval, 0.1 of the memory: low (95%, new draws)",0.3081182645676779,0.30852250581193014,0.015,True
+saving,theta,"saving of the best interval, 0.1 of the memory: high (95%, new draws)",0.5154890313259759,0.5135897448571738,0.015,True
 pays,theta,"precision that pays without, 0.1 of the memory (%)",1.461581060846141,1.4615810608461408,1e-09,True
+"pays, limits",theta,"precision that pays without, 0.1 of the memory (%): low (95%, new draws)",1.184868287120043,1.1874414501092398,0.03,True
+"pays, limits",theta,"precision that pays without, 0.1 of the memory (%): high (95%, new draws)",1.8541522515565216,1.8558206428975648,0.03,True
 pays,theta,"precision that pays with a schedule, 0.1 of the memory (%)",4.222572969064911,4.22257296906491,1e-09,True
+"pays, limits",theta,"precision that pays with a schedule, 0.1 of the memory (%): low (95%, new draws)",3.5090098996561854,3.510417085054356,0.03,True
+"pays, limits",theta,"precision that pays with a schedule, 0.1 of the memory (%): high (95%, new draws)",5.177185869165596,5.210740609758965,0.03,True
 schedule,theta,"best interval, 0.3 of the memory (hours; -1 = none)",16.0,16.0,1e-09,True
 schedule,theta,"no checkpoint, 0.3 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
 schedule,theta,"no checkpoint, 0.3 of the memory: lost work (% of node-hours)",2.157779939089925,2.1577799390899255,1e-09,True
@@ -475,8 +547,16 @@ schedule,theta,"best interval + warnings 0.4 0.05, 0.3 of the memory: checkpoint
 schedule,theta,"best interval + warnings 0.4 0.05, 0.3 of the memory: lost work (% of node-hours)",1.156025469252167,1.1560254692521668,1e-09,True
 schedule,theta,"best interval + warnings 0.1 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.3690597352373516,0.3690597352373516,1e-09,True
 schedule,theta,"best interval + warnings 0.1 0.5, 0.3 of the memory: lost work (% of node-hours)",1.4042261060245125,1.404226106024512,1e-09,True
+saving,theta,"saving of the best interval, 0.3 of the memory",0.1441093343947472,0.14410933439474727,1e-09,True
+saving,theta,"incidents, 0.3 of the memory",190.0,190.0,1e-09,True
+saving,theta,"saving of the best interval, 0.3 of the memory: low (95%, new draws)",0.0084300240785124,0.006139022546554116,0.015,True
+saving,theta,"saving of the best interval, 0.3 of the memory: high (95%, new draws)",0.2624291346842506,0.26244543190011416,0.015,True
 pays,theta,"precision that pays without, 0.3 of the memory (%)",7.088318429908498,7.088318429908498,1e-09,True
+"pays, limits",theta,"precision that pays without, 0.3 of the memory (%): low (95%, new draws)",5.883772404711447,5.877039732098838,0.03,True
+"pays, limits",theta,"precision that pays without, 0.3 of the memory (%): high (95%, new draws)",8.785317116290454,8.769101260954445,0.03,True
 pays,theta,"precision that pays with a schedule, 0.3 of the memory (%)",9.722761889305357,9.722761889305357,1e-09,True
+"pays, limits",theta,"precision that pays with a schedule, 0.3 of the memory (%): low (95%, new draws)",7.989372621262546,7.939317478117523,0.03,True
+"pays, limits",theta,"precision that pays with a schedule, 0.3 of the memory (%): high (95%, new draws)",12.220632327339182,12.251222515138906,0.03,True
 schedule,theta,"best interval, 1 of the memory (hours; -1 = none)",48.0,48.0,1e-09,True
 schedule,theta,"no checkpoint, 1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
 schedule,theta,"no checkpoint, 1 of the memory: lost work (% of node-hours)",2.157779939089925,2.1577799390899255,1e-09,True
@@ -500,5 +580,108 @@ schedule,theta,"best interval + warnings 0.4 0.05, 1 of the memory: checkpoints 
 schedule,theta,"best interval + warnings 0.4 0.05, 1 of the memory: lost work (% of node-hours)",2.136178005149527,2.136178005149527,1e-09,True
 schedule,theta,"best interval + warnings 0.1 0.5, 1 of the memory: checkpoints (% of node-hours)",0.0245008777365516,0.024500877736551598,1e-09,True
 schedule,theta,"best interval + warnings 0.1 0.5, 1 of the memory: lost work (% of node-hours)",2.152379455604826,2.152379455604826,1e-09,True
+saving,theta,"saving of the best interval, 1 of the memory",-0.0003777589786602,-0.00037775897866021424,1e-09,True
+saving,theta,"incidents, 1 of the memory",190.0,190.0,1e-09,True
+saving,theta,"saving of the best interval, 1 of the memory: low (95%, new draws)",-0.0004825275687874,-0.0004779155182459083,0.015,True
+saving,theta,"saving of the best interval, 1 of the memory: high (95%, new draws)",-0.0003059550748663,-0.00030563012327436965,0.015,True
 pays,theta,"precision that pays without, 1 of the memory (%)",223.11466966691705,223.11466966691694,1e-09,True
+"pays, limits",theta,"precision that pays without, 1 of the memory (%): low (95%, new draws)",154.47384003236056,153.64004418797725,0.029999999999999995,True
+"pays, limits",theta,"precision that pays without, 1 of the memory (%): high (95%, new draws)",337.5663387836927,341.28999003045635,0.030000000000000002,True
 pays,theta,"precision that pays with a schedule, 1 of the memory (%)",252.54137912019817,252.5413791201981,1e-09,True
+"pays, limits",theta,"precision that pays with a schedule, 1 of the memory (%): low (95%, new draws)",191.88284817582303,190.30567699926564,0.03,True
+"pays, limits",theta,"precision that pays with a schedule, 1 of the memory (%): high (95%, new draws)",352.33285768765137,352.00192801107033,0.029999999999999995,True
+schedule,intrepid,"best interval, 0.1 of the memory (hours; -1 = none)",3.0,3.0,1e-09,True
+schedule,intrepid,"no checkpoint, 0.1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,intrepid,"no checkpoint, 0.1 of the memory: lost work (% of node-hours)",1.1995302205701264,1.1995302205701264,1e-09,True
+schedule,intrepid,"every hour, 0.1 of the memory: checkpoints (% of node-hours)",0.6811334443800854,0.6811334443800853,1e-09,True
+schedule,intrepid,"every hour, 0.1 of the memory: lost work (% of node-hours)",0.0764192139762359,0.07641921397623598,1e-09,True
+schedule,intrepid,"best single interval, 0.1 of the memory: checkpoints (% of node-hours)",0.2015132231832039,0.20151322318320386,1e-09,True
+schedule,intrepid,"best single interval, 0.1 of the memory: lost work (% of node-hours)",0.23017845892659,0.23017845892658995,1e-09,True
+schedule,intrepid,"perfect warnings, 0.1 of the memory: checkpoints (% of node-hours)",0.0013784826988129,0.001378482698812946,1e-09,True
+schedule,intrepid,"perfect warnings, 0.1 of the memory: lost work (% of node-hours)",0.0323307393928789,0.03233073939287906,1e-09,True
+schedule,intrepid,"warnings 0.4 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.0014255811099132,0.0014255811099132623,1e-09,True
+schedule,intrepid,"warnings 0.4 0.5, 0.1 of the memory: lost work (% of node-hours)",0.7326504280992273,0.7326504280992272,1e-09,True
+schedule,intrepid,"warnings 0.4 0.05, 0.1 of the memory: checkpoints (% of node-hours)",0.0171609656568987,0.017160965656898775,1e-09,True
+schedule,intrepid,"warnings 0.4 0.05, 0.1 of the memory: lost work (% of node-hours)",0.7326504280992273,0.7326504280992272,1e-09,True
+schedule,intrepid,"warnings 0.1 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.0003563952774783,0.00035639527747831557,1e-09,True
+schedule,intrepid,"warnings 0.1 0.5, 0.1 of the memory: lost work (% of node-hours)",1.0828102724524014,1.0828102724524014,1e-09,True
+schedule,intrepid,"best interval + perfect warnings, 0.1 of the memory: checkpoints (% of node-hours)",0.2028917058820168,0.2028917058820168,1e-09,True
+schedule,intrepid,"best interval + perfect warnings, 0.1 of the memory: lost work (% of node-hours)",0.0322525858454355,0.03225258584543551,1e-09,True
+schedule,intrepid,"best interval + warnings 0.4 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.2029388042931171,0.20293880429311711,1e-09,True
+schedule,intrepid,"best interval + warnings 0.4 0.5, 0.1 of the memory: lost work (% of node-hours)",0.1510081096941282,0.1510081096941282,1e-09,True
+schedule,intrepid,"best interval + warnings 0.4 0.05, 0.1 of the memory: checkpoints (% of node-hours)",0.2186741888401026,0.21867418884010265,1e-09,True
+schedule,intrepid,"best interval + warnings 0.4 0.05, 0.1 of the memory: lost work (% of node-hours)",0.1510081096941282,0.1510081096941282,1e-09,True
+schedule,intrepid,"best interval + warnings 0.1 0.5, 0.1 of the memory: checkpoints (% of node-hours)",0.2018696184606822,0.20186961846068216,1e-09,True
+schedule,intrepid,"best interval + warnings 0.1 0.5, 0.1 of the memory: lost work (% of node-hours)",0.2103858716184746,0.21038587161847455,1e-09,True
+saving,intrepid,"saving of the best interval, 0.1 of the memory",0.6401160431751236,0.6401160431751236,1e-09,True
+saving,intrepid,"incidents, 0.1 of the memory",26.0,26.0,1e-09,True
+saving,intrepid,"saving of the best interval, 0.1 of the memory: low (95%, new draws)",0.4179995101918572,0.4226202306777693,0.015,True
+saving,intrepid,"saving of the best interval, 0.1 of the memory: high (95%, new draws)",0.7358183388123188,0.7373773217280922,0.015,True
+pays,intrepid,"precision that pays without, 0.1 of the memory (%)",0.6060243314194388,0.6060243314194389,1e-09,True
+"pays, limits",intrepid,"precision that pays without, 0.1 of the memory (%): low (95%, new draws)",0.3781295044358997,0.3791732054946592,0.01134388513307699,True
+"pays, limits",intrepid,"precision that pays without, 0.1 of the memory (%): high (95%, new draws)",1.1826034939698788,1.1903879851536294,0.03,True
+pays,intrepid,"precision that pays with a schedule, 0.1 of the memory (%)",2.5626838056279437,2.562683805627943,1e-09,True
+"pays, limits",intrepid,"precision that pays with a schedule, 0.1 of the memory (%): low (95%, new draws)",1.6254587495861812,1.6393461974544228,0.03,True
+"pays, limits",intrepid,"precision that pays with a schedule, 0.1 of the memory (%): high (95%, new draws)",4.776276886118583,4.746250284229498,0.03,True
+schedule,intrepid,"best interval, 0.3 of the memory (hours; -1 = none)",8.0,8.0,1e-09,True
+schedule,intrepid,"no checkpoint, 0.3 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,intrepid,"no checkpoint, 0.3 of the memory: lost work (% of node-hours)",1.1995302205701264,1.1995302205701264,1e-09,True
+schedule,intrepid,"every hour, 0.3 of the memory: checkpoints (% of node-hours)",2.043400333140256,2.0434003331402555,1e-09,True
+schedule,intrepid,"every hour, 0.3 of the memory: lost work (% of node-hours)",0.0869245040038999,0.08692450400389991,1e-09,True
+schedule,intrepid,"best single interval, 0.3 of the memory: checkpoints (% of node-hours)",0.1712708590313616,0.17127085903136163,1e-09,True
+schedule,intrepid,"best single interval, 0.3 of the memory: lost work (% of node-hours)",0.4202287057906922,0.4202287057906921,1e-09,True
+schedule,intrepid,"perfect warnings, 0.3 of the memory: checkpoints (% of node-hours)",0.0041354480964388,0.004135448096438838,1e-09,True
+schedule,intrepid,"perfect warnings, 0.3 of the memory: lost work (% of node-hours)",0.0323307393928789,0.03233073939287906,1e-09,True
+schedule,intrepid,"warnings 0.4 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.0042767433297397,0.004276743329739786,1e-09,True
+schedule,intrepid,"warnings 0.4 0.5, 0.3 of the memory: lost work (% of node-hours)",0.7326504280992273,0.7326504280992272,1e-09,True
+schedule,intrepid,"warnings 0.4 0.05, 0.3 of the memory: checkpoints (% of node-hours)",0.0514828969706963,0.05148289697069631,1e-09,True
+schedule,intrepid,"warnings 0.4 0.05, 0.3 of the memory: lost work (% of node-hours)",0.7326504280992273,0.7326504280992272,1e-09,True
+schedule,intrepid,"warnings 0.1 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.0010691858324349,0.0010691858324349466,1e-09,True
+schedule,intrepid,"warnings 0.1 0.5, 0.3 of the memory: lost work (% of node-hours)",1.0828102724524014,1.0828102724524014,1e-09,True
+schedule,intrepid,"best interval + perfect warnings, 0.3 of the memory: checkpoints (% of node-hours)",0.1754063071278004,0.17540630712780045,1e-09,True
+schedule,intrepid,"best interval + perfect warnings, 0.3 of the memory: lost work (% of node-hours)",0.0323307393928788,0.032330739392878914,1e-09,True
+schedule,intrepid,"best interval + warnings 0.4 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.1755476023611014,0.17554760236110142,1e-09,True
+schedule,intrepid,"best interval + warnings 0.4 0.5, 0.3 of the memory: lost work (% of node-hours)",0.2650695192315668,0.26506951923156685,1e-09,True
+schedule,intrepid,"best interval + warnings 0.4 0.05, 0.3 of the memory: checkpoints (% of node-hours)",0.222753756002058,0.22275375600205796,1e-09,True
+schedule,intrepid,"best interval + warnings 0.4 0.05, 0.3 of the memory: lost work (% of node-hours)",0.2650695192315668,0.26506951923156685,1e-09,True
+schedule,intrepid,"best interval + warnings 0.1 0.5, 0.3 of the memory: checkpoints (% of node-hours)",0.1723400448637966,0.1723400448637966,1e-09,True
+schedule,intrepid,"best interval + warnings 0.1 0.5, 0.3 of the memory: lost work (% of node-hours)",0.3814389091509108,0.3814389091509108,1e-09,True
+saving,intrepid,"saving of the best interval, 0.3 of the memory",0.5068906521246965,0.5068906521246965,1e-09,True
+saving,intrepid,"incidents, 0.3 of the memory",26.0,26.0,1e-09,True
+saving,intrepid,"saving of the best interval, 0.3 of the memory: low (95%, new draws)",0.1622245868111577,0.16075304932582793,0.015,True
+saving,intrepid,"saving of the best interval, 0.3 of the memory: high (95%, new draws)",0.697164990144778,0.6982776137256261,0.015,True
+pays,intrepid,"precision that pays without, 0.3 of the memory (%)",1.818072994258316,1.8180729942583165,1e-09,True
+"pays, limits",intrepid,"precision that pays without, 0.3 of the memory (%): low (95%, new draws)",1.13615245053571,1.1375196164839774,0.03,True
+"pays, limits",intrepid,"precision that pays without, 0.3 of the memory (%): high (95%, new draws)",3.5837178715731195,3.5711639554608867,0.03,True
+pays,intrepid,"precision that pays with a schedule, 0.3 of the memory (%)",3.4065424438970227,3.4065424438970227,1e-09,True
+"pays, limits",intrepid,"precision that pays with a schedule, 0.3 of the memory (%): low (95%, new draws)",2.085418534927832,2.0798328021896157,0.030000000000000002,True
+"pays, limits",intrepid,"precision that pays with a schedule, 0.3 of the memory (%): high (95%, new draws)",6.703649347985853,6.636131990595839,0.03,True
+schedule,intrepid,"best interval, 1 of the memory (hours; -1 = none)",-1.0,-1.0,1e-09,True
+schedule,intrepid,"no checkpoint, 1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,intrepid,"no checkpoint, 1 of the memory: lost work (% of node-hours)",1.1995302205701264,1.1995302205701264,1e-09,True
+schedule,intrepid,"every hour, 1 of the memory: checkpoints (% of node-hours)",6.8113344438008525,6.811334443800851,1e-09,True
+schedule,intrepid,"every hour, 1 of the memory: lost work (% of node-hours)",0.0869245040038999,0.08692450400389991,1e-09,True
+schedule,intrepid,"best single interval, 1 of the memory: checkpoints (% of node-hours)",0.0,0.0,1e-09,True
+schedule,intrepid,"best single interval, 1 of the memory: lost work (% of node-hours)",1.1995302205701264,1.1995302205701264,1e-09,True
+schedule,intrepid,"perfect warnings, 1 of the memory: checkpoints (% of node-hours)",0.0137848269881294,0.01378482698812946,1e-09,True
+schedule,intrepid,"perfect warnings, 1 of the memory: lost work (% of node-hours)",0.0323307393928789,0.03233073939287906,1e-09,True
+schedule,intrepid,"warnings 0.4 0.5, 1 of the memory: checkpoints (% of node-hours)",0.0142558110991326,0.014255811099132624,1e-09,True
+schedule,intrepid,"warnings 0.4 0.5, 1 of the memory: lost work (% of node-hours)",0.7326504280992273,0.7326504280992272,1e-09,True
+schedule,intrepid,"warnings 0.4 0.05, 1 of the memory: checkpoints (% of node-hours)",0.1716096565689877,0.1716096565689877,1e-09,True
+schedule,intrepid,"warnings 0.4 0.05, 1 of the memory: lost work (% of node-hours)",0.7326504280992273,0.7326504280992272,1e-09,True
+schedule,intrepid,"warnings 0.1 0.5, 1 of the memory: checkpoints (% of node-hours)",0.0035639527747831,0.003563952774783156,1e-09,True
+schedule,intrepid,"warnings 0.1 0.5, 1 of the memory: lost work (% of node-hours)",1.0828102724524014,1.0828102724524014,1e-09,True
+schedule,intrepid,"best interval + perfect warnings, 1 of the memory: checkpoints (% of node-hours)",0.0137848269881294,0.01378482698812946,1e-09,True
+schedule,intrepid,"best interval + perfect warnings, 1 of the memory: lost work (% of node-hours)",0.0323307393928789,0.03233073939287906,1e-09,True
+schedule,intrepid,"best interval + warnings 0.4 0.5, 1 of the memory: checkpoints (% of node-hours)",0.0142558110991326,0.014255811099132624,1e-09,True
+schedule,intrepid,"best interval + warnings 0.4 0.5, 1 of the memory: lost work (% of node-hours)",0.7326504280992273,0.7326504280992272,1e-09,True
+schedule,intrepid,"best interval + warnings 0.4 0.05, 1 of the memory: checkpoints (% of node-hours)",0.1716096565689877,0.1716096565689877,1e-09,True
+schedule,intrepid,"best interval + warnings 0.4 0.05, 1 of the memory: lost work (% of node-hours)",0.7326504280992273,0.7326504280992272,1e-09,True
+schedule,intrepid,"best interval + warnings 0.1 0.5, 1 of the memory: checkpoints (% of node-hours)",0.0035639527747831,0.003563952774783156,1e-09,True
+schedule,intrepid,"best interval + warnings 0.1 0.5, 1 of the memory: lost work (% of node-hours)",1.0828102724524014,1.0828102724524014,1e-09,True
+pays,intrepid,"precision that pays without, 1 of the memory (%)",6.060243314194387,6.060243314194388,1e-09,True
+"pays, limits",intrepid,"precision that pays without, 1 of the memory (%): low (95%, new draws)",3.770203521782202,3.7917320549465905,0.03,True
+"pays, limits",intrepid,"precision that pays without, 1 of the memory (%): high (95%, new draws)",12.021861940439624,11.903879851536288,0.030000000000000002,True
+pays,intrepid,"precision that pays with a schedule, 1 of the memory (%)",6.060243314194387,6.060243314194388,1e-09,True
+"pays, limits",intrepid,"precision that pays with a schedule, 1 of the memory (%): low (95%, new draws)",3.801336807175278,3.7917320549465905,0.03,True
+"pays, limits",intrepid,"precision that pays with a schedule, 1 of the memory (%): high (95%, new draws)",11.875547265167048,11.903879851536288,0.030000000000000002,True

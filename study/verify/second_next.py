@@ -1,4 +1,4 @@
-"""Second program for the help that a warning gives to the next job (Section 5.8 and Table 13), written from the text of the paper. It uses neither the library nor the first program.
+"""Second program for the help that a warning gives to the next job (Section 4.4; supplement, "Help for the next job"), written from the text of the paper. It uses neither the library nor the first program.
 
 A unit is drained for some hours after a warning, or after it failed: then from the recorded end of the interrupted job on, on Marconi100 from ten minutes after the loss of the node. A job that is lost
 later is avoided if its failing unit was drained when the job started. Saved: the work since its last scheduled checkpoint. Displaced: the node-hours that jobs started on the drained unit spent there

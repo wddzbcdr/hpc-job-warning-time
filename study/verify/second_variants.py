@@ -1,4 +1,4 @@
-"""Runs the second implementation of the two tests under the other settings of Appendix I (results/robust) and counts the numbers that agree.
+"""Runs the second implementation of the two tests under the other settings (supplement, "Robustness"; results/robust) and counts the numbers that agree.
 
 Every run compares the interval between checkpoints, both tests of every candidate, the choices of the job standards, and what every chosen candidate does later. For the event standard the
 second program takes over the choice and only recomputes its later outcome. The first version of the tests ("unit") is not covered.

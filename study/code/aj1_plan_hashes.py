@@ -17,7 +17,9 @@ rows = []
 for f in sorted(ROOT.glob("PROTOCOL_v1*.md")):
     text = f.read_text(encoding="utf-8")
     first = text.split("## 偏离记录")[0].rstrip("\n") + "\n\n## 偏离记录\n（暂无）\n"
-    state = "hash in the log" if logged(sha(text)) else "hash in the log, dated notes added later" if "## 偏离记录" in text and logged(sha(first)) else "date only"
+    plain = text.split("## 后来加的注")[0].rstrip("\n") + "\n"                     # a plan that had no such heading at first
+    noted = "## 偏离记录" in text and logged(sha(first)) or "## 后来加的注" in text and logged(sha(plain))
+    state = "hash in the log" if logged(sha(text)) else "hash in the log, dated notes added later" if noted else "date only"
     rows.append(dict(plan=f.stem, state=state))
 d = pd.DataFrame(rows)
 print(d.to_string(index=False)); print(d.state.value_counts().to_string(), "| plans", len(d))

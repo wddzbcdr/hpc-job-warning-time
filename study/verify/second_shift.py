@@ -1,4 +1,4 @@
-"""Second program for the warnings of the event standard moved in time (Section 4.6, Marconi100), written from the text of the paper. It uses neither the library nor the first program.
+"""Second program for the warnings of the event standard moved in time (Section 4.3, Marconi100), written from the text of the paper. It uses neither the library nor the first program.
 
 All warnings of a deployment move by one random time along the row of quarter hours with data of their block, at least three days away from no shift, and keep their nodes. Every job on a warned node then writes one more
 checkpoint, at most one per job and hour. The cost is the size of the job times 1.6 minutes, the saving is the work between the last scheduled checkpoint and the last extra one that was finished before the loss.
