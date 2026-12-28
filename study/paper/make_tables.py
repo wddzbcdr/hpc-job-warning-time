@@ -32,7 +32,7 @@ def row(r, first, seed):
     chance = "0" if r.spent == 0 and pd.isna(r.random_hits) else num(r.random_hits, 1)
     net = "0" if r.spent == 0 and pd.isna(r.random_net) else num(r.random_net)
     day = f"{r.per_day:.2f}" if r.per_day >= .005 or r.per_day == 0 else "$<$0.01"
-    return (f"{first} & {seed} & {r.deployed:.0f} of {r.choices:.0f} & {day} & {num(r.alerts)} & {num(r.checkpoints)} & "
+    return (f"{first} & {seed} & {r.deployed:.0f} of {r.choices:.0f} & {day} & {num(r.checkpoints)} & "
             f"{r.later:.0f} ({chance}) & {num(r.net)}{interval} & {net}\\\\")
 
 
@@ -49,18 +49,25 @@ def block(t, budget_column=False):
                 same = all(((j.seed == r.seed) & (j.budget == r.budget) & (j.alerts == r.alerts)).any() for r in q.itertuples())
                 if same:
                     where = " and ".join(", ".join(f"{b:g}" for b in g.budget) + f" (seed {x})" if budget_column else f"seed {x}" for x, g in q.groupby("seed"))
-                    lines.append(f"\\quad test 1 & \\multicolumn{{8}}{{l}}{{the same as jobs for {where}, otherwise nothing}}\\\\")
+                    lines.append(f"\\quad test 1 & \\multicolumn{{7}}{{l}}{{the same as jobs for {where}, otherwise nothing}}\\\\")
                     continue
+            same = []                                              # neighbouring budgets with the same deployment share a row
             for r in q.itertuples():
-                name = f"\\quad {STD[std]}" + (f", {r.budget:g} per day" if budget_column else "")
-                lines.append(row(r, name, r.seed if system in ("m100", "stampede") else "--"))
+                cells = row(r, "", r.seed if system in ("m100", "stampede") else "--")
+                if budget_column and same and same[-1][1] == cells:
+                    same[-1][0].append(r.budget)
+                else:
+                    same.append(([r.budget], cells))
+            for budgets, cells in same:
+                span = f"{budgets[0]:g}" + (f" to {budgets[-1]:g}" if len(budgets) > 1 else "")
+                lines.append(f"\\quad {STD[std]}" + (f", {span} per day" if budget_column else "") + cells)
             idle = sorted(set(s.seed) - set(q.seed)) if len(q) and not budget_column else []
-            lines += [f"\\quad {STD[std]} & {x} & \\multicolumn{{7}}{{l}}{{nothing deployed}}\\\\" for x in idle]
-        out.append(f"\\multicolumn{{9}}{{@{{}}l}}{{\\emph{{{NAME[system]}}}}}\\\\")
+            lines += [f"\\quad {STD[std]} & {x} & \\multicolumn{{6}}{{l}}{{nothing deployed}}\\\\" for x in idle]
+        out.append(f"\\multicolumn{{8}}{{@{{}}l}}{{\\emph{{{NAME[system]}}}}}\\\\")
         out += lines
         if none:
             words = {"events": "events", "jobs": "jobs", "test 1": "test 1", "tests 1 and 2": "tests 1 and 2"}
-            out.append(f"\\quad {', '.join(words[k] for k in none)} & \\multicolumn{{8}}{{l}}{{nothing deployed}}\\\\")
+            out.append(f"\\quad {', '.join(words[k] for k in none)} & \\multicolumn{{7}}{{l}}{{nothing deployed}}\\\\")
     return out
 
 
@@ -73,17 +80,21 @@ if "selection" in sys.argv[3:] or len(sys.argv) == 3:
 # ---------------------------------------------------------------- cost of failures and precautions
 P = pd.read_csv(R / "policies" / "v6_policies_0.3_partner.csv").pivot(index="policy", columns="system", values="total")
 H = pd.read_csv(R / "policies" / "v6_policies_0.3_partner.csv").groupby("system").hours.first()
-SYSTEMS = ["Marconi100", "Stampede", "Mira", "Theta"]
+SYSTEMS = ["Marconi100", "Stampede", "Mira", "Theta", "Intrepid"]
 LINES = [("no checkpoint", "No checkpoint"), ("every hour", "Checkpoint every hour"),
-         ("best single interval", "Best single interval (" + ", ".join("none" if H[x] == float("inf") else f"{H[x]:g}" for x in SYSTEMS[:3]) + f" and {H['Theta']:g} hours)"), None,
+         ("best single interval", "Best single interval"), None,
          ("perfect warnings", "Warnings only, perfect"), ("warnings 0.4 0.5", "Warnings only, $r=0.4$, $p=0.5$"),
          ("warnings 0.4 0.05", "Warnings only, $r=0.4$, $p=0.05$"), ("warnings 0.1 0.5", "Warnings only, $r=0.1$, $p=0.5$"), None,
          ("best interval + perfect warnings", "Best interval and perfect warnings"),
          ("best interval + warnings 0.4 0.5", "Best interval and warnings, $r=0.4$, $p=0.5$"),
          ("best interval + warnings 0.4 0.05", "Best interval and warnings, $r=0.4$, $p=0.05$"),
          ("best interval + warnings 0.1 0.5", "Best interval and warnings, $r=0.1$, $p=0.5$")]
-write("policies", ["\\midrule" if x is None else f"{x[1]} & " + " & ".join(f"{P.loc[x[0], s]:.2f}" for s in SYSTEMS) + "\\\\" for x in LINES],
-      "results/policies/v6_policies_0.3_partner.csv (v6_policies.py)")
+SAVING = pd.read_csv(R / "policies" / "interval_saving.csv").query("share == 0.3").set_index("system")
+its = lambda s: "none" if SAVING.hours[s] == float("inf") else f"{num(100 * SAVING.saving[s])} ({num(100 * SAVING.low[s])}--{num(100 * SAVING.high[s])})"
+lines = ["\\midrule" if x is None else f"{x[1]} & " + " & ".join(f"{P.loc[x[0], s]:.2f}" for s in SYSTEMS) + "\\\\" for x in LINES]
+lines.insert(3, "\\quad its hours & " + " & ".join("none" if H[s] == float("inf") else f"{H[s]:g}" for s in SYSTEMS) + "\\\\")
+lines.insert(4, "\\quad its saving in percent & " + " & ".join(its(s.lower()) for s in SYSTEMS) + "\\\\")
+write("policies", lines, "results/policies/v6_policies_0.3_partner.csv (v6_policies.py), interval_saving.csv (v9_interval_saving.py)")
 
 
 # ---------------------------------------------------------------- warnings on random units
@@ -119,6 +130,17 @@ for fam, name in (("m100", "Marconi100, models"), ("stampede", "Stampede, models
 write("replays", lines, "results/replay/false_*.csv and real_*.csv (ab5_replay.py)")
 
 
+# ---------------------------------------------------------------- the effective lead by clock
+L_ = pd.read_csv(R / "effective" / "w1_effective_lead.csv").set_index(["system", "clock", "lead"]).sort_index()
+lines = []
+for s in ("m100", "mira", "theta"):
+    for k, word in (("S", "loss"), ("E", "recorded end"), ("L", "label")):
+        if (s, k) in L_.index.droplevel("lead"):
+            q = [L_.loc[(s, k, x)] for x in (5, 15, 30, 60, 120)]
+            lines.append(f"{NAME[s] if k == 'S' else ''} & {word} & " + " & ".join(f"{num(100 * v.reached)} ({num(100 * v.lo)}--{num(100 * v.hi)})" for v in q) + "\\\\")
+write("effective", lines, "results/effective/w1_effective_lead.csv (w1_effective_lead.py)")
+
+
 # ---------------------------------------------------------------- three ways to store checkpoints on Marconi100
 S = pd.read_csv(R / "audit" / "m100_schemes.csv").query("what == 'minutes of one checkpoint: median, largest'").set_index("scheme")
 I = pd.read_csv(R / "audit" / "intervals.csv").query("system == 'marconi100'").set_index(["scheme", "data"]).best
@@ -145,9 +167,14 @@ for k, (scheme, name) in enumerate((("partner", "Partner copy"), ("shared", "Sha
         assert not (d[d.standard != "events"].pick != "none").any()                  # every other standard deploys nothing
         e = d[d.standard == "events"]
         money.append((e.saved.sum(), e.spent.sum()))
-    lines.append(f"{name} & {mid:.1f} & {top:.1f} & {every(blocks)} & {pol['best single interval']:.2f} & {pol['best interval + perfect warnings']:.2f} & "
-                 f"{B.loc['marconi100 ' + scheme, 'without']:.1f} & {B.loc['marconi100 ' + scheme, 'with_schedule']:.1f} & {100 * w['S']:.0f} & {100 * w['L']:.0f} & "
-                 f"{num(sum(m[0] for m in money) / 3)} & {num(sum(m[1] for m in money) / 3)}\\\\")
+    lines.append([f"{mid:.1f}", f"{top:.1f}", every(blocks), f"{pol['best single interval']:.2f}", f"{pol['best interval + perfect warnings']:.2f}",
+                  f"{B.loc['marconi100 ' + scheme, 'without']:.1f}", f"{B.loc['marconi100 ' + scheme, 'with_schedule']:.1f}", f"{100 * w['S']:.0f}", f"{100 * w['L']:.0f}",
+                  num(sum(m[0] for m in money) / 3), num(sum(m[1] for m in money) / 3)])
+names = ["Checkpoint of the lost jobs in minutes: median", "\\quad longest", "Best single interval in hours",
+         "Failures and checkpoints in percent of the node-hours", "\\quad with perfect warnings added", "Precision that pays in percent: no schedule",
+         "\\quad on top of the best interval", "Incidents reached in percent: loss", "\\quad label",
+         "Event standard, later node-hours: saved", "\\quad spent"]
+lines = [f"{name} & " + " & ".join(cells) + "\\\\" for name, *cells in zip(names, *lines, strict=True)]
 write("schemes", lines, "results/audit/m100_schemes.csv, intervals.csv, results/policies/, results/effective/ and results/final4/")
 
 
@@ -175,7 +202,9 @@ if f.exists() and "expected_at_max" in pd.read_csv(f, nrows=1):
             continue
         cells = [warned(get(x[0], "m100", "events"))]
         for s in ("m100", "mira", "theta", "stampede"):
-            cells += ["" if (q := get(x[0], s, t)) is None else str(int(q.deployed)) for t in ("test 1", "tests 1 and 2")]
+            one, both = (get(x[0], s, t) for t in ("test 1", "tests 1 and 2"))
+            assert one is None or both.deployed in (0, one.deployed), (x[0], s)          # the caption says what the star means
+            cells.append("" if one is None else f"{one.deployed:.0f}" + ("*" if both.deployed else ""))
         cells.append(warned(get(x[0], "stampede", "test 1")))
         lines.append(f"{x[1]} & " + " & ".join(cells) + "\\\\")
     write("robust", lines, "results/robust/summary.csv (r3_robust.py, r4_robust_table.py)")
@@ -205,3 +234,46 @@ share = lambda r, k, c: f"{num(100 * CT.loc[(r, k), c])}\\%"
 write("control", [" & ".join([str(r), share(r, "events", "useful"), share(r, "events", "useless"), num(CT.loc[(r, "events"), "later"], 2), share(r, "test 1", "useful"),
                               share(r, "tests 1 and 2", "useful"), share(r, "tests 1 and 2", "useless"), num(CT.loc[(r, "tests 1 and 2"), "later"], 2)]) + "\\\\" for r in (.1, .2, .4, .8)],
       "results/control/m100_partner_seed{0,1,2}.csv (toolkit/examples/m100.py)")
+
+
+# --- the same control with the false warnings of the real predictors (plan AI)
+if list((R / "control").glob("m100_false*_seed*.csv")):
+    MX = pd.concat([pd.read_csv(f).assign(seed=f.stem[-1]) for f in sorted((R / "control").glob("m100_false*_seed*.csv"))])
+    MX["net"] = MX.saved - MX.spent
+
+    def mixed(first, d):
+        k = {s: g for s, g in d.groupby("standard")}
+        share = lambda s, what="useful": (lambda v: num(v, 1 if 0 < v < .95 else 0))(100 * (k[s].pick == what).mean())
+        right = 100 * k["always the useful one"].groupby("budget").right.mean()
+        digits = lambda x: 1 if x < 1.95 else 0
+        r = num(right.iloc[0], digits(right.iloc[0])) if len(right) == 1 else f"{num(right.min(), digits(right.min()))}--{num(right.max(), digits(right.max()))}"
+        net = lambda s: num(k[s].net.mean())
+        return (" & ".join([first, r, share("events"), share("events", "useless"), share("test 1"), share("test 1 and point estimate"), share("tests 1 and 2")]) + "\\\\",
+                " & ".join([first, *(net(s) for s in ("always the useful one", "events", "test 1", "test 1 and point estimate", "tests 1 and 2"))]) + "\\\\")
+
+    recalls = [mixed(f"\\quad recall {r}", MX[MX.recall == r]) for r in (.1, .2, .4, .8)]
+    budgets = [mixed(f"\\quad {b:g} per day", MX[(MX.recall == .4) & (MX.budget == b)]) for b in (.5, 1, 2, 5)]
+    for i, (name, columns) in enumerate((("mixed", 7), ("mixed_net", 6))):
+        write(name, [f"\\multicolumn{{{columns}}}{{@{{}}l}}{{\\emph{{By recall, over all four budgets}}}}\\\\"] + [x[i] for x in recalls]
+              + ["\\addlinespace", f"\\multicolumn{{{columns}}}{{@{{}}l}}{{\\emph{{At a recall of 0.4, by budget}}}}\\\\"] + [x[i] for x in budgets],
+              "results/control/m100_false{A,B,C}_seed{0,1,2}.csv (toolkit/examples/m100.py)")
+
+# ---------------------------------------------------------------- GRAAFE on Marconi100
+if (R / "graafe" / "choice_summary.csv").exists():
+    K = pd.read_csv(R / "graafe" / "racks.csv")
+    K.loc[K.g24_seen_theirs.isna(), "state_theirs"] = float("nan")      # one released file does not fit its rack
+    med = lambda c: f"{num(K[c].median(), 2)} ({num(K[c].quantile(.1), 2)}--{num(K[c].quantile(.9), 2)})"
+    lines = [f"released, 6 hours & first 80\\% of the rows & {med('g24_seen_theirs')} & {med('state_theirs')} & {med('g24_seen_normal')}\\\\"]
+    for f, when in ((152, "before September 2020"), (153, "before January 2021"), (155, "before September 2021"), (156, "before January 2022")):
+        lines.append(f"trained again, 1.5 hours & {when} & {med(f'g6_{f}_auc_all')} & {med(f'g6_{f}_state')} & {med(f'g6_{f}_auc_normal')}\\\\")
+    write("graafe_label", lines, "results/graafe/racks.csv (aq1_graafe.py, aq2_graafe_eval.py)")
+    G = pd.read_csv(R / "graafe" / "choice_summary.csv")
+    G = G[G.scores == "machine"].groupby(["competitors", "standard"])[["choices", "deployed", "graafe", "later", "expected", "saved", "spent"]].mean()
+    lines = []
+    for c, title in (("alone", "GRAAFE alone"), ("with", "GRAAFE and the three predictors of our audit, mean of three seeds")):
+        lines.append(f"\\multicolumn{{6}}{{@{{}}l}}{{\\emph{{{title}}}}}\\\\")
+        for s in STD:
+            r = G.loc[(c, s)]
+            d = 0 if c == "alone" else 1
+            lines.append(f"\\quad {s} & {num(r.deployed, d)} of {r.choices:.0f} & {num(r.graafe, d)} & {num(r.later, d)} ({num(r.expected, 1)}) & {num(r.saved)} & {num(r.spent)}\\\\")
+    write("graafe_choice", lines, "results/graafe/choice_summary.csv (aq4_graafe.sh)")
